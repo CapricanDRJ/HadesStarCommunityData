@@ -1,6 +1,6 @@
 ---
 title: ​Oficina Tuga
-description: W:25 L:46 D:1 Bonus ✅ 38%
+description: W:25 L:46 D:1 Bonus ❌ 9%
 image: ./favicon.png
 Summary: ❌ 3 - 23 **Ainz ooal gown**
 date: 2026-11-26T19:25:45.000Z
@@ -15,7 +15,7 @@ Chat Português
 ```
 <br>
 
-### Whitestar Bonus ✅ 38%
+### Whitestar Bonus ❌ 9%
 
 | Statistic | Value |
 | --- | --- |

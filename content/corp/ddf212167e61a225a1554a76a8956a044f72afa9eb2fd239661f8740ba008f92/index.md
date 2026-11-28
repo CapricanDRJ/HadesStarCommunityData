@@ -1,6 +1,6 @@
 ---
 title: ​契约-璃月
-description: W:63 L:29 D:2 Bonus ❌ 44%
+description: W:63 L:29 D:2 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ✅ 27 - 19 **Terran empire**
 date: 2026-11-21T15:46:25.000Z
@@ -15,7 +15,7 @@ date: 2026-11-21T15:46:25.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 44%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |
