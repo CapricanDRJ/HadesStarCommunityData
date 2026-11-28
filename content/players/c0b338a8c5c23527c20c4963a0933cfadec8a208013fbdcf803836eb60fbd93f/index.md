@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "Kree"
-description: "ws: 15 μ: 23.15"
+description: "ws: 15 μ: 24.36"
 ---
 - **WhiteStars**: 15
-- **Eligible**: 10
-- **Rating**: -0.82
-- **μ**: 23.15  
-- **σ**: 7.99
+- **Eligible**: 11
+- **Rating**: 0.49
+- **μ**: 24.36  
+- **σ**: 7.96
 - W: 5, L: 9, T: 1
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 15 μ: 23.15"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 10 |
+| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 11 |
 
 ---
 

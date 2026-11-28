@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "TheTem4ik007"
-description: "ws: 11 μ: 25.93"
+description: "ws: 11 μ: 24.68"
 ---
 - **WhiteStars**: 11
-- **Eligible**: 7
-- **Rating**: 1.61
-- **μ**: 25.93  
-- **σ**: 8.11
+- **Eligible**: 8
+- **Rating**: 0.46
+- **μ**: 24.68  
+- **σ**: 8.07
 - W: 4, L: 7, T: 0
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 11 μ: 25.93"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 7 |
+| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 8 |
 
 ---
 

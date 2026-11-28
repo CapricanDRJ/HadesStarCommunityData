@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "Streng"
-description: "ws: 16 μ: 22.97"
+description: "ws: 16 μ: 24.31"
 ---
 - **WhiteStars**: 16
-- **Eligible**: 8
-- **Rating**: -1.21
-- **μ**: 22.97  
-- **σ**: 8.06
+- **Eligible**: 9
+- **Rating**: 0.23
+- **μ**: 24.31  
+- **σ**: 8.03
 - W: 6, L: 9, T: 1
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 16 μ: 22.97"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 8 |
+| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 9 |
 
 ---
 

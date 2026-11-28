@@ -1,9 +1,9 @@
 ---
 title: ​Cerulean Galaxy
-description: W:5 L:8 D:1 Bonus ❌ 6%
+description: W:5 L:9 D:1 Bonus ❌ 6%
 image: ./favicon.png
-Summary: ❌ 3 - 5 **STAR TERROR CZ**
-date: 2026-11-14T00:27:29.000Z
+Summary: ❌ 0 - 29 **Terransubempire**
+date: 2026-11-28T15:39:12.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-11-14T00:27:29.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1182 🔻  (-11)|
-| ELO Competitive | 1249 🔻  (-4)|
-| Total Matches | 14 |
+| ELO Regular | 1168 🔻  (-14)|
+| ELO Competitive | 1232 🔻  (-17)|
+| Total Matches | 15 |
 | Wins | 5 |
-| Losses | 8 |
+| Losses | 9 |
 | Draws | 1 |
 | Streak Record | 2 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1794184049,1792950163,1792263193,1791648272,1790718531,1789861880,1789374825,1788809687,1788311544,1787878377,1787439728,1786920878,1786294730,1785781596];
+        let timestamps = [1795448352,1794184049,1792950163,1792263193,1791648272,1790718531,1789861880,1789374825,1788809687,1788311544,1787878377,1787439728,1786920878,1786294730,1785781596];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/11/28 | 0-29 | [Terransubempire](https://ws.tsl.rocks/corp/b547cf6d4375fc9684831cdea7c28332df2e723cb5de9365905fa3af3bbb578f/) |
 | ❌ | 2026/11/14 | 3-5 | [STAR TERROR CZ](https://ws.tsl.rocks/corp/f9c3b5fe54cb33985284a6fe5351ab51fb691af909a2172570ee549050a93af2/) |
 | ❌ | 2026/10/30 | 3-12 | [ALPHA](https://ws.tsl.rocks/corp/e30ca8011a6277e53ef6e20d413ae271f480b54849c0746d74231c83fdd3acf4/) |
 | ❌ | 2026/10/22 | 6-24 | [ItaFederalFleet](https://ws.tsl.rocks/corp/02f7ac2b406e46cbb3e1f7fa3a0fb0dc2c32f9bc8afc54c299cd54757463ddbe/) |
@@ -156,5 +157,5 @@ Corporation ID: 98c9053a60d3bc0613bf07b80ddef20dc769971ff9a51f1a9b47741744c915aa
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1794616049"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1795880352"></span>
 </div>

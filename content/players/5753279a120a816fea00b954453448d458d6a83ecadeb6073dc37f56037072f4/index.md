@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "Unvermutet"
-description: "ws: 3 μ: 23.94"
+description: "ws: 3 μ: 23.75"
 ---
 - **WhiteStars**: 3
-- **Eligible**: 2
-- **Rating**: -0.85
-- **μ**: 23.94  
-- **σ**: 8.26
+- **Eligible**: 3
+- **Rating**: -0.94
+- **μ**: 23.75  
+- **σ**: 8.23
 - W: 0, L: 3, T: 0
 
 ---
@@ -17,6 +17,7 @@ description: "ws: 3 μ: 23.94"
 | Corporation | WhiteStars |
 | --- | --- |
 | [Слава Украине\!](https://ws.tsl.rocks/corp/15bb6468a62584f5281a81614dde743b4bbf2196289e4c346da53f96e2e140c1/) | 2 |
+| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 1 |
 
 ---
 

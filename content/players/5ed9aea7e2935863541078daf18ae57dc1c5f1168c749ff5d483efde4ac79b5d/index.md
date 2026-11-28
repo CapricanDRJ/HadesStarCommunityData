@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "NiSmirAn"
-description: "ws: 17 μ: 23.30"
+description: "ws: 17 μ: 24.50"
 ---
 - **WhiteStars**: 17
-- **Eligible**: 12
-- **Rating**: -0.48
-- **μ**: 23.30  
-- **σ**: 7.93
+- **Eligible**: 13
+- **Rating**: 0.81
+- **μ**: 24.50  
+- **σ**: 7.89
 - W: 7, L: 9, T: 1
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 17 μ: 23.30"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 12 |
+| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 13 |
 
 ---
 

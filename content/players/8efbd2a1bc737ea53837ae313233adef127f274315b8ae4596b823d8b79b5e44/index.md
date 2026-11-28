@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "KuznetsovES"
-description: "ws: 11 μ: 25.69"
+description: "ws: 11 μ: 26.84"
 ---
 - **WhiteStars**: 11
-- **Eligible**: 7
-- **Rating**: 1.44
-- **μ**: 25.69  
-- **σ**: 8.09
+- **Eligible**: 8
+- **Rating**: 2.68
+- **μ**: 26.84  
+- **σ**: 8.05
 - W: 6, L: 4, T: 1
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 11 μ: 25.69"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 7 |
+| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 8 |
 
 ---
 

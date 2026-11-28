@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "ensof8"
-description: "ws: 3 μ: 25.62"
+description: "ws: 3 μ: 26.82"
 ---
 - **WhiteStars**: 3
-- **Eligible**: 2
-- **Rating**: 0.82
-- **μ**: 25.62  
-- **σ**: 8.26
+- **Eligible**: 3
+- **Rating**: 2.13
+- **μ**: 26.82  
+- **σ**: 8.23
 - W: 2, L: 1, T: 0
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 3 μ: 25.62"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 2 |
+| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 3 |
 
 ---
 

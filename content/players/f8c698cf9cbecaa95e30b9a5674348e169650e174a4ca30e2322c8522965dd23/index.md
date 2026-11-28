@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "AleshaSan"
-description: "ws: 30 μ: 28.81"
+description: "ws: 30 μ: 27.78"
 ---
 - **WhiteStars**: 30
-- **Eligible**: 26
-- **Rating**: 6.24
-- **μ**: 28.81  
-- **σ**: 7.52
+- **Eligible**: 27
+- **Rating**: 5.28
+- **μ**: 27.78  
+- **σ**: 7.50
 - W: 17, L: 13, T: 0
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 30 μ: 28.81"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 26 |
+| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 27 |
 
 ---
 

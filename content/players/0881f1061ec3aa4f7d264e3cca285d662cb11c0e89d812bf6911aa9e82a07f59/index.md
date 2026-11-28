@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "Op3xRus"
-description: "ws: 20 μ: 24.17"
+description: "ws: 20 μ: 25.35"
 ---
 - **WhiteStars**: 20
-- **Eligible**: 14
-- **Rating**: 0.58
-- **μ**: 24.17  
-- **σ**: 7.86
+- **Eligible**: 15
+- **Rating**: 1.85
+- **μ**: 25.35  
+- **σ**: 7.83
 - W: 9, L: 9, T: 2
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 20 μ: 24.17"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 14 |
+| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 15 |
 
 ---
 

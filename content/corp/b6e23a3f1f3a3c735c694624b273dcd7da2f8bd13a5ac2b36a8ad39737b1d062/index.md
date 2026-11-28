@@ -1,6 +1,6 @@
 ---
 title: ​Omega Alpha
-description: W:134 L:27 D:0 Bonus ✅ 56%
+description: W:134 L:27 D:0 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ✅ 22 - 6 **AlSounT**
 date: 2026-11-21T15:06:21.000Z
@@ -21,7 +21,7 @@ date: 2026-11-21T15:06:21.000Z
 <br>
 
 ### [Discord](https://discord.gg/qx6HrYM223)
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |

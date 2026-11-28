@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "Sumrak"
-description: "ws: 16 μ: 25.98"
+description: "ws: 16 μ: 27.09"
 ---
 - **WhiteStars**: 16
-- **Eligible**: 11
-- **Rating**: 2.11
-- **μ**: 25.98  
-- **σ**: 7.96
+- **Eligible**: 12
+- **Rating**: 3.31
+- **μ**: 27.09  
+- **σ**: 7.93
 - W: 8, L: 8, T: 0
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 16 μ: 25.98"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 11 |
+| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 12 |
 
 ---
 

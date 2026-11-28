@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "OLEKSAN 0802"
-description: "ws: 9 μ: 28.22"
+description: "ws: 9 μ: 27.03"
 ---
 - **WhiteStars**: 9
-- **Eligible**: 7
-- **Rating**: 3.94
-- **μ**: 28.22  
-- **σ**: 8.09
+- **Eligible**: 8
+- **Rating**: 2.84
+- **μ**: 27.03  
+- **σ**: 8.06
 - W: 7, L: 2, T: 0
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 9 μ: 28.22"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 7 |
+| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 8 |
 
 ---
 

@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "Teflon"
-description: "ws: 19 μ: 23.17"
+description: "ws: 19 μ: 24.35"
 ---
 - **WhiteStars**: 19
-- **Eligible**: 13
-- **Rating**: -0.51
-- **μ**: 23.17  
-- **σ**: 7.89
+- **Eligible**: 14
+- **Rating**: 0.77
+- **μ**: 24.35  
+- **σ**: 7.86
 - W: 8, L: 9, T: 2
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 19 μ: 23.17"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 13 |
+| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 14 |
 
 ---
 

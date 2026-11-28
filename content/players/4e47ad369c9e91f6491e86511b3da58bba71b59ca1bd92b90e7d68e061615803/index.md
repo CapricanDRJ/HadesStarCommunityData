@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "Alexandrina"
-description: "ws: 5 μ: 25.49"
+description: "ws: 5 μ: 24.26"
 ---
 - **WhiteStars**: 5
-- **Eligible**: 3
-- **Rating**: 0.82
-- **μ**: 25.49  
-- **σ**: 8.23
+- **Eligible**: 4
+- **Rating**: -0.32
+- **μ**: 24.26  
+- **σ**: 8.19
 - W: 2, L: 3, T: 0
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 5 μ: 25.49"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 3 |
+| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 4 |
 
 ---
 

@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "i.sergoo"
-description: "ws: 2 μ: 25.78"
+description: "ws: 2 μ: 24.52"
 ---
 - **WhiteStars**: 2
-- **Eligible**: 1
-- **Rating**: 0.89
-- **μ**: 25.78  
-- **σ**: 8.30
+- **Eligible**: 2
+- **Rating**: -0.26
+- **μ**: 24.52  
+- **σ**: 8.26
 - W: 1, L: 1, T: 0
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 2 μ: 25.78"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 1 |
+| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 2 |
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: ​9-Й СКОРПИОН
-description: W:92 L:35 D:3 Bonus ✅ 46%
+description: W:92 L:35 D:3 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ✅ 11 - 0 **pirates spatial**
 date: 2026-11-21T15:31:23.000Z
@@ -17,7 +17,7 @@ date: 2026-11-21T15:31:23.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |

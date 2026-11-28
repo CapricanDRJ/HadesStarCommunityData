@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "xRAINGERx"
-description: "ws: 30 μ: 29.98"
+description: "ws: 30 μ: 28.94"
 ---
 - **WhiteStars**: 30
-- **Eligible**: 24
-- **Rating**: 7.28
-- **μ**: 29.98  
-- **σ**: 7.57
+- **Eligible**: 25
+- **Rating**: 6.31
+- **μ**: 28.94  
+- **σ**: 7.54
 - W: 18, L: 12, T: 0
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 30 μ: 29.98"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 24 |
+| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 25 |
 
 ---
 

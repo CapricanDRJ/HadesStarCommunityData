@@ -1,6 +1,6 @@
 ---
 title: ​On en a Gros !
-description: W:102 L:97 D:0 Bonus ✅ 54%
+description: W:102 L:97 D:0 Bonus ❌ 54%
 image: ./favicon.png
 Summary: ✅ 36 - 3 **Sith Empire**
 date: 2026-11-21T15:46:25.000Z
@@ -21,7 +21,7 @@ Corpo des alts : On en a petit !
 <br>
 
 ### [Discord](https://discord.gg/EXj5vtr)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 54%
 
 | Statistic | Value |
 | --- | --- |

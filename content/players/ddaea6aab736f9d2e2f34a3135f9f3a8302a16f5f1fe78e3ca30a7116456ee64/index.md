@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "catALMA3"
-description: "ws: 20 μ: 24.03"
+description: "ws: 20 μ: 25.21"
 ---
 - **WhiteStars**: 20
-- **Eligible**: 14
-- **Rating**: 0.45
-- **μ**: 24.03  
-- **σ**: 7.86
+- **Eligible**: 15
+- **Rating**: 1.72
+- **μ**: 25.21  
+- **σ**: 7.83
 - W: 9, L: 9, T: 2
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 20 μ: 24.03"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 14 |
+| [Свободный флот](https://ws.tsl.rocks/corp/48fb866b3a51175a06336d9caa1bcace6d2bfb94b0a93974c8be3f54050fc0c6/) | 15 |
 
 ---
 

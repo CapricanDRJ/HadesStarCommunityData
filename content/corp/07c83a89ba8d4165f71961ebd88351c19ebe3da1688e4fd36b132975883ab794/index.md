@@ -1,9 +1,9 @@
 ---
 title: ​Ordo Malleus
-description: W:5 L:8 D:2 Bonus ❌ 6%
+description: W:6 L:8 D:2 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ❌ 3 - 11 **Dumpster Fire**
-date: 2026-11-17T12:24:09.000Z
+Summary: ✅ 33 - 4 **阿尔特拉集团**
+date: 2026-11-28T15:29:11.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-11-17T12:24:09.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 6%
+### Whitestar Bonus ✅ 32%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1162 🔻  (-23)|
-| ELO Competitive | 1250 🔻  (-7)|
-| Total Matches | 15 |
-| Wins | 5 |
+| ELO Regular | 1177 🔺  (15)|
+| ELO Competitive | 1271 🔺  (21)|
+| Total Matches | 16 |
+| Wins | 6 |
 | Losses | 8 |
 | Draws | 2 |
 | Streak Record | 4 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1794486249,1794483245,1789471694,1779835692,1775730434,1775253173,1771466489,1770832407,1770278693,1770068093,1769723131,1765739117,1765468401,1764146931,1760781748];
+        let timestamps = [1795447751,1794486249,1794483245,1789471694,1779835692,1775730434,1775253173,1771466489,1770832407,1770278693,1770068093,1769723131,1765739117,1765468401,1764146931,1760781748];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/11/28 | 33-4 | [阿尔特拉集团](https://ws.tsl.rocks/corp/b44d9d872fc500197dc86de9d5038463acd771333da46a48b5b55cd33baea1cf/) |
 | ❌ | 2026/11/17 | 3-11 | [Dumpster Fire](https://ws.tsl.rocks/corp/f191bf7efb93ca805453b3e11aef9278976a4c70fe9790e7813f28fcdf899121/) |
 | ❌ | 2026/11/17 | 0-9 | [共联·世界](https://ws.tsl.rocks/corp/27b93d92a4266844042e082f8205dd0007064f762a2559db1d45c09dde41d0bf/) |
 | ❌ | 2026/09/20 | 2-9 | [Wolf \- Star](https://ws.tsl.rocks/corp/844f43d1959cce8e1bba67fe4a0ed6530d5b72b4525ad44c013a81bfcf085d69/) |
@@ -157,5 +158,5 @@ Corporation ID: 07c83a89ba8d4165f71961ebd88351c19ebe3da1688e4fd36b132975883ab794
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1794918249"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1795879751"></span>
 </div>

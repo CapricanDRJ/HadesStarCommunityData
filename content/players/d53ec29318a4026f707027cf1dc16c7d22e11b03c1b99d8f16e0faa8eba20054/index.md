@@ -1,13 +1,13 @@
 ---
 layout: page
 title: "Терран"
-description: "ws: 19 μ: 26.41"
+description: "ws: 19 μ: 25.28"
 ---
 - **WhiteStars**: 19
-- **Eligible**: 14
-- **Rating**: 2.77
-- **μ**: 26.41  
-- **σ**: 7.88
+- **Eligible**: 15
+- **Rating**: 1.72
+- **μ**: 25.28  
+- **σ**: 7.85
 - W: 9, L: 10, T: 0
 
 ---
@@ -16,7 +16,7 @@ description: "ws: 19 μ: 26.41"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 14 |
+| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 15 |
 
 ---
 
