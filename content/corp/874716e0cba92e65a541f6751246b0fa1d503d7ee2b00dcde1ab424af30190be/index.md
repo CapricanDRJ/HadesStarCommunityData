@@ -1,6 +1,6 @@
 ---
 title: ​ༀᅗBAR ESTELARᅗༀ
-description: W:32 L:20 D:1 Bonus ❌ 40%
+description: W:32 L:20 D:1 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ❌ 3 - 34 **Space Potatoes**
 date: 2026-11-22T00:07:06.000Z
@@ -18,7 +18,7 @@ Disfruta Nuestro De Humilde Bar  😎🤙🍻🍻
 ```
 <br>
 
-### Whitestar Bonus ❌ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |

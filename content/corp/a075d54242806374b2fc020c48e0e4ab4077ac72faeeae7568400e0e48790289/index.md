@@ -1,6 +1,6 @@
 ---
 title: ​Неизбежный Рок
-description: W:297 L:59 D:1 Bonus ✅ 58%
+description: W:297 L:59 D:1 Bonus ❌ 19%
 image: ./favicon.png
 Summary: ✅ 25 - 0 **КОРПОРАЦИЯ ЗЛА**
 date: 2026-11-21T18:56:41.000Z
@@ -21,7 +21,7 @@ https://t.me/+rYmH3oRRd5FiMDVi</color>
 <br>
 
 ### [Discord](https://discord.gg/QrVCb9V2hX)
-### Whitestar Bonus ✅ 58%
+### Whitestar Bonus ❌ 19%
 
 | Statistic | Value |
 | --- | --- |

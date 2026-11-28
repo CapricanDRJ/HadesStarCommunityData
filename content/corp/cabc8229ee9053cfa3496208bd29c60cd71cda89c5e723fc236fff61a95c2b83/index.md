@@ -1,6 +1,6 @@
 ---
 title: ​BRASIL ACADEMY
-description: W:67 L:78 D:6 Bonus ✅ 46%
+description: W:67 L:78 D:6 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ✅ 31 - 0 **Highlife**
 date: 2026-11-21T19:56:46.000Z
@@ -18,7 +18,7 @@ adicionado aqui no chat!
 <br>
 
 ### [Discord](https://discord.gg/MV5xAcu9Vz)
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |

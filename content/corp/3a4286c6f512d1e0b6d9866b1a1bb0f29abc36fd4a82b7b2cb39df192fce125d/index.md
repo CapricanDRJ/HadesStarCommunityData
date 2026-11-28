@@ -1,6 +1,6 @@
 ---
 title: ​Hinterm Mond
-description: W:166 L:137 D:1 Bonus ✅ 60%
+description: W:166 L:137 D:1 Bonus ❌ 20%
 image: ./favicon.png
 Summary: ✅ 20 - 15 **Stargate Corp**
 date: 2026-11-21T19:31:44.000Z
@@ -18,7 +18,7 @@ s please register exclusively via our Discord bot 🙂
 <br>
 
 ### [Discord](https://discord.gg/SK46885)
-### Whitestar Bonus ✅ 60%
+### Whitestar Bonus ❌ 20%
 
 | Statistic | Value |
 | --- | --- |
