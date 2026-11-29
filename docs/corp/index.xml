@@ -6,8 +6,22 @@
     <description>Recent content in Corporations on Hades&#39; Star Resources</description>
     <generator>Hugo -- 0.145.0</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:11:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:31:13 +0000</lastBuildDate>
     <atom:link href="https://ws.tsl.rocks/corp/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>​Cerulean Star</title>
+      <link>https://ws.tsl.rocks/corp/63d77c8d633b9dec932ad5d0f5a8ceb371b865b1adbb221ed410c5a7ba7df203/</link>
+      <pubDate>Sun, 29 Nov 2026 19:31:13 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/corp/63d77c8d633b9dec932ad5d0f5a8ceb371b865b1adbb221ed410c5a7ba7df203/</guid>
+      <description>W:93 L:43 D:0 Bonus ❌ 15%</description>
+    </item>
+    <item>
+      <title>​Terran empire</title>
+      <link>https://ws.tsl.rocks/corp/ca5552c1a800772ddb6671c92cdaed340e0dcac55d22809ed72c1ead2a701c2d/</link>
+      <pubDate>Sun, 29 Nov 2026 19:31:13 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/corp/ca5552c1a800772ddb6671c92cdaed340e0dcac55d22809ed72c1ead2a701c2d/</guid>
+      <description>W:150 L:46 D:1 Bonus ✅ 52%</description>
+    </item>
     <item>
       <title>​Swarm-Tech Corp</title>
       <link>https://ws.tsl.rocks/corp/1e5ddd05e91d22f85928047d933c7d385ebf8feb31d3b1f5a1bc3441e4938c91/</link>
@@ -616,13 +630,6 @@
       <pubDate>Sun, 29 Nov 2026 04:10:08 +0000</pubDate>
       <guid>https://ws.tsl.rocks/corp/ddf212167e61a225a1554a76a8956a044f72afa9eb2fd239661f8740ba008f92/</guid>
       <description>W:64 L:30 D:2 Bonus ✅ 44%</description>
-    </item>
-    <item>
-      <title>​Terran empire</title>
-      <link>https://ws.tsl.rocks/corp/ca5552c1a800772ddb6671c92cdaed340e0dcac55d22809ed72c1ead2a701c2d/</link>
-      <pubDate>Sun, 29 Nov 2026 03:55:07 +0000</pubDate>
-      <guid>https://ws.tsl.rocks/corp/ca5552c1a800772ddb6671c92cdaed340e0dcac55d22809ed72c1ead2a701c2d/</guid>
-      <description>W:149 L:46 D:1 Bonus ✅ 52%</description>
     </item>
     <item>
       <title>​KARI</title>
@@ -1707,14 +1714,7 @@
       <link>https://ws.tsl.rocks/corp/41f8b97252e726479ff8185f5f3be080a7d6b63477dd248727e2a7355c9f3807/</link>
       <pubDate>Sun, 22 Nov 2026 19:28:31 +0000</pubDate>
       <guid>https://ws.tsl.rocks/corp/41f8b97252e726479ff8185f5f3be080a7d6b63477dd248727e2a7355c9f3807/</guid>
-      <description>W:24 L:7 D:2 Bonus ✅ 36%</description>
-    </item>
-    <item>
-      <title>​Cerulean Star</title>
-      <link>https://ws.tsl.rocks/corp/63d77c8d633b9dec932ad5d0f5a8ceb371b865b1adbb221ed410c5a7ba7df203/</link>
-      <pubDate>Sun, 22 Nov 2026 18:28:26 +0000</pubDate>
-      <guid>https://ws.tsl.rocks/corp/63d77c8d633b9dec932ad5d0f5a8ceb371b865b1adbb221ed410c5a7ba7df203/</guid>
-      <description>W:93 L:42 D:0 Bonus ❌ 15%</description>
+      <description>W:24 L:7 D:2 Bonus ❌ 8%</description>
     </item>
     <item>
       <title>​GDZ</title>

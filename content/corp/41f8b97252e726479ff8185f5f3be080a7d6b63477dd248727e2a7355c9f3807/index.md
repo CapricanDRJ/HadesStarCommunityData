@@ -1,6 +1,6 @@
 ---
 title: ​Space Catz
-description: W:24 L:7 D:2 Bonus ✅ 36%
+description: W:24 L:7 D:2 Bonus ❌ 8%
 image: ./favicon.png
 Summary: ✅ 23 - 3 **Rabid Butterfly**
 date: 2026-11-22T19:28:31.000Z
@@ -15,7 +15,7 @@ date: 2026-11-22T19:28:31.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 36%
+### Whitestar Bonus ❌ 8%
 
 | Statistic | Value |
 | --- | --- |
