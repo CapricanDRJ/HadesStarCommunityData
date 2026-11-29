@@ -1,6 +1,6 @@
 ---
 title: ​BRhue
-description: W:46 L:159 D:1 Bonus ✅ 52%
+description: W:46 L:159 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 2 - 46 **Auscorp**
 date: 2026-11-21T22:42:00.000Z
@@ -20,7 +20,7 @@ Juntos somos mais fortes.
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

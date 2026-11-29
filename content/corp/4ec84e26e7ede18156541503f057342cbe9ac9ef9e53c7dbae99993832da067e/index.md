@@ -1,9 +1,9 @@
 ---
 title: ​Legion Prime
-description: W:32 L:28 D:0 Bonus ❌ 11%
+description: W:33 L:28 D:0 Bonus ✅ 42%
 image: ./favicon.png
-Summary: ❌ 10 - 24 **Mosaic**
-date: 2026-10-04T00:47:11.000Z
+Summary: ✅ 27 - 0 **太空的猫**
+date: 2026-11-29T00:14:54.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -17,14 +17,14 @@ S!
 ```
 <br>
 
-### Whitestar Bonus ❌ 11%
+### Whitestar Bonus ✅ 42%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1333 🔻  (-20)|
-| ELO Competitive | 1493 🔻  (-24)|
-| Total Matches | 60 |
-| Wins | 32 |
+| ELO Regular | 1340 🔺  (7)|
+| ELO Competitive | 1502 🔺  (9)|
+| Total Matches | 61 |
+| Wins | 33 |
 | Losses | 28 |
 | Draws | 0 |
 | Streak Record | 12 |
@@ -46,7 +46,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1790642831,1789550254,1788758604,1787531663,1786061893,1784858054,1782737011,1781406018,1780567837,1778544958,1777208899,1775973495,1774791260,1773709658,1772466193,1771290588,1770312644,1769299482,1768262896,1767464293,1766716788,1766152219,1765656790,1765216924,1756777747,1754361708,1752104783,1749520839,1747099769,1744677541,1742171162,1739464542,1734685600,1732398320,1731154325,1729856394,1727272223,1721281118,1719686494,1717657174,1717059090,1716051297,1715226553,1714244250,1713500042,1711939966,1711033718,1710424367,1709566531,1708489889,1707713396,1706601821,1705849934,1704749761,1703619215,1702737863,1702084475,1701550410,1700337103,1699382772];
+        let timestamps = [1795479294,1790642831,1789550254,1788758604,1787531663,1786061893,1784858054,1782737011,1781406018,1780567837,1778544958,1777208899,1775973495,1774791260,1773709658,1772466193,1771290588,1770312644,1769299482,1768262896,1767464293,1766716788,1766152219,1765656790,1765216924,1756777747,1754361708,1752104783,1749520839,1747099769,1744677541,1742171162,1739464542,1734685600,1732398320,1731154325,1729856394,1727272223,1721281118,1719686494,1717657174,1717059090,1716051297,1715226553,1714244250,1713500042,1711939966,1711033718,1710424367,1709566531,1708489889,1707713396,1706601821,1705849934,1704749761,1703619215,1702737863,1702084475,1701550410,1700337103,1699382772];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 | Opponent | Wins | Losses | Draws | Total Matches |
 | --- | --- | --- | --- | --- |
+| [太空的猫](https://ws.tsl.rocks/corp/f1b3865c7668756b1a2dc032cb0ee5a2a07a5fde35aca815f984551e08d92e09/) | 2 | 0 | 0 | 2 |
 | [АНДРОМЕДА](https://ws.tsl.rocks/corp/1e4e3bc5f21c0b6cd362f404b88f09e18e26a8c0134a31015d6d7577a7230dc9/) | 2 | 0 | 0 | 2 |
 
 ---
@@ -142,6 +143,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/11/29 | 27-0 | [太空的猫](https://ws.tsl.rocks/corp/f1b3865c7668756b1a2dc032cb0ee5a2a07a5fde35aca815f984551e08d92e09/) |
 | ❌ | 2026/10/04 | 10-24 | [Mosaic](https://ws.tsl.rocks/corp/d250101b49e076429c32c0592d9e908708353313c2a00ad7d540a9fe533418d7/) |
 | ✅ | 2026/09/21 | 26-6 | [Z\. O\. V\.](https://ws.tsl.rocks/corp/4f56534357f2407b25faee160f9dca4ee83b8f9ca4425ba472a47298faf54096/) |
 | ✅ | 2026/09/12 | 37-6 | [47підрозділССП](https://ws.tsl.rocks/corp/a8788ba9570f69df1db51d6de5c4c27666546d220234006a48fb8997a05ae63d/) |
@@ -209,5 +211,5 @@ Corporation ID: 4ec84e26e7ede18156541503f057342cbe9ac9ef9e53c7dbae99993832da067e
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1791074831"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1795911294"></span>
 </div>
