@@ -1,6 +1,6 @@
 ---
 title: ​Bastille FR
-description: W:31 L:33 D:1 Bonus ✅ 40%
+description: W:31 L:33 D:1 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ❌ 9 - 24 **Лунный Феникс**
 date: 2026-11-29T07:50:21.000Z
@@ -15,7 +15,7 @@ date: 2026-11-29T07:50:21.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |
