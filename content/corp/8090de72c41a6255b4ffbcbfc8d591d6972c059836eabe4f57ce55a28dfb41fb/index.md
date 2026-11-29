@@ -1,6 +1,6 @@
 ---
 title: ​红色太阳
-description: W:49 L:39 D:0 Bonus ✅ 42%
+description: W:49 L:39 D:0 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ❌ 17 - 20 **Бороская Имерия**
 date: 2026-11-28T19:24:32.000Z
@@ -15,7 +15,7 @@ date: 2026-11-28T19:24:32.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |

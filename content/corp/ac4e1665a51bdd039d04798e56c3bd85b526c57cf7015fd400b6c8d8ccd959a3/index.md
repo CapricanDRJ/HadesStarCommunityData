@@ -1,6 +1,6 @@
 ---
 title: ​63SALVADORES36
-description: W:101 L:112 D:7 Bonus ✅ 48%
+description: W:101 L:112 D:7 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ❌ 3 - 29 **新?的星际集团?**
 date: 2026-11-28T23:09:50.000Z
@@ -25,7 +25,7 @@ Discord: https://discord.gg/wnw8sSwy
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
