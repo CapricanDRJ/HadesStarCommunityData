@@ -1,9 +1,9 @@
 ---
 title: ​Milliways
-description: W:20 L:0 D:0 Bonus ✅ 34%
+description: W:22 L:0 D:0 Bonus ✅ 36%
 image: ./favicon.png
-Summary: ✅ 23 - 3 **attraction\.F**
-date: 2026-11-22T06:42:30.000Z
+Summary: ✅ 16 - 3 **九州·华夏**
+date: 2026-11-29T06:10:15.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,18 +15,18 @@ date: 2026-11-22T06:42:30.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 34%
+### Whitestar Bonus ✅ 36%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1455 🔺  (12)|
-| ELO Competitive | 1467 🔺  (29)|
-| Total Matches | 20 |
-| Wins | 20 |
+| ELO Regular | 1481 🔺  (10)|
+| ELO Competitive | 1493 🔺  (27)|
+| Total Matches | 22 |
+| Wins | 22 |
 | Losses | 0 |
 | Draws | 0 |
-| Streak | 20 |
-| Streak Record | 20 |
+| Streak | 22 |
+| Streak Record | 22 |
 | Flagship | 0 |
 
 ---
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1794897750,1794897450,1794302720,1794290407,1793689912,1793687810,1793082516,1793081014,1792483082,1792476475,1791889186,1791868763,1791264663,1791264663,1790663253,1790663253,1790068444,1789934769,1789456531,1789237218];
+        let timestamps = [1795500615,1795500315,1794897750,1794897450,1794302720,1794290407,1793689912,1793687810,1793082516,1793081014,1792483082,1792476475,1791889186,1791868763,1791264663,1791264663,1790663253,1790663253,1790068444,1789934769,1789456531,1789237218];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -143,6 +143,8 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/11/29 | 16-3 | [九州·华夏](https://ws.tsl.rocks/corp/b9cbe11f1e67c4fe116f0b88f6a09cd820c689366a96b35d8393a6ef34b8558f/) |
+| ✅ | 2026/11/29 | 15-5 | [Лютые](https://ws.tsl.rocks/corp/c9ffc70c2dcbfe9eaa3387645d404d9227b173de066bf09e0493d83aa4c9f053/) |
 | ✅ | 2026/11/22 | 23-3 | [attraction\.F](https://ws.tsl.rocks/corp/b2358fac70c7c1072563046f11245b78c51ec7b9bdf54e329487b89dfa60c371/) |
 | ✅ | 2026/11/22 | 33-2 | [Слава Украине\!](https://ws.tsl.rocks/corp/15bb6468a62584f5281a81614dde743b4bbf2196289e4c346da53f96e2e140c1/) |
 | ✅ | 2026/11/15 | 23-6 | [Hinterm Mars](https://ws.tsl.rocks/corp/a49fb97adf99c630611e791c8da7d8d9a198689fda80881a5e00e4b69b564bf7/) |
@@ -170,5 +172,5 @@ Corporation ID: e48335447f7a1ed2d2b87288c64986b3b102832a63554ad0696cdd39ac349b0f
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795329750"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1795932615"></span>
 </div>

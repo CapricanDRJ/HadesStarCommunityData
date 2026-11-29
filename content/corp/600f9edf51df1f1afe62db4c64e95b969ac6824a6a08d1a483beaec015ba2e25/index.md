@@ -1,9 +1,9 @@
 ---
 title: ​地球联合
-description: W:40 L:17 D:1 Bonus ✅ 46%
+description: W:42 L:17 D:1 Bonus ✅ 46%
 image: ./favicon.png
-Summary: ✅ 27 - 0 **The X \- Files**
-date: 2026-11-23T06:44:19.000Z
+Summary: ✅ 37 - 1 **Curiosity \+ Cat**
+date: 2026-11-29T06:20:16.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -27,14 +27,14 @@ QQ群号：742063070
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1377 🔺  (5)|
-| ELO Competitive | 1598 🔺  (7)|
-| Total Matches | 58 |
-| Wins | 40 |
+| ELO Regular | 1402 🔺  (15)|
+| ELO Competitive | 1623 🔺  (25)|
+| Total Matches | 60 |
+| Wins | 42 |
 | Losses | 17 |
 | Draws | 1 |
-| Streak | 10 |
-| Streak Record | 10 |
+| Streak | 12 |
+| Streak Record | 12 |
 | Flagship | 5 |
 
 ---
@@ -53,7 +53,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1794984259,1794980054,1794388627,1794384422,1793956338,1793950932,1793516295,1793510889,1793079211,1793076508,1792476475,1792476475,1792044194,1792044193,1791573848,1791564757,1791120174,1791109058,1790660081,1790657786,1790089657,1790071747,1789625956,1789624154,1789182564,1789181331,1788744187,1788729769,1788286006,1788262321,1768868294,1768867718,1768296839,1768296839,1767344692,1767344692,1766907563,1766898852,1766448181,1765968044,1765201537,1764577215,1723465846,1719661548,1719196374,1718594441,1713153897,1709461362,1707203555,1706434129,1705201728,1704615122,1704012594,1703413357,1702617046,1700626827,1700136333,1698701803];
+        let timestamps = [1795501216,1795501216,1794984259,1794980054,1794388627,1794384422,1793956338,1793950932,1793516295,1793510889,1793079211,1793076508,1792476475,1792476475,1792044194,1792044193,1791573848,1791564757,1791120174,1791109058,1790660081,1790657786,1790089657,1790071747,1789625956,1789624154,1789182564,1789181331,1788744187,1788729769,1788286006,1788262321,1768868294,1768867718,1768296839,1768296839,1767344692,1767344692,1766907563,1766898852,1766448181,1765968044,1765201537,1764577215,1723465846,1719661548,1719196374,1718594441,1713153897,1709461362,1707203555,1706434129,1705201728,1704615122,1704012594,1703413357,1702617046,1700626827,1700136333,1698701803];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -155,6 +155,8 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/11/29 | 37-1 | [Curiosity \+ Cat](https://ws.tsl.rocks/corp/c2982821577254a4ce2d996f53a2391f6f059ff79bbb14c29f9463269b4beebf/) |
+| ✅ | 2026/11/29 | 29-1 | [Kobol](https://ws.tsl.rocks/corp/cddf348d817603361afcf0dff01448937863b586e921963a8085f059a14b945a/) |
 | ✅ | 2026/11/23 | 27-0 | [The X \- Files](https://ws.tsl.rocks/corp/f13cb0ae2dbb0654a2067c8749f86bce49edc5b520bd391c7af11948f23a41fb/) |
 | ✅ | 2026/11/23 | 35-3 | [阿尔特拉集团](https://ws.tsl.rocks/corp/b44d9d872fc500197dc86de9d5038463acd771333da46a48b5b55cd33baea1cf/) |
 | ✅ | 2026/11/16 | 28-3 | [Space Dragons](https://ws.tsl.rocks/corp/56abc2a100d670fdde4dc7a34a284d429a863f45d8807422ae338faf806c81b9/) |
@@ -220,5 +222,5 @@ Corporation ID: 600f9edf51df1f1afe62db4c64e95b969ac6824a6a08d1a483beaec015ba2e25
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795416259"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1795933216"></span>
 </div>

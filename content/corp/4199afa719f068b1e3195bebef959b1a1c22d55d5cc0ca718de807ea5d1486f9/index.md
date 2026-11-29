@@ -1,9 +1,9 @@
 ---
 title: ​蓝色星系
-description: W:1 L:10 D:0 Bonus ❌ 12%
+description: W:2 L:10 D:0 Bonus ✅ 44%
 image: ./favicon.png
-Summary: ❌ 4 - 35 **SILVER TERRA**
-date: 2026-05-05T22:27:42.000Z
+Summary: ✅ 5 - 0 **Blackwater co\.**
+date: 2026-11-29T04:45:03.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -22,14 +22,14 @@ discord：https://discord.gg/eDKGV87N
 ```
 <br>
 
-### Whitestar Bonus ❌ 12%
+### Whitestar Bonus ✅ 44%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1103 🔻  (-7)|
-| ELO Competitive | 1158 🔻  (-2)|
-| Total Matches | 11 |
-| Wins | 1 |
+| ELO Regular | 1120 🔺  (17)|
+| ELO Competitive | 1173 🔺  (15)|
+| Total Matches | 12 |
+| Wins | 2 |
 | Losses | 10 |
 | Draws | 0 |
 | Flagship | 4 |
@@ -50,7 +50,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1777588062,1772377865,1768008227,1766817477,1766370358,1764738485,1764367900,1764191077,1740663559,1727680901,1699020962];
+        let timestamps = [1795495503,1777588062,1772377865,1768008227,1766817477,1766370358,1764738485,1764367900,1764191077,1740663559,1727680901,1699020962];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/11/29 | 5-0 | [Blackwater co\.](https://ws.tsl.rocks/corp/794eaa5b6c65cddf466d163571a24c2d603a005b4fad405a1237c19ed68edd7d/) |
 | ❌ | 2026/05/05 | 4-35 | [SILVER TERRA](https://ws.tsl.rocks/corp/60e0173f2a13dc7ad21bb11315df4bdc5f9bf97737ba3b89c0d035621fc2766f/) |
 | ❌ | 2026/03/06 | 5-17 | [VoidRunners](https://ws.tsl.rocks/corp/5d195a83bdec92e83e1f97ed8b05b35254ade000cd6ca979b81921c702b34a23/) |
 | ❌ | 2026/01/15 | 0-20 | [Eastern Front](https://ws.tsl.rocks/corp/b85c2704ee1257f24225de4e7290aa6b9c6804f07062fbc7008a58b8c0ab09a4/) |
@@ -159,5 +160,5 @@ Corporation ID: 4199afa719f068b1e3195bebef959b1a1c22d55d5cc0ca718de807ea5d1486f9
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1778020062"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1795927503"></span>
 </div>
