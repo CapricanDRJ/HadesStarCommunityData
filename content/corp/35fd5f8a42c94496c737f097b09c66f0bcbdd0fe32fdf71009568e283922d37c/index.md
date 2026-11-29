@@ -1,9 +1,9 @@
 ---
 title: ​New Horizons
-description: W:10 L:15 D:0 Bonus ❌ 8%
+description: W:10 L:16 D:0 Bonus ❌ 8%
 image: ./favicon.png
-Summary: ❌ 10 - 13 **Españoles**
-date: 2026-02-23T05:17:09.000Z
+Summary: ❌ 3 - 7 **ДИВЕРСАНТЫ**
+date: 2026-11-29T08:50:25.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -22,11 +22,11 @@ Neu vereint - das Beste aus Sol und Kobol, Cooler Konzern und im Kopf
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1196 🔻  (-13)|
-| ELO Competitive | 1283 🔻  (-6)|
-| Total Matches | 25 |
+| ELO Regular | 1195 🔻  (-2)|
+| ELO Competitive | 1283 🔻  (0)|
+| Total Matches | 26 |
 | Wins | 10 |
-| Losses | 15 |
+| Losses | 16 |
 | Draws | 0 |
 | Streak Record | 2 |
 | Flagship | 7 |
@@ -47,7 +47,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1771391829,1769255905,1768821138,1766581277,1766502858,1765796794,1765196789,1750075574,1745323014,1742801360,1740402727,1737379047,1726219365,1719222512,1716227363,1713183940,1713179132,1712575780,1711384080,1710176490,1707742240,1704716097,1701808278,1701097492,1699292019];
+        let timestamps = [1795510225,1771391829,1769255905,1768821138,1766581277,1766502858,1765796794,1765196789,1750075574,1745323014,1742801360,1740402727,1737379047,1726219365,1719222512,1716227363,1713183940,1713179132,1712575780,1711384080,1710176490,1707742240,1704716097,1701808278,1701097492,1699292019];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 | Opponent | Wins | Losses | Draws | Total Matches |
 | --- | --- | --- | --- | --- |
+| [ДИВЕРСАНТЫ](https://ws.tsl.rocks/corp/888c6867d19667e4ed2d1c33723960d52d5f92fd8a93eb6ff380d218604939fb/) | 0 | 2 | 0 | 2 |
 | [pirates spatial](https://ws.tsl.rocks/corp/3ff4602678e19275d9891fa0d9d34ecd5b9bfaf88bb39e35b30372cac2981a40/) | 0 | 2 | 0 | 2 |
 | [Hellfire Club](https://ws.tsl.rocks/corp/c7836cb5499149d8631d0f49b7e91f08f0cf47c3bd10a9492ad6a3f7c25d7eab/) | 1 | 2 | 0 | 3 |
 
@@ -144,6 +145,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/11/29 | 3-7 | [ДИВЕРСАНТЫ](https://ws.tsl.rocks/corp/888c6867d19667e4ed2d1c33723960d52d5f92fd8a93eb6ff380d218604939fb/) |
 | ❌ | 2026/02/23 | 10-13 | [Españoles](https://ws.tsl.rocks/corp/cf66069ff643cba9698afa591edab643607ea729973280dac06b6ea7e61e5ee2/) |
 | ✅ | 2026/01/29 | 48-34 | [Winged Pheonix](https://ws.tsl.rocks/corp/6b9f3e0b419f79343ffd4a8134703379db0e4591879151cbc3ef6a3ff825a2d3/) |
 | ❌ | 2026/01/24 | 2-31 | [Слава Украине\!](https://ws.tsl.rocks/corp/15bb6468a62584f5281a81614dde743b4bbf2196289e4c346da53f96e2e140c1/) |
@@ -176,5 +178,5 @@ Corporation ID: 35fd5f8a42c94496c737f097b09c66f0bcbdd0fe32fdf71009568e283922d37c
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1771823829"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1795942225"></span>
 </div>

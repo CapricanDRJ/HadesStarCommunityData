@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "Lord Gort"
-description: "ws: 12 μ: 26.27"
+description: "ws: 13 μ: 24.77"
 ---
-- **WhiteStars**: 12
-- **Eligible**: 10
-- **Rating**: 2.27
-- **μ**: 26.27  
-- **σ**: 8.00
-- W: 8, L: 4, T: 0
+- **WhiteStars**: 13
+- **Eligible**: 11
+- **Rating**: 0.82
+- **μ**: 24.77  
+- **σ**: 7.98
+- W: 8, L: 5, T: 0
 
 ---
 
@@ -28,6 +28,7 @@ description: "ws: 12 μ: 26.27"
 
 | Date | Corp | Score | Opponent |
 | --- | --- | --- | --- |
+| 2026-11-29 | [SNSS](https://ws.tsl.rocks/corp/ce1ae2e5f50044147f2bd8f656c00124d925211038e4ecd23d79c1bd724a8b45/) | 3-25 | [СССР](https://ws.tsl.rocks/corp/9291f24e53a2d2d23f3f2fa934a9db2247ebfc94e3a48666dbdf0e2d160c4cfd/) |
 | 2026-11-12 | [Moon Catchers](https://ws.tsl.rocks/corp/0625bb885137c3824ac346b97780181e23ee84562237eb345baa364f8d7d3c43/) | 0-44 | [\*СССР\*](https://ws.tsl.rocks/corp/65faf5c743dd419a1573d1c665f229a41f1724e27d160e5d2b01a4417a707e0e/) |
 | 2025-10-19 | [Bloodtide](https://ws.tsl.rocks/corp/45a33569cb3d53981db18893d92ddeaebd1f7bbc027226150f2c848f336f1905/) | 4-6 | [Españoles](https://ws.tsl.rocks/corp/cf66069ff643cba9698afa591edab643607ea729973280dac06b6ea7e61e5ee2/) |
 | 2025-10-13 | [Society of Sin](https://ws.tsl.rocks/corp/2ab9513a45f8770aca94fcf9a693b6d756a83063d99d3ffabacb6523ff638cc1/) | 3-29 | [Likapa](https://ws.tsl.rocks/corp/430376e86f786afe6d4201e70b5fd09f2cdd41ca6d81ee693737e3361c06a1f4/) |
