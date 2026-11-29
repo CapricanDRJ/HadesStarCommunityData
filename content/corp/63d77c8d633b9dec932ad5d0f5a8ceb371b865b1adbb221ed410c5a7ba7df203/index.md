@@ -1,6 +1,6 @@
 ---
 title: ​Cerulean Star
-description: W:93 L:42 D:0 Bonus ✅ 50%
+description: W:93 L:42 D:0 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ✅ 24 - 11 **共联·世界**
 date: 2026-11-22T18:28:26.000Z
@@ -18,7 +18,7 @@ riendly community. <b>Must Join Discord</b>
 <br>
 
 ### [Discord](https://discord.gg/Bc8e4RxtnJ)
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |
