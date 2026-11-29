@@ -1,6 +1,6 @@
 ---
 title: ​Deadspace
-description: W:89 L:95 D:0 Bonus ✅ 52%
+description: W:89 L:95 D:0 Bonus ✅ 54%
 image: ./favicon.png
 Summary: ✅ 13 - 9 **pirates spatial**
 date: 2026-11-29T09:55:29.000Z
@@ -25,7 +25,7 @@ Discord mandatory.  <b>EEpZuWf</b>
 <br>
 
 ### [Discord](https://discord.gg/EEpZuWf)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ✅ 54%
 
 | Statistic | Value |
 | --- | --- |

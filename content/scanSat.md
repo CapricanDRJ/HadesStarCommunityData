@@ -2,7 +2,7 @@
 layout: page
 title: Scanning Saturday
 description: Probability a Hades' Star corporation is scanning Saturday
-date: 2026-11-29T12:55:29.743Z
+date: 2026-11-29T15:55:30.088Z
 permalink: /sat/
 searchHidden: true
 ---
