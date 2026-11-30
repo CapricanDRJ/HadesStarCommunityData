@@ -1,6 +1,6 @@
 ---
 title: ​Españoles
-description: W:83 L:107 D:1 Bonus ✅ 52%
+description: W:83 L:107 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 8 - 20 **UAGC**
 date: 2026-11-30T05:16:52.000Z
@@ -19,7 +19,7 @@ Discord obligatorio: KAguMmM
 <br>
 
 ### [Discord](https://discord.gg/KAguMmM)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

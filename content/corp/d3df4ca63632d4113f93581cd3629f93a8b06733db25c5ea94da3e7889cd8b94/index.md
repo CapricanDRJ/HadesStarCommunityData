@@ -1,9 +1,9 @@
 ---
 title: ​GalaxyNova
-description: W:19 L:9 D:0 Bonus ❌ 9%
+description: W:19 L:10 D:0 Bonus ❌ 9%
 image: ./favicon.png
-Summary: ✅ 14 - 12 **РУССКИЕ ИДУТ**
-date: 2026-10-07T18:04:28.000Z
+Summary: ❌ 5 - 21 **Stargate Sg7**
+date: 2026-11-30T08:17:03.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -22,11 +22,11 @@ but no being mean and excluding... Aires adds: (unless in a blue star
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1335 🔺  (10)|
-| ELO Competitive | 1437 🔺  (10)|
-| Total Matches | 28 |
+| ELO Regular | 1319 🔻  (-16)|
+| ELO Competitive | 1431 🔻  (-6)|
+| Total Matches | 29 |
 | Wins | 19 |
-| Losses | 9 |
+| Losses | 10 |
 | Draws | 0 |
 | Streak Record | 6 |
 | Flagship | 5 |
@@ -47,7 +47,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1790964268,1789925153,1785889753,1782291156,1778859199,1771425775,1766608925,1764346427,1763510274,1761707562,1758459753,1754661897,1753858398,1752267049,1750706049,1748707409,1746441977,1725623183,1723493200,1719758313,1718908474,1716784417,1715614143,1713524979,1711503968,1709572842,1707435594,1704838414];
+        let timestamps = [1795594623,1790964268,1789925153,1785889753,1782291156,1778859199,1771425775,1766608925,1764346427,1763510274,1761707562,1758459753,1754661897,1753858398,1752267049,1750706049,1748707409,1746441977,1725623183,1723493200,1719758313,1718908474,1716784417,1715614143,1713524979,1711503968,1709572842,1707435594,1704838414];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -143,6 +143,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/11/30 | 5-21 | [Stargate Sg7](https://ws.tsl.rocks/corp/f0fadd303b5cb5e09aa473359c0f11f4e077acf35ab94cef2c850d3fa8162e81/) |
 | ✅ | 2026/10/07 | 14-12 | [РУССКИЕ ИДУТ](https://ws.tsl.rocks/corp/89fafb53a61f953c8bebb3561eff93b17078a70e95630788dd4b6d1c02794b37/) |
 | ❌ | 2026/09/25 | 4-9 | [BrinySeal](https://ws.tsl.rocks/corp/05ada6d14c0c53422b434d3d55b1440370f85e96f93c74992cb8c4eb8f5503ba/) |
 | ❌ | 2026/08/10 | 2-32 | [Regulus](https://ws.tsl.rocks/corp/2ac7f4a924f351d9e8a57c7bd7cb88bb810dd028acab61baf5f38f0ffc7cf559/) |
@@ -178,5 +179,5 @@ Corporation ID: d3df4ca63632d4113f93581cd3629f93a8b06733db25c5ea94da3e7889cd8b94
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1791396268"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796026623"></span>
 </div>
