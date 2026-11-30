@@ -1,9 +1,9 @@
 ---
 title: ​太阳系星盟
-description: W:10 L:7 D:2 Bonus ❌ 6%
+description: W:10 L:8 D:2 Bonus ❌ 6%
 image: ./favicon.png
-Summary: ↔️ 5 - 5 **Sunat\.**
-date: 2026-11-24T13:51:35.000Z
+Summary: ❌ 3 - 4 **ParalleL**
+date: 2026-11-30T18:22:46.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-11-24T13:51:35.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1241 🔻  (0)|
-| ELO Competitive | 1312 🔻  (-2)|
-| Total Matches | 19 |
+| ELO Regular | 1222 🔻  (-19)|
+| ELO Competitive | 1299 🔻  (-13)|
+| Total Matches | 20 |
 | Wins | 10 |
-| Losses | 7 |
+| Losses | 8 |
 | Draws | 2 |
 | Streak Record | 3 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795096295,1794671276,1794567344,1794126665,1794059673,1793538526,1793486562,1793022719,1792950129,1792462058,1792424805,1791808986,1791123780,1790604676,1787401866,1748267201,1747834466,1747361990,1746891517];
+        let timestamps = [1795630966,1795096295,1794671276,1794567344,1794126665,1794059673,1793538526,1793486562,1793022719,1792950129,1792462058,1792424805,1791808986,1791123780,1790604676,1787401866,1748267201,1747834466,1747361990,1746891517];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/11/30 | 3-4 | [ParalleL](https://ws.tsl.rocks/corp/b0d15e4f5192e204134729b5923bfc506025455da73f5f107bddc44e5d673b22/) |
 | ↔️ | 2026/11/24 | 5-5 | [Sunat\.](https://ws.tsl.rocks/corp/b5e4c85c4fa82637c82ad54be6551a9383eaeb40c8df386d51de2b7fafd6a562/) |
 | ❌ | 2026/11/19 | 1-23 | [自由之地](https://ws.tsl.rocks/corp/9366527781b6e83e1878fe70435b599eca95f395c04484b7862688bfce716c75/) |
 | ✅ | 2026/11/18 | 8-0 | [太阳系星盟·白星观测站](https://ws.tsl.rocks/corp/956fd97c2d6b7d9dc5c9859f2ca6e43bfdff0036065408f26bdd4bb179173499/) |
@@ -166,5 +167,5 @@ Corporation ID: 95985d5638e8398d249c8e1660b53ccf4b8c3227e16e61b8e0ee78a867db650d
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795528295"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796062966"></span>
 </div>
