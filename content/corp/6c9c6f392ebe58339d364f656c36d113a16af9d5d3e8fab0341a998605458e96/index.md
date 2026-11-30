@@ -1,9 +1,9 @@
 ---
 title: ​烽烟与黎明
-description: W:7 L:7 D:1 Bonus ❌ 7%
+description: W:7 L:8 D:1 Bonus ❌ 7%
 image: ./favicon.png
-Summary: ❌ 1 - 11 **ༀᅗBAR ESTELARᅗༀ**
-date: 2026-11-21T18:51:42.000Z
+Summary: ❌ 1 - 3 **何为真理**
+date: 2026-11-30T12:37:55.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-11-21T18:51:42.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1194 🔻  (-8)|
-| ELO Competitive | 1248 🔻  (-6)|
-| Total Matches | 15 |
+| ELO Regular | 1180 🔻  (-13)|
+| ELO Competitive | 1239 🔻  (-9)|
+| Total Matches | 16 |
 | Wins | 7 |
-| Losses | 7 |
+| Losses | 8 |
 | Draws | 1 |
 | Streak Record | 3 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1794855102,1793181075,1792672690,1791900903,1790822470,1790358035,1787553291,1787034140,1786517359,1786061925,1785811640,1785598911,1785142850,1784709046,1784084433];
+        let timestamps = [1795610275,1794855102,1793181075,1792672690,1791900903,1790822470,1790358035,1787553291,1787034140,1786517359,1786061925,1785811640,1785598911,1785142850,1784709046,1784084433];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/11/30 | 1-3 | [何为真理](https://ws.tsl.rocks/corp/862e97c5edefda9591478c11e2d99c48c2f37740e56655e0ef0a9c583ade4507/) |
 | ❌ | 2026/11/21 | 1-11 | [ༀᅗBAR ESTELARᅗༀ](https://ws.tsl.rocks/corp/874716e0cba92e65a541f6751246b0fa1d503d7ee2b00dcde1ab424af30190be/) |
 | ↔️ | 2026/11/02 | 0-0 | [黑色长城](https://ws.tsl.rocks/corp/8494a7ecc96c5cc06e4d9c7824f2c0cf9fde23e2878b0305b618382fb4068005/) |
 | ❌ | 2026/10/27 | 0-8 | [Ereboros](https://ws.tsl.rocks/corp/659c9483e8d58c64c3232eaad0b4f15ed93734dd2bef77a111251a4360163e55/) |
@@ -157,5 +158,5 @@ Corporation ID: 6c9c6f392ebe58339d364f656c36d113a16af9d5d3e8fab0341a998605458e96
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795287102"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796042275"></span>
 </div>

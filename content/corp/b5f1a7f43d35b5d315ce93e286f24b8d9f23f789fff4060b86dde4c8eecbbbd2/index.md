@@ -1,6 +1,6 @@
 ---
 title: ​长安三万里
-description: W:2 L:9 D:1 Bonus ✅ 30%
+description: W:2 L:9 D:1 Bonus ❌ 5%
 image: ./favicon.png
 Summary: ✅ 1 - 0 **新星帝国属－涵空阁集团**
 date: 2026-11-23T11:59:39.000Z
@@ -15,7 +15,7 @@ date: 2026-11-23T11:59:39.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 30%
+### Whitestar Bonus ❌ 5%
 
 | Statistic | Value |
 | --- | --- |
