@@ -1,6 +1,6 @@
 ---
 title: ​ITALIA
-description: W:100 L:8 D:2 Bonus ✅ 48%
+description: W:100 L:8 D:2 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 19 - 6 **Curiosity \+ Cat**
 date: 2026-11-23T05:19:13.000Z
@@ -17,7 +17,7 @@ ui giàce NONNA DI CAPPUCCETTO.
 <br>
 
 ### [Discord](https://discord.gg/https://discord.gg/WWfeyVes)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
