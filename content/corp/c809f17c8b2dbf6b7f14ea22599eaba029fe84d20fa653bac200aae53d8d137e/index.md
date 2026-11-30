@@ -1,9 +1,9 @@
 ---
 title: ​星落※
-description: W:0 L:2 D:0 Bonus ❌ 2%
+description: W:1 L:2 D:0 Bonus ✅ 26%
 image: ./favicon.png
-Summary: ❌ 3 - 6 **New YuGiOh**
-date: 2026-08-27T03:38:51.000Z
+Summary: ✅ 10 - 0 **Sunat\.**
+date: 2026-11-30T14:47:30.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-08-27T03:38:51.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 2%
+### Whitestar Bonus ✅ 26%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1180 🔻  (-5)|
-| ELO Competitive | 1183 🔻  (-2)|
-| Total Matches | 2 |
-| Wins | 0 |
+| ELO Regular | 1197 🔺  (18)|
+| ELO Competitive | 1201 🔺  (19)|
+| Total Matches | 3 |
+| Wins | 1 |
 | Losses | 2 |
 | Draws | 0 |
 | Flagship | 0 |
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1787369931,1786684395];
+        let timestamps = [1795618050,1787369931,1786684395];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/11/30 | 10-0 | [Sunat\.](https://ws.tsl.rocks/corp/b5e4c85c4fa82637c82ad54be6551a9383eaeb40c8df386d51de2b7fafd6a562/) |
 | ❌ | 2026/08/27 | 3-6 | [New YuGiOh](https://ws.tsl.rocks/corp/14dfb83015e3c431e3b62aa4d0a6966657e5a34996e34d185efb92f703eda337/) |
 | ❌ | 2026/08/19 | 0-11 | [Mondluftschiff](https://ws.tsl.rocks/corp/c4a20b57732f04c435c2003581298d68f4600ec3813311912cc74115e566fe53/) |
 
@@ -143,5 +144,5 @@ Corporation ID: c809f17c8b2dbf6b7f14ea22599eaba029fe84d20fa653bac200aae53d8d137e
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1787801931"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796050050"></span>
 </div>

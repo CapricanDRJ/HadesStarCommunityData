@@ -1,6 +1,6 @@
 ---
 title: ​Mass Effect
-description: W:77 L:67 D:1 Bonus ✅ 46%
+description: W:77 L:67 D:1 Bonus ✅ 48%
 image: ./favicon.png
 Summary: ✅ 14 - 3 **The X \- Files**
 date: 2026-11-30T00:21:35.000Z
@@ -18,7 +18,7 @@ Just come and play to the rules!
 ```
 <br>
 
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ✅ 48%
 
 | Statistic | Value |
 | --- | --- |
