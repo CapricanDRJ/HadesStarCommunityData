@@ -1,6 +1,6 @@
 ---
 title: ​three kitties
-description: W:133 L:105 D:7 Bonus ✅ 52%
+description: W:133 L:105 D:7 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 24 - 0 **日月星辰**
 date: 2026-11-23T02:14:00.000Z
@@ -17,7 +17,7 @@ e Infos on Discord or at: hadestitans.com
 <br>
 
 ### [Discord](https://discord.gg/YPC7XenfdY)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
