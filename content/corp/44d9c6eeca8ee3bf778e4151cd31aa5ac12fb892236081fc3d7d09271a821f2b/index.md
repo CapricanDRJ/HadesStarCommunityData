@@ -1,9 +1,9 @@
 ---
 title: ​Quantum Mass
-description: W:24 L:10 D:0 Bonus ✅ 36%
+description: W:25 L:10 D:0 Bonus ✅ 36%
 image: ./favicon.png
-Summary: ✅ 22 - 3 **红日初升，其道大光**
-date: 2026-11-28T13:44:01.000Z
+Summary: ✅ 6 - 0 **Éire**
+date: 2026-11-29T23:26:31.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,12 +19,13 @@ date: 2026-11-28T13:44:01.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1311 🔺  (6)|
+| ELO Regular | 1322 🔺  (10)|
 | ELO Competitive | 1465 🔺  (16)|
-| Total Matches | 34 |
-| Wins | 24 |
+| Total Matches | 35 |
+| Wins | 25 |
 | Losses | 10 |
 | Draws | 0 |
+| Streak | 2 |
 | Streak Record | 6 |
 | Flagship | 0 |
 
@@ -44,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795441441,1794937102,1794917572,1794362383,1794241113,1793712738,1793667990,1793095133,1793092429,1792319354,1792271606,1791732691,1791722173,1791151420,1791149018,1790635622,1790634121,1790051324,1790044716,1789546649,1789532546,1788955999,1788940678,1788365614,1788344883,1787840759,1787832704,1787339682,1787296184,1786798268,1786795564,1786270992,1786265585,1785781596];
+        let timestamps = [1795562791,1795441441,1794937102,1794917572,1794362383,1794241113,1793712738,1793667990,1793095133,1793092429,1792319354,1792271606,1791732691,1791722173,1791151420,1791149018,1790635622,1790634121,1790051324,1790044716,1789546649,1789532546,1788955999,1788940678,1788365614,1788344883,1787840759,1787832704,1787339682,1787296184,1786798268,1786795564,1786270992,1786265585,1785781596];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +142,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/11/29 | 6-0 | [Éire](https://ws.tsl.rocks/corp/74393f0f95cc25aa4f5d27a9895c29d439253fab515af13794ff0a990dcba856/) |
 | ✅ | 2026/11/28 | 22-3 | [红日初升，其道大光](https://ws.tsl.rocks/corp/1be1009eb158cf7402aa36511acaab9c9400d087f4d4ee443f768ccb6b163921/) |
 | ❌ | 2026/11/22 | 8-10 | [imperio viltrum](https://ws.tsl.rocks/corp/1a05510a2d3a1b3ace3e9e8a00750bf17d53a3cd2d4c6d846f98d54658ffd17f/) |
 | ✅ | 2026/11/22 | 23-3 | [Bastille FR](https://ws.tsl.rocks/corp/910f3de039463150a8be5828e846a65c435f5ee4a5ae8ec2d27ab040614e5aa8/) |
@@ -182,5 +184,5 @@ Corporation ID: 44d9c6eeca8ee3bf778e4151cd31aa5ac12fb892236081fc3d7d09271a821f2b
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795873441"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1795994791"></span>
 </div>

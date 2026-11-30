@@ -1,9 +1,9 @@
 ---
 title: ​Vega Conflict
-description: W:34 L:29 D:0 Bonus ❌ 11%
+description: W:34 L:30 D:0 Bonus ❌ 11%
 image: ./favicon.png
-Summary: ❌ 0 - 30 **RUFORS**
-date: 2026-11-18T18:36:21.000Z
+Summary: ❌ 2 - 10 **White Dwarf**
+date: 2026-11-30T00:21:35.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -20,11 +20,11 @@ ion. Team focused; total support. Growing fast!
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1287 🔻  (-10)|
-| ELO Competitive | 1473 🔻  (-9)|
-| Total Matches | 63 |
+| ELO Regular | 1279 🔻  (-8)|
+| ELO Competitive | 1471 🔻  (-2)|
+| Total Matches | 64 |
 | Wins | 34 |
-| Losses | 29 |
+| Losses | 30 |
 | Draws | 0 |
 | Streak Record | 4 |
 | Flagship | 6 |
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1794594981,1793181675,1792308236,1791679215,1790854611,1789254949,1788280949,1785882844,1784888691,1783696884,1780986316,1778859199,1778258924,1777038531,1776137835,1773777858,1772823079,1771319724,1769065705,1768621333,1768003290,1766773578,1761851178,1759219596,1756801479,1756019527,1754361708,1749777765,1749558396,1748355542,1747427305,1747164677,1746306760,1745351870,1744562449,1743308369,1742064179,1740931926,1740006056,1737360717,1734336159,1731825279,1730628683,1729433306,1728810600,1727526747,1725869901,1724725607,1723946373,1722772869,1721565092,1720522241,1719861390,1719272704,1718560788,1715555561,1713763224,1712570071,1711325494,1710759701,1705248610,1702289450,1699897040];
+        let timestamps = [1795566095,1794594981,1793181675,1792308236,1791679215,1790854611,1789254949,1788280949,1785882844,1784888691,1783696884,1780986316,1778859199,1778258924,1777038531,1776137835,1773777858,1772823079,1771319724,1769065705,1768621333,1768003290,1766773578,1761851178,1759219596,1756801479,1756019527,1754361708,1749777765,1749558396,1748355542,1747427305,1747164677,1746306760,1745351870,1744562449,1743308369,1742064179,1740931926,1740006056,1737360717,1734336159,1731825279,1730628683,1729433306,1728810600,1727526747,1725869901,1724725607,1723946373,1722772869,1721565092,1720522241,1719861390,1719272704,1718560788,1715555561,1713763224,1712570071,1711325494,1710759701,1705248610,1702289450,1699897040];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 | Opponent | Wins | Losses | Draws | Total Matches |
 | --- | --- | --- | --- | --- |
+| [White Dwarf](https://ws.tsl.rocks/corp/02293e0ec2e4f96dcdcf4551de1cfa6a278a4c53ac62e80c4212912fa4eda15b/) | 0 | 2 | 0 | 2 |
 | [Newbs](https://ws.tsl.rocks/corp/86135933491fcabc312904612bdca55124f9265aa6a5f3cb42f66427020fdb0b/) | 0 | 2 | 0 | 2 |
 | [Stellaris](https://ws.tsl.rocks/corp/957f987a0920391d39769d5b2540f55eb7102778a12d395599ed7a4a7985e342/) | 2 | 0 | 0 | 2 |
 | [The Allegiant](https://ws.tsl.rocks/corp/1c4cfbcf7902769aff100297d9174153f4c0528ed07918ba494f763a1315ffc6/) | 1 | 1 | 0 | 2 |
@@ -146,6 +147,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/11/30 | 2-10 | [White Dwarf](https://ws.tsl.rocks/corp/02293e0ec2e4f96dcdcf4551de1cfa6a278a4c53ac62e80c4212912fa4eda15b/) |
 | ❌ | 2026/11/18 | 0-30 | [RUFORS](https://ws.tsl.rocks/corp/f1e7f82e284c8233985039ea19544dbfa937f38f2315e9ad6a1d037423071b6d/) |
 | ✅ | 2026/11/02 | 33-8 | [HIGH COMMAND](https://ws.tsl.rocks/corp/c301e344c877e869eedde9888fe0c1444bdf2c7c7750699fdf80745b983795a2/) |
 | ❌ | 2026/10/23 | 3-26 | [\*СССР\*](https://ws.tsl.rocks/corp/65faf5c743dd419a1573d1c665f229a41f1724e27d160e5d2b01a4417a707e0e/) |
@@ -216,5 +218,5 @@ Corporation ID: 396ceafad44127f2e9dfb94934dc27154c6f97f6bc60832af6cb17791fd7369b
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795026981"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1795998095"></span>
 </div>

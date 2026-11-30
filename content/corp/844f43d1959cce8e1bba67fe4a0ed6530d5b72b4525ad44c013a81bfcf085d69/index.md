@@ -1,9 +1,9 @@
 ---
 title: ​Wolf - Star
-description: W:14 L:1 D:0 Bonus ❌ 7%
+description: W:15 L:1 D:0 Bonus ✅ 34%
 image: ./favicon.png
-Summary: ❌ 0 - 19 **Extinct Honor**
-date: 2026-11-29T18:01:06.000Z
+Summary: ✅ 1 - 0 **Dominion**
+date: 2026-11-29T22:05:38.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-11-29T18:01:06.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 7%
+### Whitestar Bonus ✅ 34%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1319 🔻  (-18)|
-| ELO Competitive | 1348 🔻  (-18)|
-| Total Matches | 15 |
-| Wins | 14 |
+| ELO Regular | 1330 🔺  (11)|
+| ELO Competitive | 1381 🔺  (14)|
+| Total Matches | 16 |
+| Wins | 15 |
 | Losses | 1 |
 | Draws | 0 |
 | Streak Record | 14 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795543266,1793093030,1793091256,1792480578,1792479778,1791888886,1791883780,1791278766,1791276641,1790688881,1790659348,1790078657,1789471694,1788941880,1788509225];
+        let timestamps = [1795557938,1795543266,1793093030,1793091256,1792480578,1792479778,1791888886,1791883780,1791278766,1791276641,1790688881,1790659348,1790078657,1789471694,1788941880,1788509225];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/11/29 | 1-0 | [Dominion](https://ws.tsl.rocks/corp/b21694860ba07663daf94aff0e0f35e80ab28f41fd94d70e3caee0aa6bacbb12/) |
 | ❌ | 2026/11/29 | 0-19 | [Extinct Honor](https://ws.tsl.rocks/corp/397dd8d1470363f4474fd0c9564a0eaa50a2ea0e1fccf83244240e73f0b9d39d/) |
 | ✅ | 2026/11/01 | 8-0 | [Bastille FR](https://ws.tsl.rocks/corp/910f3de039463150a8be5828e846a65c435f5ee4a5ae8ec2d27ab040614e5aa8/) |
 | ✅ | 2026/11/01 | 2-0 | [11th Engineers](https://ws.tsl.rocks/corp/7341e9a33a1baf2162870c795632dcd551d3c624b06456dac041fa049ba67a9a/) |
@@ -162,5 +163,5 @@ Corporation ID: 844f43d1959cce8e1bba67fe4a0ed6530d5b72b4525ad44c013a81bfcf085d69
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795975266"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1795989938"></span>
 </div>
