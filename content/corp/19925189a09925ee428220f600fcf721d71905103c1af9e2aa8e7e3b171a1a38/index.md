@@ -1,6 +1,6 @@
 ---
 title: ​First Legion
-description: W:129 L:125 D:3 Bonus ✅ 52%
+description: W:129 L:125 D:3 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 0 - 30 **Bacon Warriors**
 date: 2026-11-28T05:28:26.000Z
@@ -17,7 +17,7 @@ Sister corporations: TeddisaurusWrex, Armored Union
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
