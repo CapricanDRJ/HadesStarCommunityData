@@ -1,9 +1,9 @@
 ---
 title: ​Крайний Космос
-description: W:0 L:5 D:1 Bonus ❌ 
+description: W:0 L:6 D:1 Bonus ❌ 
 image: ./favicon.png
-Summary: ❌ 0 - 14 **伪天星集团**
-date: 2026-08-01T02:45:22.000Z
+Summary: ❌ 0 - 19 **CERBERUS SYSTEM**
+date: 2026-12-01T04:04:18.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-08-01T02:45:22.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1132 🔻  (-13)|
-| ELO Competitive | 1156 🔻  (-14)|
-| Total Matches | 6 |
+| ELO Regular | 1127 🔻  (-5)|
+| ELO Competitive | 1154 🔻  (-2)|
+| Total Matches | 7 |
 | Wins | 0 |
-| Losses | 5 |
+| Losses | 6 |
 | Draws | 1 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1785120322,1768812125,1768276413,1766089578,1765566048,1765080424];
+        let timestamps = [1795665858,1785120322,1768812125,1768276413,1766089578,1765566048,1765080424];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/01 | 0-19 | [CERBERUS SYSTEM](https://ws.tsl.rocks/corp/84ca35f0e6e24150613333f78670b8bb6e27010a69920dd6ee7cf671087a3976/) |
 | ❌ | 2026/08/01 | 0-14 | [伪天星集团](https://ws.tsl.rocks/corp/53966bd236f5b18d9f651eff62ee3583704ef3016e1caa8ec7252ee1ed810231/) |
 | ❌ | 2026/01/24 | 0-6 | [Слава Украине\!](https://ws.tsl.rocks/corp/15bb6468a62584f5281a81614dde743b4bbf2196289e4c346da53f96e2e140c1/) |
 | ❌ | 2026/01/18 | 0-16 | [Russian space 3](https://ws.tsl.rocks/corp/e801d288bf6d95e9705e8f7d791fdcb030abe8bebaf2980bc32fb453f95575d7/) |
@@ -147,5 +148,5 @@ Corporation ID: cb6a7b09567ca53ee45ba6683fd73a8e81466a2b21f7ac38cd09226932bed472
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1785552322"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796097858"></span>
 </div>

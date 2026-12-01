@@ -1,6 +1,6 @@
 ---
 title: ​Team Elite
-description: W:35 L:25 D:1 Bonus ✅ 50%
+description: W:35 L:25 D:1 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ❌ 1 - 30 **IX Легион**
 date: 2026-11-29T06:25:16.000Z
@@ -18,7 +18,7 @@ tive, no stress on speed. WS players wanted. Discord: https://discord
 <br>
 
 ### [Discord](https://discord.gg/https://discord.com/invite/2anpCUHkET)
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |
