@@ -1,9 +1,9 @@
 ---
 title: ​CORE INFLICTION
-description: W:5 L:8 D:0 Bonus ✅ 40%
+description: W:6 L:8 D:0 Bonus ✅ 40%
 image: ./favicon.png
-Summary: ✅ 7 - 0 **CORPORATION**
-date: 2026-12-01T08:33:42.000Z
+Summary: ✅ 4 - 1 **Страж Галактики**
+date: 2026-12-01T12:33:58.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -24,12 +24,13 @@ Project for Permanent Peace
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1192 🔺  (18)|
+| ELO Regular | 1204 🔺  (12)|
 | ELO Competitive | 1235 🔺  (17)|
-| Total Matches | 13 |
-| Wins | 5 |
+| Total Matches | 14 |
+| Wins | 6 |
 | Losses | 8 |
 | Draws | 0 |
+| Streak | 2 |
 | Streak Record | 2 |
 | Flagship | 6 |
 
@@ -49,7 +50,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795682022,1795085781,1794477238,1793889602,1793230666,1792667425,1792053504,1791437389,1790835086,1790162771,1789715166,1789225498,1701919177];
+        let timestamps = [1795696438,1795682022,1795085781,1794477238,1793889602,1793230666,1792667425,1792053504,1791437389,1790835086,1790162771,1789715166,1789225498,1701919177];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -145,6 +146,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/01 | 4-1 | [Страж Галактики](https://ws.tsl.rocks/corp/ab4f340d0afdb0896e9ea68431795c811edc1afc130d1e15d53b78abfaf1bace/) |
 | ✅ | 2026/12/01 | 7-0 | [CORPORATION](https://ws.tsl.rocks/corp/e62cf4475620e696f2b0371ab2ecab802b6a0e02fb76a6adc05a14aa2fc9d49e/) |
 | ❌ | 2026/11/24 | 3-8 | [九州·华夏](https://ws.tsl.rocks/corp/b9cbe11f1e67c4fe116f0b88f6a09cd820c689366a96b35d8393a6ef34b8558f/) |
 | ✅ | 2026/11/17 | 6-3 | [Mondluftschiff](https://ws.tsl.rocks/corp/c4a20b57732f04c435c2003581298d68f4600ec3813311912cc74115e566fe53/) |
@@ -165,5 +167,5 @@ Corporation ID: 3f19dc83ca1c752b1580721e286ad8904ba9035827b1efc238a25d7f62179b62
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796114022"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796128438"></span>
 </div>
