@@ -1,9 +1,9 @@
 ---
 title: ​Selerium
-description: W:1 L:6 D:0 Bonus ❌ 
+description: W:1 L:7 D:0 Bonus ❌ 
 image: ./favicon.png
-Summary: ❌ 0 - 15 **第二序列**
-date: 2026-01-25T00:58:42.000Z
+Summary: ❌ 0 - 11 **Солнечные Ветры**
+date: 2026-12-01T19:54:32.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-01-25T00:58:42.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1128 🔻  (-13)|
-| ELO Competitive | 1140 🔻  (-13)|
-| Total Matches | 7 |
+| ELO Regular | 1117 🔻  (-11)|
+| ELO Competitive | 1130 🔻  (-10)|
+| Total Matches | 8 |
 | Wins | 1 |
-| Losses | 6 |
+| Losses | 7 |
 | Draws | 0 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1768870722,1768364145,1767818586,1763825138,1762086131,1756501478,1755976266];
+        let timestamps = [1795722872,1768870722,1768364145,1767818586,1763825138,1762086131,1756501478,1755976266];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/01 | 0-11 | [Солнечные Ветры](https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/) |
 | ❌ | 2026/01/25 | 0-15 | [第二序列](https://ws.tsl.rocks/corp/9c896c190373624429cea28887369599197907f85402590a3adbe1f16f804e07/) |
 | ❌ | 2026/01/19 | 0-5 | [Новички](https://ws.tsl.rocks/corp/972be02f6d0b8abd990454b2ae98e12181668ba96252a4747a4899744a7d9dc6/) |
 | ❌ | 2026/01/12 | 0-9 | [REAPERS](https://ws.tsl.rocks/corp/002d1cec93c525f87fb91bba57f25d636bf977c73b34f16b2eedc4cf04d26ebb/) |
@@ -148,5 +149,5 @@ Corporation ID: fe891afa0c4737cff1e5e7b8cd019f384c5c886148577182a92ef575e56c2490
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1769302722"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796154872"></span>
 </div>
