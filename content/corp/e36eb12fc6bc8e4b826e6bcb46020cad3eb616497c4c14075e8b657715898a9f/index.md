@@ -1,6 +1,6 @@
 ---
 title: ​INFINITY STAR
-description: W:41 L:77 D:1 Bonus ✅ 46%
+description: W:41 L:77 D:1 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ✅ 12 - 8 **Death Star llc\.**
 date: 2026-11-23T22:10:33.000Z
@@ -16,7 +16,7 @@ Lost in Space...? Dann komm zu uns!
 <br>
 
 ### [Discord](https://discord.gg/qZFjFeg5wP)
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |
