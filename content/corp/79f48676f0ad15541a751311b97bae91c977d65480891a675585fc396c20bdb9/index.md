@@ -1,9 +1,9 @@
 ---
 title: ​初始之音
-description: W:14 L:16 D:0 Bonus ✅ 32%
+description: W:14 L:17 D:0 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ✅ 49 - 13 **UFO**
-date: 2026-11-29T00:29:55.000Z
+Summary: ❌ 3 - 13 **E\.T\.A**
+date: 2026-12-02T06:10:09.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,13 +19,12 @@ date: 2026-11-29T00:29:55.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1174 🔺  (8)|
+| ELO Regular | 1164 🔻  (-10)|
 | ELO Competitive | 1262 🔺  (14)|
-| Total Matches | 30 |
+| Total Matches | 31 |
 | Wins | 14 |
-| Losses | 16 |
+| Losses | 17 |
 | Draws | 0 |
-| Streak | 3 |
 | Streak Record | 4 |
 | Flagship | 2 |
 
@@ -45,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795480195,1794705218,1793743981,1724591276,1724570238,1721400113,1719023260,1719021098,1718450492,1718357791,1717998962,1717563325,1717111084,1716678638,1716237581,1716217447,1715772175,1715740933,1714049248,1713598576,1713590163,1713063146,1712654205,1712618756,1712181852,1712129263,1711725116,1711588400,1711156012,1710720948];
+        let timestamps = [1795759809,1795480195,1794705218,1793743981,1724591276,1724570238,1721400113,1719023260,1719021098,1718450492,1718357791,1717998962,1717563325,1717111084,1716678638,1716237581,1716217447,1715772175,1715740933,1714049248,1713598576,1713590163,1713063146,1712654205,1712618756,1712181852,1712129263,1711725116,1711588400,1711156012,1710720948];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -142,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/02 | 3-13 | [E\.T\.A](https://ws.tsl.rocks/corp/33dd13a30f1fb86a48aa1e97053cb0d1d12985b0fc5f258edb5f36632dd42082/) |
 | ✅ | 2026/11/29 | 49-13 | [UFO](https://ws.tsl.rocks/corp/920537bbdadc8e0f3ba0a5bf70b777bf8ca14cde8723f0364eb0a6c3a93eb685/) |
 | ✅ | 2026/11/20 | 23-0 | [HIGH COMMAND](https://ws.tsl.rocks/corp/c301e344c877e869eedde9888fe0c1444bdf2c7c7750699fdf80745b983795a2/) |
 | ✅ | 2026/11/08 | 36-2 | [Держава Русь](https://ws.tsl.rocks/corp/cbf11e25cee65a6c529251b7f47a35d9e4ba7bb9d640f384605541637e931672/) |
@@ -179,5 +179,5 @@ Corporation ID: 79f48676f0ad15541a751311b97bae91c977d65480891a675585fc396c20bdb9
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795912195"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796191809"></span>
 </div>

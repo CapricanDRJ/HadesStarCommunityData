@@ -1,9 +1,9 @@
 ---
 title: ​hades star萌新指引站
-description: W:18 L:17 D:4 Bonus ❌ 7%
+description: W:18 L:17 D:5 Bonus ❌ 7%
 image: ./favicon.png
-Summary: ❌ 0 - 10 **Star Blazers**
-date: 2026-07-02T05:08:48.000Z
+Summary: ↔️ 0 - 0 **Солнечные Ветры**
+date: 2026-12-02T04:40:04.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,12 +19,12 @@ date: 2026-07-02T05:08:48.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1211 🔻  (-16)|
-| ELO Competitive | 1273 🔻  (-9)|
-| Total Matches | 39 |
+| ELO Regular | 1212 🔺  (1)|
+| ELO Competitive | 1272 🔻  (0)|
+| Total Matches | 40 |
 | Wins | 18 |
 | Losses | 17 |
-| Draws | 4 |
+| Draws | 5 |
 | Streak Record | 5 |
 | Flagship | 4 |
 
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1782536928,1779426748,1767360015,1763198997,1762680412,1761829437,1761143244,1760705997,1759926446,1754729592,1743744731,1743081749,1742554613,1741774797,1738848814,1738814859,1738382103,1737870655,1737382354,1736869366,1732920208,1732057764,1731415404,1731232695,1730811688,1730208894,1729731699,1729205216,1728772928,1727960677,1727445008,1727010203,1726486839,1726044786,1725544157,1725078905,1724639060,1724206625,1723733000];
+        let timestamps = [1795754404,1782536928,1779426748,1767360015,1763198997,1762680412,1761829437,1761143244,1760705997,1759926446,1754729592,1743744731,1743081749,1742554613,1741774797,1738848814,1738814859,1738382103,1737870655,1737382354,1736869366,1732920208,1732057764,1731415404,1731232695,1730811688,1730208894,1729731699,1729205216,1728772928,1727960677,1727445008,1727010203,1726486839,1726044786,1725544157,1725078905,1724639060,1724206625,1723733000];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ↔️ | 2026/12/02 | 0-0 | [Солнечные Ветры](https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/) |
 | ❌ | 2026/07/02 | 0-10 | [Star Blazers](https://ws.tsl.rocks/corp/f179acb7b919d9d3185f1fcd66bb17d5e257feab5039bcbf6efb5c8cd6f5c057/) |
 | ↔️ | 2026/05/27 | 0-0 | [天之始](https://ws.tsl.rocks/corp/74f97ab890d598e052986c864057edf4f04537ea7e142a8dc3aebcf50de4adae/) |
 | ❌ | 2026/01/07 | 0-8 | [对，进就进人少的（分团）](https://ws.tsl.rocks/corp/69a860d3020745a9088fa70fa7ebc4caaa8a6181832961bcd607fbfa627203f3/) |
@@ -186,5 +187,5 @@ Corporation ID: 06feef105195a4e2ec026c0e3e2c62fce31204dfe6be8e4b26863935efbf8a50
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1782968928"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796186404"></span>
 </div>

@@ -1,6 +1,6 @@
 ---
 title: ​Terranova
-description: W:55 L:144 D:1 Bonus ✅ 54%
+description: W:55 L:144 D:1 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ❌ 1 - 13 **Schnuppenfarm**
 date: 2026-12-01T01:23:16.000Z
@@ -16,7 +16,7 @@ date: 2026-12-01T01:23:16.000Z
 <br>
 
 ### [Discord](https://discord.gg/SUVSGGYGz2)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

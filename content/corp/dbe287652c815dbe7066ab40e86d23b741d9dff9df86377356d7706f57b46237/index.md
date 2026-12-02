@@ -1,9 +1,9 @@
 ---
 title: ​Eternal
-description: W:1 L:3 D:0 Bonus ❌ 
+description: W:1 L:4 D:0 Bonus ❌ 
 image: ./favicon.png
-Summary: ✅ 1 - 0 **Милый дом**
-date: 2025-11-04T21:01:30.000Z
+Summary: ❌ 0 - 18 **Red Dawn**
+date: 2026-12-02T05:48:18.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2025-11-04T21:01:30.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1181 🔺  (22)|
-| ELO Competitive | 1198 🔺  (23)|
-| Total Matches | 4 |
+| ELO Regular | 1172 🔻  (-9)|
+| ELO Competitive | 1195 🔻  (-3)|
+| Total Matches | 5 |
 | Wins | 1 |
-| Losses | 3 |
+| Losses | 4 |
 | Draws | 0 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1761858090,1761414317,1760831303,1746399015];
+        let timestamps = [1795758498,1761858090,1761414317,1760831303,1746399015];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/02 | 0-18 | [Red Dawn](https://ws.tsl.rocks/corp/fee852a2530bc5e3cbe5b2a5fdb224d249eeceeb3688cfd71479344181831328/) |
 | ✅ | 2025/11/04 | 1-0 | [Милый дом](https://ws.tsl.rocks/corp/d908cbdc39ad7efc371d8e2683776f9c0961d8bd1c3959d1db2a2e0bac82cacc/) |
 | ❌ | 2025/10/30 | 1-24 | [星际公约组织](https://ws.tsl.rocks/corp/72e8750bccc297a8a97c53745622d1acc8a59cc5cb7618e58ce5bb12f98849d0/) |
 | ❌ | 2025/10/23 | 3-11 | [新星工程分团](https://ws.tsl.rocks/corp/32118ce6bd19b8bf3c71207205af9e433ae29cc8a80ebde0a608e508b6c37895/) |
@@ -145,5 +146,5 @@ Corporation ID: dbe287652c815dbe7066ab40e86d23b741d9dff9df86377356d7706f57b46237
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1762290090"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796190498"></span>
 </div>
