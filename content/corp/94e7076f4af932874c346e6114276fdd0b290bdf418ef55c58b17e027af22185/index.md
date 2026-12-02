@@ -1,9 +1,9 @@
 ---
 title: ​Будущее
-description: W:2 L:4 D:0 Bonus ❌ 4%
+description: W:2 L:5 D:0 Bonus ❌ 4%
 image: ./favicon.png
-Summary: ❌ 0 - 20 **Terran empire**
-date: 2026-11-11T04:37:00.000Z
+Summary: ❌ 2 - 9 **Germania**
+date: 2026-12-02T19:56:10.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-11-11T04:37:00.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1210 🔻  (-5)|
-| ELO Competitive | 1231 🔻  (0)|
-| Total Matches | 6 |
+| ELO Regular | 1187 🔻  (-23)|
+| ELO Competitive | 1213 🔻  (-18)|
+| Total Matches | 7 |
 | Wins | 2 |
-| Losses | 4 |
+| Losses | 5 |
 | Draws | 0 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1793939820,1793245686,1792050801,1791357184,1790720032,1790053727];
+        let timestamps = [1795809370,1793939820,1793245686,1792050801,1791357184,1790720032,1790053727];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/02 | 2-9 | [Germania](https://ws.tsl.rocks/corp/e088c9a1e761ef8c1f07a1d374886006b0ecace15d07b9549e3655729b630897/) |
 | ❌ | 2026/11/11 | 0-20 | [Terran empire](https://ws.tsl.rocks/corp/ca5552c1a800772ddb6671c92cdaed340e0dcac55d22809ed72c1ead2a701c2d/) |
 | ✅ | 2026/11/03 | 20-5 | [Stella☆Glow](https://ws.tsl.rocks/corp/86a894b97d55e4f65a3cec65d26d528341d8e70b186bcffa2e89f5f681e48396/) |
 | ❌ | 2026/10/20 | 5-24 | [自由之地](https://ws.tsl.rocks/corp/9366527781b6e83e1878fe70435b599eca95f395c04484b7862688bfce716c75/) |
@@ -147,5 +148,5 @@ Corporation ID: 94e7076f4af932874c346e6114276fdd0b290bdf418ef55c58b17e027af22185
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1794371820"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796241370"></span>
 </div>
