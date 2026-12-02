@@ -1,9 +1,9 @@
 ---
 title: ​Akatsuki
-description: W:7 L:1 D:0 Bonus ✅ 30%
+description: W:8 L:1 D:0 Bonus ✅ 30%
 image: ./favicon.png
-Summary: ✅ 14 - 0 **宇宙聯盟**
-date: 2026-11-26T13:20:10.000Z
+Summary: ✅ 6 - 3 **宇宙聯盟分團**
+date: 2026-12-02T09:00:20.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,14 +19,14 @@ date: 2026-11-26T13:20:10.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1288 🔺  (13)|
-| ELO Competitive | 1311 🔺  (16)|
-| Total Matches | 8 |
-| Wins | 7 |
+| ELO Regular | 1299 🔺  (10)|
+| ELO Competitive | 1321 🔺  (10)|
+| Total Matches | 9 |
+| Wins | 8 |
 | Losses | 1 |
 | Draws | 0 |
-| Streak | 6 |
-| Streak Record | 6 |
+| Streak | 7 |
+| Streak Record | 7 |
 | Flagship | 0 |
 
 ---
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795267210,1795255794,1794724739,1794032033,1793364079,1792801372,1792121691,1791320201];
+        let timestamps = [1795770020,1795267210,1795255794,1794724739,1794032033,1793364079,1792801372,1792121691,1791320201];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/02 | 6-3 | [宇宙聯盟分團](https://ws.tsl.rocks/corp/5e799aa429afe1c26044bf43ff4693145b19f195375f6d74ac76b9a15fb433fb/) |
 | ✅ | 2026/11/26 | 14-0 | [宇宙聯盟](https://ws.tsl.rocks/corp/430f8aef7e43dd238fa2cfd7551a778be7d5dfabeac7858dd425f605aa523ba6/) |
 | ✅ | 2026/11/26 | 6-2 | [宇宙聯盟](https://ws.tsl.rocks/corp/430f8aef7e43dd238fa2cfd7551a778be7d5dfabeac7858dd425f605aa523ba6/) |
 | ✅ | 2026/11/20 | 13-0 | [休闲、红、蓝、白养老集团。](https://ws.tsl.rocks/corp/fac6071b530004bf66357eb56cba721111e0a2ef159c0ff32e5ec2eea6574946/) |
@@ -156,5 +157,5 @@ Corporation ID: 0880fb62935100a6f3cdc0a0ef241c19a582d74e3886292dec7e096d3a518939
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795699210"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796202020"></span>
 </div>

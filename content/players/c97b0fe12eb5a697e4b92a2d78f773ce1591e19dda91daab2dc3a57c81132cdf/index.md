@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "TSABUKI-MASTUDA"
-description: "ws: 8 μ: 24.90"
+description: "ws: 9 μ: 24.12"
 ---
-- **WhiteStars**: 8
-- **Eligible**: 5
-- **Rating**: 0.43
-- **μ**: 24.90  
-- **σ**: 8.16
-- W: 3, L: 5, T: 0
+- **WhiteStars**: 9
+- **Eligible**: 6
+- **Rating**: -0.24
+- **μ**: 24.12  
+- **σ**: 8.12
+- W: 3, L: 6, T: 0
 
 ---
 
@@ -16,7 +16,7 @@ description: "ws: 8 μ: 24.90"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [Blood Hounds](https://ws.tsl.rocks/corp/e2741eb5c16b8ee8bb67a529e90c2891eaa23eddfb2a911cc0f3687d5a47c75e/) | 5 |
+| [Blood Hounds](https://ws.tsl.rocks/corp/e2741eb5c16b8ee8bb67a529e90c2891eaa23eddfb2a911cc0f3687d5a47c75e/) | 6 |
 
 ---
 
@@ -24,6 +24,7 @@ description: "ws: 8 μ: 24.90"
 
 | Date | Corp | Score | Opponent |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Blood Hounds](https://ws.tsl.rocks/corp/e2741eb5c16b8ee8bb67a529e90c2891eaa23eddfb2a911cc0f3687d5a47c75e/) | 3-19 | [северный шторм](https://ws.tsl.rocks/corp/6f96aa1102eb9f74854d6fec810da14ef1d04b0c3ce3e61044affea7ecb920dc/) |
 | 2026-09-03 | [Blood Hounds](https://ws.tsl.rocks/corp/e2741eb5c16b8ee8bb67a529e90c2891eaa23eddfb2a911cc0f3687d5a47c75e/) | 4-14 | [ДИВЕРСАНТЫ](https://ws.tsl.rocks/corp/888c6867d19667e4ed2d1c33723960d52d5f92fd8a93eb6ff380d218604939fb/) |
 | 2025-10-08 | [Blood Hounds](https://ws.tsl.rocks/corp/e2741eb5c16b8ee8bb67a529e90c2891eaa23eddfb2a911cc0f3687d5a47c75e/) | 6-3 | [СОЮЗ](https://ws.tsl.rocks/corp/068cec010bfee0723895562d4bf580b93628758a762b6918d384fef632d281ab/) |
 | 2025-10-02 | [Blood Hounds](https://ws.tsl.rocks/corp/e2741eb5c16b8ee8bb67a529e90c2891eaa23eddfb2a911cc0f3687d5a47c75e/) | 3-27 | [ДИВЕРСАНТЫ](https://ws.tsl.rocks/corp/888c6867d19667e4ed2d1c33723960d52d5f92fd8a93eb6ff380d218604939fb/) |

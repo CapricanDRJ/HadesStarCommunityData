@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "Itchieray"
-description: "ws: 3 μ: 24.36"
+description: "ws: 4 μ: 23.86"
 ---
-- **WhiteStars**: 3
-- **Eligible**: 3
-- **Rating**: -0.31
-- **μ**: 24.36  
-- **σ**: 8.22
-- W: 1, L: 2, T: 0
+- **WhiteStars**: 4
+- **Eligible**: 4
+- **Rating**: -0.69
+- **μ**: 23.86  
+- **σ**: 8.19
+- W: 1, L: 3, T: 0
 
 ---
 
@@ -16,7 +16,7 @@ description: "ws: 3 μ: 24.36"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [Blood Hounds](https://ws.tsl.rocks/corp/e2741eb5c16b8ee8bb67a529e90c2891eaa23eddfb2a911cc0f3687d5a47c75e/) | 3 |
+| [Blood Hounds](https://ws.tsl.rocks/corp/e2741eb5c16b8ee8bb67a529e90c2891eaa23eddfb2a911cc0f3687d5a47c75e/) | 4 |
 
 ---
 
@@ -24,6 +24,7 @@ description: "ws: 3 μ: 24.36"
 
 | Date | Corp | Score | Opponent |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Blood Hounds](https://ws.tsl.rocks/corp/e2741eb5c16b8ee8bb67a529e90c2891eaa23eddfb2a911cc0f3687d5a47c75e/) | 3-19 | [северный шторм](https://ws.tsl.rocks/corp/6f96aa1102eb9f74854d6fec810da14ef1d04b0c3ce3e61044affea7ecb920dc/) |
 | 2026-09-03 | [Blood Hounds](https://ws.tsl.rocks/corp/e2741eb5c16b8ee8bb67a529e90c2891eaa23eddfb2a911cc0f3687d5a47c75e/) | 13-27 | [ДИВЕРСАНТЫ](https://ws.tsl.rocks/corp/888c6867d19667e4ed2d1c33723960d52d5f92fd8a93eb6ff380d218604939fb/) |
 | 2025-10-08 | [Blood Hounds](https://ws.tsl.rocks/corp/e2741eb5c16b8ee8bb67a529e90c2891eaa23eddfb2a911cc0f3687d5a47c75e/) | 6-23 | [СОЮЗ](https://ws.tsl.rocks/corp/068cec010bfee0723895562d4bf580b93628758a762b6918d384fef632d281ab/) |
 | 2025-06-25 | [Blood Hounds](https://ws.tsl.rocks/corp/e2741eb5c16b8ee8bb67a529e90c2891eaa23eddfb2a911cc0f3687d5a47c75e/) | 28-12 | [Internationals](https://ws.tsl.rocks/corp/7ddbb3c057311d12ecc582b5767dc061653f6b7769ea81f82c752ec258aff6cc/) |
