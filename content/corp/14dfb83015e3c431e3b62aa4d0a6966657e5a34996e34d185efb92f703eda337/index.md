@@ -1,6 +1,6 @@
 ---
 title: ​New YuGiOh
-description: W:83 L:19 D:3 Bonus ❌ 14%
+description: W:83 L:19 D:3 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ❌ 3 - 34 **First Legion**
 date: 2026-12-01T21:34:39.000Z
@@ -15,7 +15,7 @@ date: 2026-12-01T21:34:39.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 14%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |
