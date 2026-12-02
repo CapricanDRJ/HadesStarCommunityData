@@ -1,6 +1,6 @@
 ---
 title: ​中华五千年
-description: W:34 L:20 D:2 Bonus ✅ 40%
+description: W:34 L:20 D:2 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ❌ 9 - 21 **白虹贯日**
 date: 2026-11-25T10:08:02.000Z
@@ -15,7 +15,7 @@ date: 2026-11-25T10:08:02.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |
