@@ -208034,4 +208034,16 @@
 {"serverId":"ff3b36757ea8b5e6","user1":"4c4d5c01c43904a7","user2":"","user3":"","user4":"","rsType":12.5,"timeStamp":1796224590,"queue":1},
 {"serverId":"c47e34593bd9e7f0","user1":"22a3e5f8d50c4ddc","user2":"","user3":"","user4":"","rsType":10.5,"timeStamp":1796225010,"queue":1},
 {"serverId":"c47e34593bd9e7f0","user1":"22a3e5f8d50c4ddc","user2":"","user3":"","user4":"","rsType":11.5,"timeStamp":1796225020,"queue":1},
-{"serverId":"ff3b36757ea8b5e6","user1":"820d0ab06c6133e3","user2":"","user3":"","user4":"","rsType":12.5,"timeStamp":1796225146,"queue":1}]
+{"serverId":"ff3b36757ea8b5e6","user1":"820d0ab06c6133e3","user2":"","user3":"","user4":"","rsType":12.5,"timeStamp":1796225146,"queue":1},
+{"serverId":"b6cdd6ab8d02b45d","user1":"b770753e4c03e9a1","user2":"","user3":"","user4":"","rsType":9.5,"timeStamp":1796227028,"queue":1},
+{"serverId":"b6cdd6ab8d02b45d","user1":"e41269e0d27c5e29","user2":"","user3":"","user4":"","rsType":9.5,"timeStamp":1796227034,"queue":1},
+{"serverId":"b6cdd6ab8d02b45d","user1":"b770753e4c03e9a1","user2":"e41269e0d27c5e29","user3":"","user4":"","rsType":9.5,"timeStamp":1796227550,"queue":0},
+{"serverId":"ff3b36757ea8b5e6","user1":"691ff9b8c436a373","user2":"","user3":"","user4":"","rsType":12.5,"timeStamp":1796233289,"queue":1},
+{"serverId":"55d9ca79abea123f","user1":"02a13e94958854ef","user2":"","user3":"","user4":"","rsType":10.5,"timeStamp":1796234812,"queue":1},
+{"serverId":"55d9ca79abea123f","user1":"1a0b7efd028a5db8","user2":"","user3":"","user4":"","rsType":10.5,"timeStamp":1796234980,"queue":1},
+{"serverId":"55d9ca79abea123f","user1":"2b8ea7bf04596629","user2":"","user3":"","user4":"","rsType":10.5,"timeStamp":1796236098,"queue":1},
+{"serverId":"55d9ca79abea123f","user1":"02a13e94958854ef","user2":"1a0b7efd028a5db8","user3":"2b8ea7bf04596629","user4":"","rsType":10.5,"timeStamp":1796236098,"queue":0},
+{"serverId":"55d9ca79abea123f","user1":"858d363a35b86155","user2":"","user3":"","user4":"","rsType":11.5,"timeStamp":1796236303,"queue":1},
+{"serverId":"55d9ca79abea123f","user1":"858d363a35b86155","user2":"","user3":"","user4":"","rsType":10.5,"timeStamp":1796236306,"queue":1},
+{"serverId":"b6cdd6ab8d02b45d","user1":"91cfc3b71fe1584f","user2":"","user3":"","user4":"","rsType":8.5,"timeStamp":1796236804,"queue":1},
+{"serverId":"b9100218a46059b0","user1":"683648391cdd0ed8","user2":"","user3":"","user4":"","rsType":12.5,"timeStamp":1796237580,"queue":1}]

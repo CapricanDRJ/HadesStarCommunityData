@@ -1,9 +1,9 @@
 ---
 title: ​星际联邦
-description: W:31 L:12 D:1 Bonus ❌ 9%
+description: W:31 L:13 D:1 Bonus ❌ 9%
 image: ./favicon.png
-Summary: ❌ 1 - 7 **何为真理**
-date: 2026-11-18T14:41:03.000Z
+Summary: ❌ 0 - 3 **无人深空**
+date: 2026-12-02T16:20:53.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-11-18T14:41:03.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1338 🔻  (-19)|
-| ELO Competitive | 1434 🔻  (-18)|
-| Total Matches | 44 |
+| ELO Regular | 1321 🔻  (-18)|
+| ELO Competitive | 1419 🔻  (-15)|
+| Total Matches | 45 |
 | Wins | 31 |
-| Losses | 12 |
+| Losses | 13 |
 | Draws | 1 |
 | Streak Record | 7 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1794580863,1793984275,1793366184,1792152034,1791635950,1790848002,1790262508,1789559087,1789043128,1788349389,1787752786,1787155367,1786624604,1786092530,1783954048,1783561996,1783422592,1782988995,1782440773,1781847971,1781152755,1781103485,1780671218,1780053872,1779279085,1778758853,1778280943,1778275755,1777619302,1777587461,1777043640,1776340620,1775851967,1775226286,1775221478,1774608083,1774013695,1773476209,1771861102,1771425174,1770906312,1770370626,1769887506,1769415157];
+        let timestamps = [1795796453,1794580863,1793984275,1793366184,1792152034,1791635950,1790848002,1790262508,1789559087,1789043128,1788349389,1787752786,1787155367,1786624604,1786092530,1783954048,1783561996,1783422592,1782988995,1782440773,1781847971,1781152755,1781103485,1780671218,1780053872,1779279085,1778758853,1778280943,1778275755,1777619302,1777587461,1777043640,1776340620,1775851967,1775226286,1775221478,1774608083,1774013695,1773476209,1771861102,1771425174,1770906312,1770370626,1769887506,1769415157];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -144,6 +144,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/02 | 0-3 | [无人深空](https://ws.tsl.rocks/corp/932e5b765751f58f44617f33980535a067e92530b0243b0a983daa4f45dc03fc/) |
 | ❌ | 2026/11/18 | 1-7 | [何为真理](https://ws.tsl.rocks/corp/862e97c5edefda9591478c11e2d99c48c2f37740e56655e0ef0a9c583ade4507/) |
 | ✅ | 2026/11/11 | 10-0 | [GermanSpaceDuo](https://ws.tsl.rocks/corp/4845b9c456dec1856ed2c9bdcf6e1cf6d0d18460e78de1d40daf20df8ff99933/) |
 | ❌ | 2026/11/04 | 3-7 | [碧霄殿](https://ws.tsl.rocks/corp/7e12fd0fd0a01af1c797f73316b305a21078e46bd75758850438f20357276ebf/) |
@@ -195,5 +196,5 @@ Corporation ID: 0bb74a94853e3ab96f3ca32d214b5fd677a1fb87db48d8a833d8a279ee6b33d3
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795012863"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796228453"></span>
 </div>

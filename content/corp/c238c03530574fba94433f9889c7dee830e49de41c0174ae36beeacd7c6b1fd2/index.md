@@ -1,6 +1,6 @@
 ---
 title: ​Cosmic Astrolog
-description: W:2 L:0 D:1 Bonus ✅ 
+description: W:2 L:0 D:1 Bonus ❌ 
 image: ./favicon.png
 Summary: ↔️ 4 - 4 **拼好团**
 date: 2026-12-02T15:10:48.000Z
@@ -15,7 +15,7 @@ date: 2026-12-02T15:10:48.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 
+### Whitestar Bonus ❌ 
 
 | Statistic | Value |
 | --- | --- |
