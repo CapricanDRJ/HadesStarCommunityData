@@ -208071,4 +208071,14 @@
 {"serverId":"ff3b36757ea8b5e6","user1":"81c70692ac7c5fdb","user2":"","user3":"","user4":"","rsType":12.5,"timeStamp":1796247179,"queue":1},
 {"serverId":"ff3b36757ea8b5e6","user1":"4c4d5c01c43904a7","user2":"","user3":"","user4":"","rsType":12.5,"timeStamp":1796249022,"queue":1},
 {"serverId":"ff3b36757ea8b5e6","user1":"11de803b6629a3c5","user2":"","user3":"","user4":"","rsType":12.5,"timeStamp":1796249975,"queue":1},
-{"serverId":"0d6ee0808e8d2470","user1":"2a80a3c09587a9b1","user2":"","user3":"","user4":"","rsType":7.5,"timeStamp":1796251429,"queue":1}]
+{"serverId":"0d6ee0808e8d2470","user1":"2a80a3c09587a9b1","user2":"","user3":"","user4":"","rsType":7.5,"timeStamp":1796251429,"queue":1},
+{"serverId":"55d9ca79abea123f","user1":"c2752cd5bd16ca1e","user2":"","user3":"","user4":"","rsType":11.5,"timeStamp":1796259782,"queue":1},
+{"serverId":"55d9ca79abea123f","user1":"c2752cd5bd16ca1e","user2":"","user3":"","user4":"","rsType":11.5,"timeStamp":1796259785,"queue":0},
+{"serverId":"ff3b36757ea8b5e6","user1":"ade5b191f2350012","user2":"","user3":"","user4":"","rsType":10.5,"timeStamp":1796263958,"queue":1},
+{"serverId":"ff3b36757ea8b5e6","user1":"ade5b191f2350012","user2":"","user3":"","user4":"","rsType":10.5,"timeStamp":1796266614,"queue":1},
+{"serverId":"ff3b36757ea8b5e6","user1":"ade5b191f2350012","user2":"","user3":"","user4":"","rsType":9.5,"timeStamp":1796268297,"queue":1},
+{"serverId":"c47e34593bd9e7f0","user1":"7972e161a12ad05d","user2":"","user3":"","user4":"","rsType":10.5,"timeStamp":1796269439,"queue":1},
+{"serverId":"c47e34593bd9e7f0","user1":"7972e161a12ad05d","user2":"","user3":"","user4":"","rsType":11.5,"timeStamp":1796269452,"queue":1},
+{"serverId":"c47e34593bd9e7f0","user1":"ffc3603aa2bf8f0e","user2":"","user3":"","user4":"","rsType":10.5,"timeStamp":1796269476,"queue":1},
+{"serverId":"c47e34593bd9e7f0","user1":"e354748f57b8acbe","user2":"","user3":"","user4":"","rsType":10.5,"timeStamp":1796269597,"queue":1},
+{"serverId":"c47e34593bd9e7f0","user1":"7972e161a12ad05d","user2":"ffc3603aa2bf8f0e","user3":"e354748f57b8acbe","user4":"","rsType":10.5,"timeStamp":1796269597,"queue":0}]
