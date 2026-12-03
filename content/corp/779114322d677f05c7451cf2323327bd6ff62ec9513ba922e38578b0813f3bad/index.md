@@ -1,6 +1,6 @@
 ---
 title: ​Red Star
-description: W:90 L:127 D:4 Bonus ✅ 48%
+description: W:90 L:127 D:4 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ❌ 5 - 12 **Держава Русь**
 date: 2026-12-02T01:49:54.000Z
@@ -15,7 +15,7 @@ date: 2026-12-02T01:49:54.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
