@@ -1,6 +1,6 @@
 ---
 title: ​Newbs
-description: W:116 L:58 D:3 Bonus ✅ 52%
+description: W:116 L:58 D:3 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 7 - 3 **Imperium XIII**
 date: 2026-11-26T06:19:35.000Z
@@ -18,7 +18,7 @@ rience and have some fun!
 <br>
 
 ### [Discord](https://discord.gg/WKKwkbPsya)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

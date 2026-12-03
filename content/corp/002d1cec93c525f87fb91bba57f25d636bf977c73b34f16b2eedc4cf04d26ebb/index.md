@@ -1,6 +1,6 @@
 ---
 title: ​REAPERS
-description: W:60 L:13 D:2 Bonus ✅ 40%
+description: W:60 L:13 D:2 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ✅ 1 - 0 **自由之地**
 date: 2026-11-26T06:09:35.000Z
@@ -15,7 +15,7 @@ date: 2026-11-26T06:09:35.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |

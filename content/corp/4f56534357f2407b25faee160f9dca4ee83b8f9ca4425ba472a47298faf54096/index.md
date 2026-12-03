@@ -1,6 +1,6 @@
 ---
 title: ​Z. O. V.
-description: W:132 L:75 D:4 Bonus ✅ 52%
+description: W:132 L:75 D:4 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 7 - 8 **六大天神**
 date: 2026-12-02T09:50:23.000Z
@@ -15,7 +15,7 @@ date: 2026-12-02T09:50:23.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
