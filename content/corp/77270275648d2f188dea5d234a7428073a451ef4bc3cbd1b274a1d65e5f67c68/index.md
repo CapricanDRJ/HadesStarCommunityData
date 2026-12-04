@@ -1,6 +1,6 @@
 ---
 title: ​Final
-description: W:61 L:43 D:1 Bonus ✅ 52%
+description: W:61 L:43 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 3 - 32 **Blood Hounds**
 date: 2026-12-02T05:24:54.000Z
@@ -21,7 +21,7 @@ Are you RS6+ & want to join?
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
