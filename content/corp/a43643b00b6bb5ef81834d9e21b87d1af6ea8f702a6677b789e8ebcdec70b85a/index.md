@@ -1,6 +1,6 @@
 ---
 title: ​拼好团
-description: W:3 L:3 D:3 Bonus ✅ 30%
+description: W:3 L:3 D:3 Bonus ❌ 5%
 image: ./favicon.png
 Summary: ↔️ 4 - 4 **Cosmic Astrolog**
 date: 2026-12-02T15:10:48.000Z
@@ -15,7 +15,7 @@ date: 2026-12-02T15:10:48.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 30%
+### Whitestar Bonus ❌ 5%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​资助会
-description: W:17 L:7 D:0 Bonus ✅ 36%
+description: W:17 L:7 D:0 Bonus ❌ 8%
 image: ./favicon.png
 Summary: ✅ 9 - 3 **HIGH COMMAND**
 date: 2026-11-27T08:11:42.000Z
@@ -16,7 +16,7 @@ date: 2026-11-27T08:11:42.000Z
 <br>
 
 ### [Discord](https://discord.gg/https://discord.com/invite/8fywYsc3)
-### Whitestar Bonus ✅ 36%
+### Whitestar Bonus ❌ 8%
 
 | Statistic | Value |
 | --- | --- |
