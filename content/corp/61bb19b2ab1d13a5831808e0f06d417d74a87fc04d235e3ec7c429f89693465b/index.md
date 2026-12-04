@@ -1,9 +1,9 @@
 ---
 title: ​Team Elite
-description: W:35 L:25 D:1 Bonus ❌ 15%
+description: W:36 L:25 D:1 Bonus ✅ 50%
 image: ./favicon.png
-Summary: ❌ 1 - 30 **IX Легион**
-date: 2026-11-29T06:25:16.000Z
+Summary: ✅ 33 - 2 **VoidRunners**
+date: 2026-12-04T18:09:32.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -18,14 +18,14 @@ tive, no stress on speed. WS players wanted. Discord: https://discord
 <br>
 
 ### [Discord](https://discord.gg/https://discord.com/invite/2anpCUHkET)
-### Whitestar Bonus ❌ 15%
+### Whitestar Bonus ✅ 50%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1384 🔻  (-3)|
-| ELO Competitive | 1659 🔻  (-1)|
-| Total Matches | 61 |
-| Wins | 35 |
+| ELO Regular | 1387 🔺  (4)|
+| ELO Competitive | 1667 🔺  (9)|
+| Total Matches | 62 |
+| Wins | 36 |
 | Losses | 25 |
 | Draws | 1 |
 | Streak Record | 7 |
@@ -47,7 +47,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795501516,1795067763,1794461622,1793877342,1793296170,1792854510,1792414588,1791868763,1791435888,1790976587,1790612789,1790526871,1790089172,1789641574,1789195752,1788697908,1788209756,1787760299,1786995685,1786475901,1785824857,1784655269,1783834475,1783275079,1782816025,1782210631,1781699851,1780985415,1780381285,1779843501,1779195693,1778586110,1778066034,1777460373,1776955607,1776347832,1775864436,1775320327,1774543683,1773751715,1773136424,1772195773,1771594322,1770796052,1770207786,1769441598,1768889945,1768246971,1767693234,1766959545,1766407909,1765790786,1764168240,1763642761,1763058695,1744548621,1743847812,1709841158,1709326748,1706164570,1705599601];
+        let timestamps = [1795975772,1795501516,1795067763,1794461622,1793877342,1793296170,1792854510,1792414588,1791868763,1791435888,1790976587,1790612789,1790526871,1790089172,1789641574,1789195752,1788697908,1788209756,1787760299,1786995685,1786475901,1785824857,1784655269,1783834475,1783275079,1782816025,1782210631,1781699851,1780985415,1780381285,1779843501,1779195693,1778586110,1778066034,1777460373,1776955607,1776347832,1775864436,1775320327,1774543683,1773751715,1773136424,1772195773,1771594322,1770796052,1770207786,1769441598,1768889945,1768246971,1767693234,1766959545,1766407909,1765790786,1764168240,1763642761,1763058695,1744548621,1743847812,1709841158,1709326748,1706164570,1705599601];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -149,6 +149,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/04 | 33-2 | [VoidRunners](https://ws.tsl.rocks/corp/5d195a83bdec92e83e1f97ed8b05b35254ade000cd6ca979b81921c702b34a23/) |
 | ❌ | 2026/11/29 | 1-30 | [IX Легион](https://ws.tsl.rocks/corp/1621eab3bcc1ebffe496faadcde81cd31c503b2ac667ef88fbf2d64ea1f9908b/) |
 | ✅ | 2026/11/24 | 30-2 | [Lost Legion](https://ws.tsl.rocks/corp/451b249473bf36e9f688ffd82a5955f04fc586b1dc545ff81277a4d73af47623/) |
 | ✅ | 2026/11/17 | 31-10 | [Curcubeu](https://ws.tsl.rocks/corp/a2bdd69ff0d73fcdb3bd9461684b2951dd4df9009b7ea8eae1592efff76e3c59/) |
@@ -217,5 +218,5 @@ Corporation ID: 61bb19b2ab1d13a5831808e0f06d417d74a87fc04d235e3ec7c429f89693465b
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795933516"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796407772"></span>
 </div>
