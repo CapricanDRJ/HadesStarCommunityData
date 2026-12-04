@@ -1,6 +1,6 @@
 ---
 title: ​Industrial W.O
-description: W:107 L:70 D:3 Bonus ✅ 48%
+description: W:107 L:70 D:3 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 32 - 0 **Highlife**
 date: 2026-11-27T21:22:54.000Z
@@ -18,7 +18,7 @@ emoved after x time . Sec corps: Zeta Divison, Dirty Minds INC
 <br>
 
 ### [Discord](https://discord.gg/QJASDtk4j7)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

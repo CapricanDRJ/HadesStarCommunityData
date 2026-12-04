@@ -1,9 +1,9 @@
 ---
 title: ​LightsOnTheVoid
-description: W:1 L:0 D:0 Bonus ❌ 
+description: W:2 L:0 D:0 Bonus ✅ 
 image: ./favicon.png
-Summary: ✅ 2 - 1 **The Allegiant**
-date: 2026-11-27T00:31:09.000Z
+Summary: ✅ 6 - 2 **ༀᅗBAR ESTELARᅗༀ**
+date: 2026-12-04T21:39:50.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,16 +15,18 @@ date: 2026-11-27T00:31:09.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ✅ 
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1215 🔺  (15)|
-| ELO Competitive | 1225 🔺  (25)|
-| Total Matches | 1 |
-| Wins | 1 |
+| ELO Regular | 1235 🔺  (21)|
+| ELO Competitive | 1250 🔺  (25)|
+| Total Matches | 2 |
+| Wins | 2 |
 | Losses | 0 |
 | Draws | 0 |
+| Streak | 2 |
+| Streak Record | 2 |
 | Flagship | 0 |
 
 ---
@@ -43,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795307469];
+        let timestamps = [1795988390,1795307469];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/04 | 6-2 | [ༀᅗBAR ESTELARᅗༀ](https://ws.tsl.rocks/corp/874716e0cba92e65a541f6751246b0fa1d503d7ee2b00dcde1ab424af30190be/) |
 | ✅ | 2026/11/27 | 2-1 | [The Allegiant](https://ws.tsl.rocks/corp/1c4cfbcf7902769aff100297d9174153f4c0528ed07918ba494f763a1315ffc6/) |
 
 ---
@@ -142,5 +145,5 @@ Corporation ID: f27561fd65c4e6d93828896ed7bcf613dceb8f3be8014b49294c5f6474c0c2d6
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795739469"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796420390"></span>
 </div>
