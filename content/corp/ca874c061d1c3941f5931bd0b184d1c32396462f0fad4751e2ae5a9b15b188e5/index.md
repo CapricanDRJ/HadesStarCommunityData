@@ -1,6 +1,6 @@
 ---
 title: ​Knights of Solo
-description: W:10 L:11 D:2 Bonus ✅ 32%
+description: W:10 L:11 D:2 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ✅ 1 - 0 **维埃星云氮氢钨钽**
 date: 2026-11-27T11:31:58.000Z
@@ -15,7 +15,7 @@ date: 2026-11-27T11:31:58.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 32%
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |

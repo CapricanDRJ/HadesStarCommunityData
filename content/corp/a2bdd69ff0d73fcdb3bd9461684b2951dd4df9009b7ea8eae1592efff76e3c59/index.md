@@ -1,6 +1,6 @@
 ---
 title: ​Curcubeu
-description: W:18 L:44 D:0 Bonus ✅ 44%
+description: W:18 L:44 D:0 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ❌ 3 - 27 **HIGH COMMAND**
 date: 2026-12-02T12:50:36.000Z
@@ -18,7 +18,7 @@ a browser: https://dsc.gg/sah
 <br>
 
 ### [Discord](https://discord.gg/23cA4bB7X8)
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |
