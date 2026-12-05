@@ -1,6 +1,6 @@
 ---
 title: ​Бороская Имерия
-description: W:76 L:46 D:2 Bonus ✅ 44%
+description: W:76 L:46 D:2 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ✅ 20 - 17 **红色太阳**
 date: 2026-11-28T19:24:32.000Z
@@ -17,7 +17,7 @@ date: 2026-11-28T19:24:32.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |

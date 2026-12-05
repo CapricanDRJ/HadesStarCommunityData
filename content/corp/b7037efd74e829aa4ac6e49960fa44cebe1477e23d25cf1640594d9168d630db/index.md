@@ -1,6 +1,6 @@
 ---
 title: ​Rising star
-description: W:61 L:96 D:0 Bonus ✅ 52%
+description: W:61 L:96 D:0 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 29 - 10 **Best**
 date: 2026-11-28T20:34:38.000Z
@@ -22,7 +22,7 @@ If kicked for inactivity, please join back when ready.
 <br>
 
 ### [Discord](https://discord.gg/fYBf2GNU7y)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
