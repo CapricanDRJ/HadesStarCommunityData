@@ -1,6 +1,6 @@
 ---
 title: ​imperio viltrum
-description: W:17 L:12 D:3 Bonus ✅ 34%
+description: W:17 L:12 D:3 Bonus ❌ 7%
 image: ./favicon.png
 Summary: ✅ 1 - 0 **维埃星云氮氢钨钽**
 date: 2026-11-28T01:47:13.000Z
@@ -15,7 +15,7 @@ date: 2026-11-28T01:47:13.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 34%
+### Whitestar Bonus ❌ 7%
 
 | Statistic | Value |
 | --- | --- |

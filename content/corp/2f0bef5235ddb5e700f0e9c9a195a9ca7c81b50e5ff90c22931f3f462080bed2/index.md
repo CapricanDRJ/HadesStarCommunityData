@@ -1,6 +1,6 @@
 ---
 title: ​💮問鼎無垠💮
-description: W:75 L:43 D:0 Bonus ✅ 46%
+description: W:75 L:43 D:0 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ❌ 5 - 25 **OPA**
 date: 2026-12-01T15:39:12.000Z
@@ -15,7 +15,7 @@ date: 2026-12-01T15:39:12.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |
