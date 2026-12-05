@@ -1,9 +1,9 @@
 ---
 title: ​日月星辰
-description: W:14 L:45 D:0 Bonus ❌ 9%
+description: W:14 L:47 D:0 Bonus ❌ 9%
 image: ./favicon.png
-Summary: ❌ 2 - 26 **HUN TERS**
-date: 2026-11-29T05:10:12.000Z
+Summary: ❌ 6 - 11 **Слава Украине\!**
+date: 2026-12-05T06:05:23.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -21,11 +21,11 @@ date: 2026-11-29T05:10:12.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1046 🔻  (-4)|
+| ELO Regular | 1038 🔻  (-4)|
 | ELO Competitive | 1251 🔻  (0)|
-| Total Matches | 59 |
+| Total Matches | 61 |
 | Wins | 14 |
-| Losses | 45 |
+| Losses | 47 |
 | Draws | 0 |
 | Streak Record | 2 |
 | Flagship | 6 |
@@ -46,7 +46,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795497012,1795489805,1794968040,1794913067,1794464024,1794455316,1794003199,1794003199,1793552948,1793547841,1793094232,1793093931,1792659554,1792572004,1791130389,1768041447,1766152219,1765638760,1765170352,1764636716,1761030283,1761019470,1760546166,1760543161,1760005916,1760003212,1759240928,1759075685,1758666469,1758606077,1758182061,1758149618,1757684805,1757684179,1757183019,1757140095,1756658463,1756621500,1756178173,1755703404,1755256567,1754801025,1754364111,1753926608,1738772789,1738235756,1737796731,1737362219,1736923160,1736437487,1733001826,1732245063,1731736027,1731736027,1731300021,1730791255,1709126927,1708610383,1699348812];
+        let timestamps = [1796018723,1796017821,1795497012,1795489805,1794968040,1794913067,1794464024,1794455316,1794003199,1794003199,1793552948,1793547841,1793094232,1793093931,1792659554,1792572004,1791130389,1768041447,1766152219,1765638760,1765170352,1764636716,1761030283,1761019470,1760546166,1760543161,1760005916,1760003212,1759240928,1759075685,1758666469,1758606077,1758182061,1758149618,1757684805,1757684179,1757183019,1757140095,1756658463,1756621500,1756178173,1755703404,1755256567,1754801025,1754364111,1753926608,1738772789,1738235756,1737796731,1737362219,1736923160,1736437487,1733001826,1732245063,1731736027,1731736027,1731300021,1730791255,1709126927,1708610383,1699348812];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 | Opponent | Wins | Losses | Draws | Total Matches |
 | --- | --- | --- | --- | --- |
+| [Слава Украине\!](https://ws.tsl.rocks/corp/15bb6468a62584f5281a81614dde743b4bbf2196289e4c346da53f96e2e140c1/) | 0 | 2 | 0 | 2 |
 | [HUN TERS](https://ws.tsl.rocks/corp/99c45cb17fdcbf89bf806b294ebe42a042ff774e913c216800fb7b1435d255a1/) | 0 | 2 | 0 | 2 |
 | [Mass Effect](https://ws.tsl.rocks/corp/6f715653bec3925d9c3acd7c2388fe8e1c79332146894ed424f57bd2636de8c7/) | 0 | 2 | 0 | 2 |
 | [SILVER TERRA](https://ws.tsl.rocks/corp/60e0173f2a13dc7ad21bb11315df4bdc5f9bf97737ba3b89c0d035621fc2766f/) | 1 | 1 | 0 | 2 |
@@ -146,6 +147,8 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/05 | 6-11 | [Слава Украине\!](https://ws.tsl.rocks/corp/15bb6468a62584f5281a81614dde743b4bbf2196289e4c346da53f96e2e140c1/) |
+| ❌ | 2026/12/05 | 0-19 | [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) |
 | ❌ | 2026/11/29 | 2-26 | [HUN TERS](https://ws.tsl.rocks/corp/99c45cb17fdcbf89bf806b294ebe42a042ff774e913c216800fb7b1435d255a1/) |
 | ❌ | 2026/11/29 | 0-29 | [Nearland Ind](https://ws.tsl.rocks/corp/d8104c7dc7af4c8fec4c36c1425f9fe855a195bf4befb2595cad4f8f7bed7ddc/) |
 | ❌ | 2026/11/23 | 0-24 | [three kitties](https://ws.tsl.rocks/corp/04ae72b5736fbdc80a2fe9e4c2baaad3258a1e0ef0acc8122295fb64d6b3d292/) |
@@ -212,5 +215,5 @@ Corporation ID: d4f02aae2e03f6d0af99e1291b59b8bc7ea9c5baae99fc2eff5afe1e4baedc30
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795929012"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796450723"></span>
 </div>
