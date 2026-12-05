@@ -1,6 +1,6 @@
 ---
 title: ​OrderofTheGeon
-description: W:87 L:80 D:7 Bonus ✅ 44%
+description: W:87 L:80 D:7 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ✅ 16 - 5 **WinterComes**
 date: 2026-11-28T10:53:47.000Z
@@ -16,7 +16,7 @@ rd.
 ```
 <br>
 
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |

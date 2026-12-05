@@ -1,6 +1,6 @@
 ---
 title: ​Свободный флот
-description: W:99 L:142 D:7 Bonus ✅ 48%
+description: W:99 L:142 D:7 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ❌ 6 - 10 **СОЮЗ**
 date: 2026-12-05T08:55:33.000Z
@@ -18,7 +18,7 @@ date: 2026-12-05T08:55:33.000Z
 <br>
 
 ### [Discord](https://discord.gg/6zQ97TaFpS)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

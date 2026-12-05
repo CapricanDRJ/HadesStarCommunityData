@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "hornet20k"
-description: "ws: 1 μ: 25.45"
+description: "ws: 2 μ: 24.67"
 ---
-- **WhiteStars**: 1
-- **Eligible**: 1
-- **Rating**: 0.54
-- **μ**: 25.45  
-- **σ**: 8.30
-- W: 1, L: 0, T: 0
+- **WhiteStars**: 2
+- **Eligible**: 2
+- **Rating**: -0.12
+- **μ**: 24.67  
+- **σ**: 8.27
+- W: 1, L: 1, T: 0
 
 ---
 
@@ -17,6 +17,7 @@ description: "ws: 1 μ: 25.45"
 | Corporation | WhiteStars |
 | --- | --- |
 | [Ark](https://ws.tsl.rocks/corp/febd79d038ed9af667e201309060d9662ba825ba9be2b5b95418ac20a8e70c80/) | 1 |
+| [Austria](https://ws.tsl.rocks/corp/96c96cc4b7bf2a41675990223afab3b7be9450dccd7d3cf7572a3991caa73a5f/) | 1 |
 
 ---
 
@@ -24,4 +25,5 @@ description: "ws: 1 μ: 25.45"
 
 | Date | Corp | Score | Opponent |
 | --- | --- | --- | --- |
+| 2026-12-05 | [Austria](https://ws.tsl.rocks/corp/96c96cc4b7bf2a41675990223afab3b7be9450dccd7d3cf7572a3991caa73a5f/) | 9-18 | [Неизбежный Рок](https://ws.tsl.rocks/corp/a075d54242806374b2fc020c48e0e4ab4077ac72faeeae7568400e0e48790289/) |
 | 2026-11-05 | [Ark](https://ws.tsl.rocks/corp/febd79d038ed9af667e201309060d9662ba825ba9be2b5b95418ac20a8e70c80/) | 29-6 | [Best](https://ws.tsl.rocks/corp/bd123b7fcde92215ca4105138efc2319522ee5f2e23c925a0f2aa73adf49261a/) |

@@ -1,6 +1,6 @@
 ---
 title: ​Errantes
-description: W:3 L:0 D:0 Bonus ✅ 28%
+description: W:3 L:0 D:0 Bonus ❌ 4%
 image: ./favicon.png
 Summary: ✅ 34 - 6 **红日初升，其道大光**
 date: 2026-11-28T10:43:47.000Z
@@ -15,7 +15,7 @@ date: 2026-11-28T10:43:47.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 28%
+### Whitestar Bonus ❌ 4%
 
 | Statistic | Value |
 | --- | --- |
