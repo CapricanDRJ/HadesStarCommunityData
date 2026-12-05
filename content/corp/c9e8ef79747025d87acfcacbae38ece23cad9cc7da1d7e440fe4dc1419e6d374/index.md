@@ -1,6 +1,6 @@
 ---
 title: ​KEPLER-442 b
-description: W:60 L:24 D:6 Bonus ✅ 40%
+description: W:60 L:24 D:6 Bonus ❌ 40%
 image: ./favicon.png
 Summary: ❌ 1 - 16 **九州分团**
 date: 2026-12-04T11:44:00.000Z
@@ -15,7 +15,7 @@ date: 2026-12-04T11:44:00.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 40%
 
 | Statistic | Value |
 | --- | --- |

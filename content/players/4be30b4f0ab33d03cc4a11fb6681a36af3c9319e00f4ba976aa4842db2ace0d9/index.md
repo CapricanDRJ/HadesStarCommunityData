@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "Ebolite"
-description: "ws: 12 μ: 23.51"
+description: "ws: 13 μ: 24.88"
 ---
-- **WhiteStars**: 12
-- **Eligible**: 11
-- **Rating**: -0.41
-- **μ**: 23.51  
-- **σ**: 7.98
-- W: 3, L: 9, T: 0
+- **WhiteStars**: 13
+- **Eligible**: 12
+- **Rating**: 0.98
+- **μ**: 24.88  
+- **σ**: 7.97
+- W: 3, L: 10, T: 0
 
 ---
 
@@ -16,7 +16,7 @@ description: "ws: 12 μ: 23.51"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [BlackStar Order](https://ws.tsl.rocks/corp/e75857448fb1e8d620c964ec4abe23f7e07374a4a70fde79f655862152e8f428/) | 11 |
+| [BlackStar Order](https://ws.tsl.rocks/corp/e75857448fb1e8d620c964ec4abe23f7e07374a4a70fde79f655862152e8f428/) | 12 |
 
 ---
 
@@ -24,6 +24,7 @@ description: "ws: 12 μ: 23.51"
 
 | Date | Corp | Score | Opponent |
 | --- | --- | --- | --- |
+| 2026-12-05 | [BlackStar Order](https://ws.tsl.rocks/corp/e75857448fb1e8d620c964ec4abe23f7e07374a4a70fde79f655862152e8f428/) | 4-16 | [IX Легион](https://ws.tsl.rocks/corp/1621eab3bcc1ebffe496faadcde81cd31c503b2ac667ef88fbf2d64ea1f9908b/) |
 | 2025-12-29 | [BlackStar Order](https://ws.tsl.rocks/corp/e75857448fb1e8d620c964ec4abe23f7e07374a4a70fde79f655862152e8f428/) | 7-32 | [RUS](https://ws.tsl.rocks/corp/d2d651ed0a46443766a7930975f8ee7a4b0ee52e2ffb1d13337e743a3d5bea8d/) |
 | 2025-10-06 | [BlackStar Order](https://ws.tsl.rocks/corp/e75857448fb1e8d620c964ec4abe23f7e07374a4a70fde79f655862152e8f428/) | 6-10 | [RUS](https://ws.tsl.rocks/corp/d2d651ed0a46443766a7930975f8ee7a4b0ee52e2ffb1d13337e743a3d5bea8d/) |
 | 2025-09-29 | [BlackStar Order](https://ws.tsl.rocks/corp/e75857448fb1e8d620c964ec4abe23f7e07374a4a70fde79f655862152e8f428/) | 43-4 | [Ƭιтαηѕ Ф тєʀʀσƦ](https://ws.tsl.rocks/corp/61696db57416971a365d3034c85eb5815c9ff04c0fbe5fa4be99689883df54af/) |
