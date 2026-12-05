@@ -1,9 +1,9 @@
 ---
 title: ​Terransubempire
-description: W:1 L:0 D:0 Bonus ❌ 
+description: W:2 L:0 D:0 Bonus ✅ 
 image: ./favicon.png
-Summary: ✅ 29 - 0 **Cerulean Galaxy**
-date: 2026-11-28T15:39:12.000Z
+Summary: ✅ 29 - 6 **Quantum Mass**
+date: 2026-12-05T16:16:07.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,16 +15,18 @@ date: 2026-11-28T15:39:12.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ✅ 
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1214 🔺  (14)|
-| ELO Competitive | 1217 🔺  (17)|
-| Total Matches | 1 |
-| Wins | 1 |
+| ELO Regular | 1234 🔺  (19)|
+| ELO Competitive | 1241 🔺  (24)|
+| Total Matches | 2 |
+| Wins | 2 |
 | Losses | 0 |
 | Draws | 0 |
+| Streak | 2 |
+| Streak Record | 2 |
 | Flagship | 0 |
 
 ---
@@ -43,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795448352];
+        let timestamps = [1796055367,1795448352];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/05 | 29-6 | [Quantum Mass](https://ws.tsl.rocks/corp/44d9c6eeca8ee3bf778e4151cd31aa5ac12fb892236081fc3d7d09271a821f2b/) |
 | ✅ | 2026/11/28 | 29-0 | [Cerulean Galaxy](https://ws.tsl.rocks/corp/98c9053a60d3bc0613bf07b80ddef20dc769971ff9a51f1a9b47741744c915aa/) |
 
 ---
@@ -142,5 +145,5 @@ Corporation ID: b547cf6d4375fc9684831cdea7c28332df2e723cb5de9365905fa3af3bbb578f
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795880352"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796487367"></span>
 </div>

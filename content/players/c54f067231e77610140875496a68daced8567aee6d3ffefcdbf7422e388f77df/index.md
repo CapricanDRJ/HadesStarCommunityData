@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "๋.viangl. ๋"
-description: "ws: 2 μ: 25.78"
+description: "ws: 3 μ: 24.69"
 ---
-- **WhiteStars**: 2
-- **Eligible**: 1
-- **Rating**: 0.89
-- **μ**: 25.78  
-- **σ**: 8.30
-- W: 1, L: 1, T: 0
+- **WhiteStars**: 3
+- **Eligible**: 2
+- **Rating**: -0.09
+- **μ**: 24.69  
+- **σ**: 8.26
+- W: 1, L: 2, T: 0
 
 ---
 
@@ -16,7 +16,7 @@ description: "ws: 2 μ: 25.78"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 1 |
+| [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 2 |
 
 ---
 
@@ -24,5 +24,6 @@ description: "ws: 2 μ: 25.78"
 
 | Date | Corp | Score | Opponent |
 | --- | --- | --- | --- |
+| 2026-12-05 | [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 3-11 | [Cosmosia](https://ws.tsl.rocks/corp/56cc90239a46d322efd7150bef2ccf52550d39c7a7c91c8167ab8a3d6239ee38/) |
 | 2026-11-22 | [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 24-3 | [太空的猫](https://ws.tsl.rocks/corp/f1b3865c7668756b1a2dc032cb0ee5a2a07a5fde35aca815f984551e08d92e09/) |
 | 2026-11-01 | [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) | 0-16 | [Kelebra](https://ws.tsl.rocks/corp/0b1ce787fadd83433c02fb7f56a905ea64f918c1396ac37b8591891adf232eb6/) |
