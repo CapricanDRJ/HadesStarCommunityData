@@ -1,6 +1,6 @@
 ---
 title: ​Кулак
-description: W:49 L:195 D:0 Bonus ✅ 54%
+description: W:49 L:195 D:0 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ✅ 30 - 2 **Highlife**
 date: 2026-11-27T23:43:04.000Z
@@ -17,7 +17,7 @@ date: 2026-11-27T23:43:04.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |
