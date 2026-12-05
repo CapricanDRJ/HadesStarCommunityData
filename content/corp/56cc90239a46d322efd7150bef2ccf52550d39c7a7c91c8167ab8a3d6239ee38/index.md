@@ -1,9 +1,9 @@
 ---
 title: ​Cosmosia
-description: W:13 L:6 D:0 Bonus ❌ 7%
+description: W:14 L:6 D:0 Bonus ✅ 34%
 image: ./favicon.png
-Summary: ❌ 3 - 30 **Black Pearl FR**
-date: 2026-11-29T15:20:52.000Z
+Summary: ✅ 11 - 3 **UKR Spase**
+date: 2026-12-05T13:15:52.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-11-29T15:20:52.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 7%
+### Whitestar Bonus ✅ 34%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1322 🔻  (-12)|
-| ELO Competitive | 1440 🔻  (-3)|
-| Total Matches | 19 |
-| Wins | 13 |
+| ELO Regular | 1339 🔺  (16)|
+| ELO Competitive | 1466 🔺  (26)|
+| Total Matches | 20 |
+| Wins | 14 |
 | Losses | 6 |
 | Draws | 0 |
 | Streak Record | 5 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795533652,1794832869,1794229397,1793625934,1792474673,1791808986,1791199175,1790607981,1789391345,1788183312,1786960830,1785844982,1783418988,1782226256,1781184298,1779707089,1777874367,1774862767,1774214708];
+        let timestamps = [1796044552,1795533652,1794832869,1794229397,1793625934,1792474673,1791808986,1791199175,1790607981,1789391345,1788183312,1786960830,1785844982,1783418988,1782226256,1781184298,1779707089,1777874367,1774862767,1774214708];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/05 | 11-3 | [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) |
 | ❌ | 2026/11/29 | 3-30 | [Black Pearl FR](https://ws.tsl.rocks/corp/2b852290b8f1d765b15529c7bac7b9b7eacc3ca4f427cbed0a24b2ddfde359e6/) |
 | ❌ | 2026/11/21 | 5-29 | [Лунный Феникс](https://ws.tsl.rocks/corp/457b7f76314e0ee24752aaf2396afac9027cfbdcca2a9863add962250ccbf389/) |
 | ✅ | 2026/11/14 | 5-3 | [Austria](https://ws.tsl.rocks/corp/96c96cc4b7bf2a41675990223afab3b7be9450dccd7d3cf7572a3991caa73a5f/) |
@@ -167,5 +168,5 @@ Corporation ID: 56cc90239a46d322efd7150bef2ccf52550d39c7a7c91c8167ab8a3d6239ee38
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795965652"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796476552"></span>
 </div>

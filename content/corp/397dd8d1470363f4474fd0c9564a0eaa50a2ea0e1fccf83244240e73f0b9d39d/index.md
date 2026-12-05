@@ -1,9 +1,9 @@
 ---
 title: ​Extinct Honor
-description: W:6 L:0 D:0 Bonus ✅ 30%
+description: W:7 L:0 D:0 Bonus ✅ 30%
 image: ./favicon.png
-Summary: ✅ 19 - 0 **Wolf \- Star**
-date: 2026-11-29T18:01:06.000Z
+Summary: ✅ 23 - 0 **11th Engineers**
+date: 2026-12-05T13:21:45.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,14 +19,14 @@ date: 2026-11-29T18:01:06.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1295 🔺  (18)|
-| ELO Competitive | 1312 🔺  (18)|
-| Total Matches | 6 |
-| Wins | 6 |
+| ELO Regular | 1296 🔺  (1)|
+| ELO Competitive | 1317 🔺  (5)|
+| Total Matches | 7 |
+| Wins | 7 |
 | Losses | 0 |
 | Draws | 0 |
-| Streak | 6 |
-| Streak Record | 6 |
+| Streak | 7 |
+| Streak Record | 7 |
 | Flagship | 0 |
 
 ---
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795543266,1795110415,1794646043,1794199664,1793767406,1793075607];
+        let timestamps = [1796044905,1795543266,1795110415,1794646043,1794199664,1793767406,1793075607];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/05 | 23-0 | [11th Engineers](https://ws.tsl.rocks/corp/7341e9a33a1baf2162870c795632dcd551d3c624b06456dac041fa049ba67a9a/) |
 | ✅ | 2026/11/29 | 19-0 | [Wolf \- Star](https://ws.tsl.rocks/corp/844f43d1959cce8e1bba67fe4a0ed6530d5b72b4525ad44c013a81bfcf085d69/) |
 | ✅ | 2026/11/24 | 17-3 | [Солнечные Ветры](https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/) |
 | ✅ | 2026/11/19 | 15-0 | [奇点教会](https://ws.tsl.rocks/corp/f78adf8daad3bc332d628d2ff252182fb5e0dd48f5fa2c02220fd3c3ecc856bb/) |
@@ -149,5 +150,5 @@ Corporation ID: 397dd8d1470363f4474fd0c9564a0eaa50a2ea0e1fccf83244240e73f0b9d39d
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795975266"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796476905"></span>
 </div>

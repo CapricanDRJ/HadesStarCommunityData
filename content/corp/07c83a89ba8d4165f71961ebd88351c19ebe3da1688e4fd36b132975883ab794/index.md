@@ -1,6 +1,6 @@
 ---
 title: ​Ordo Malleus
-description: W:6 L:9 D:2 Bonus ✅ 32%
+description: W:6 L:9 D:2 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ❌ 3 - 22 **Бороская Имерия**
 date: 2026-11-28T16:16:42.000Z
@@ -15,7 +15,7 @@ date: 2026-11-28T16:16:42.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 32%
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |

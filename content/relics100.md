@@ -2,7 +2,7 @@
 layout: page
 title: Relics
 description: Hades' Star top corporations by relics collected since last 6 months
-date: 2026-12-05T12:55:31.060Z
+date: 2026-12-05T15:55:30.695Z
 permalink: /relics100/
 searchHidden: true
 ---

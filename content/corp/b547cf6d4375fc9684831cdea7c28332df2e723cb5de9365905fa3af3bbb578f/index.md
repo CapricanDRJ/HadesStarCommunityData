@@ -1,6 +1,6 @@
 ---
 title: ​Terransubempire
-description: W:1 L:0 D:0 Bonus ✅ 
+description: W:1 L:0 D:0 Bonus ❌ 
 image: ./favicon.png
 Summary: ✅ 29 - 0 **Cerulean Galaxy**
 date: 2026-11-28T15:39:12.000Z
@@ -15,7 +15,7 @@ date: 2026-11-28T15:39:12.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 
+### Whitestar Bonus ❌ 
 
 | Statistic | Value |
 | --- | --- |
