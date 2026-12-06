@@ -1,6 +1,6 @@
 ---
 title: ​Crazy Elite
-description: W:97 L:108 D:0 Bonus ✅ 56%
+description: W:97 L:108 D:0 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ✅ 8 - 6 **星域**
 date: 2026-11-29T14:15:48.000Z
@@ -19,7 +19,7 @@ Discord obligatorio: KAguMmM
 <br>
 
 ### [Discord](https://discord.gg/KAguMmM)
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |

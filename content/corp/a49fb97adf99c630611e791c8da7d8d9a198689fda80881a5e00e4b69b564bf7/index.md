@@ -1,6 +1,6 @@
 ---
 title: ​Hinterm Mars
-description: W:123 L:121 D:3 Bonus ✅ 52%
+description: W:123 L:121 D:3 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 7 - 27 **Halcon español**
 date: 2026-12-05T13:10:52.000Z
@@ -18,7 +18,7 @@ besten deutschen Konzerns. Konzernübergreifende RR7+ und wöchentliche
 <br>
 
 ### [Discord](https://discord.gg/SK46885)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

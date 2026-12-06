@@ -1,6 +1,6 @@
 ---
 title: ​Dark Monarchs
-description: W:42 L:38 D:1 Bonus ✅ 40%
+description: W:42 L:38 D:1 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ✅ 17 - 5 **BRASIL ACADEMY**
 date: 2026-11-29T13:15:42.000Z
@@ -15,7 +15,7 @@ date: 2026-11-29T13:15:42.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |

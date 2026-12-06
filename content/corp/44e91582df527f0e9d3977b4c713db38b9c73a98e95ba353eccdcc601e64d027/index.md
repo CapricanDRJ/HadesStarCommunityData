@@ -1,6 +1,6 @@
 ---
 title: ​Stellar Exports
-description: W:163 L:136 D:1 Bonus ✅ 56%
+description: W:163 L:136 D:1 Bonus ❌ 56%
 image: ./favicon.png
 Summary: ❌ 3 - 20 **中国星际联盟**
 date: 2026-11-29T15:45:54.000Z
@@ -25,7 +25,7 @@ Discord preferred nBrqgsV
 <br>
 
 ### [Discord](https://discord.gg/nBrqgsV)
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 56%
 
 | Statistic | Value |
 | --- | --- |
