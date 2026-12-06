@@ -1,6 +1,6 @@
 ---
 title: ​契约-璃月
-description: W:64 L:30 D:2 Bonus ✅ 44%
+description: W:64 L:30 D:2 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ✅ 29 - 0 **Corp\. Luminá**
 date: 2026-11-29T04:10:08.000Z
@@ -15,7 +15,7 @@ date: 2026-11-29T04:10:08.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |

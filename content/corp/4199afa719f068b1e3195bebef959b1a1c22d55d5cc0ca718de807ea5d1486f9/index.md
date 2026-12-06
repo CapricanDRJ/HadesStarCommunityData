@@ -1,6 +1,6 @@
 ---
 title: ​蓝色星系
-description: W:2 L:10 D:0 Bonus ✅ 44%
+description: W:2 L:10 D:0 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ✅ 5 - 0 **Blackwater co\.**
 date: 2026-11-29T04:45:03.000Z
@@ -22,7 +22,7 @@ discord：https://discord.gg/eDKGV87N
 ```
 <br>
 
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |

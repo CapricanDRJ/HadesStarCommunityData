@@ -1,6 +1,6 @@
 ---
 title: ​SternenStaub
-description: W:51 L:142 D:1 Bonus ✅ 46%
+description: W:51 L:142 D:1 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ❌ 3 - 25 **Rising star**
 date: 2026-12-06T00:16:44.000Z
@@ -15,7 +15,7 @@ Wir haben Spaß zusammen.
 ```
 <br>
 
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​Milliways
-description: W:22 L:0 D:0 Bonus ✅ 36%
+description: W:22 L:0 D:0 Bonus ❌ 8%
 image: ./favicon.png
 Summary: ✅ 16 - 3 **九州·华夏**
 date: 2026-11-29T06:10:15.000Z
@@ -15,7 +15,7 @@ date: 2026-11-29T06:10:15.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 36%
+### Whitestar Bonus ❌ 8%
 
 | Statistic | Value |
 | --- | --- |

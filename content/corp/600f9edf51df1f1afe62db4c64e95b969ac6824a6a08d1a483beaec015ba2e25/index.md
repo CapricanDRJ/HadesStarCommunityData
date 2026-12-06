@@ -1,6 +1,6 @@
 ---
 title: ​地球联合
-description: W:42 L:17 D:1 Bonus ✅ 48%
+description: W:42 L:17 D:1 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 37 - 1 **Curiosity \+ Cat**
 date: 2026-11-29T06:20:16.000Z
@@ -23,7 +23,7 @@ QQ群号：742063070
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

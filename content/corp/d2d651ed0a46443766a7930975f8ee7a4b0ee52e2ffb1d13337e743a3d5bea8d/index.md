@@ -1,6 +1,6 @@
 ---
 title: ​RUS
-description: W:103 L:62 D:0 Bonus ✅ 56%
+description: W:103 L:62 D:0 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ❌ 2 - 29 **Auscorp**
 date: 2026-12-05T04:15:15.000Z
@@ -18,7 +18,7 @@ https://t.me/RSeventHS
 ```
 <br>
 
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |

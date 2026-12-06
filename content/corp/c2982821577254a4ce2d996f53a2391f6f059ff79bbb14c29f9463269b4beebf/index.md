@@ -1,6 +1,6 @@
 ---
 title: ​Curiosity + Cat
-description: W:91 L:76 D:2 Bonus ✅ 50%
+description: W:91 L:76 D:2 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ❌ 1 - 37 **地球联合**
 date: 2026-11-29T06:20:16.000Z
@@ -21,7 +21,7 @@ No Discord!
 ```
 <br>
 
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |
