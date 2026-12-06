@@ -1,6 +1,6 @@
 ---
 title: ​Ark Summit
-description: W:44 L:0 D:0 Bonus ✅ 48%
+description: W:44 L:0 D:0 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 28 - 0 **Corp\. Estelar**
 date: 2026-11-29T03:20:05.000Z
@@ -18,7 +18,7 @@ duct yourself appropriately, for we are a highly experienced WS Group
 <br>
 
 ### [Discord](https://discord.gg/teAN7k5Mc7)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
