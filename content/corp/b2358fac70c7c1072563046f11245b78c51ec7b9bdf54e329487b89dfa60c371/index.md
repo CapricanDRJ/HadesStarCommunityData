@@ -1,9 +1,9 @@
 ---
 title: ​attraction.F
-description: W:34 L:9 D:2 Bonus ✅ 40%
+description: W:35 L:9 D:2 Bonus ✅ 40%
 image: ./favicon.png
-Summary: ✅ 13 - 3 **ParalleL**
-date: 2026-12-06T04:11:57.000Z
+Summary: ✅ 5 - 1 **Bastille FR**
+date: 2026-12-06T08:12:11.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,12 +19,13 @@ date: 2026-12-06T04:11:57.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1352 🔺  (8)|
-| ELO Competitive | 1486 🔺  (11)|
-| Total Matches | 45 |
-| Wins | 34 |
+| ELO Regular | 1360 🔺  (9)|
+| ELO Competitive | 1490 🔺  (16)|
+| Total Matches | 46 |
+| Wins | 35 |
 | Losses | 9 |
 | Draws | 2 |
+| Streak | 2 |
 | Streak Record | 13 |
 | Flagship | 0 |
 
@@ -44,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796098317,1795519233,1795513960,1794897750,1794894747,1794300617,1794279897,1793686608,1793686608,1793079812,1793075607,1792463260,1792462058,1791863358,1791857652,1791283285,1791279328,1790659048,1790657245,1790053727,1790044115,1789438812,1789438812,1788867363,1788855347,1788243698,1788239793,1787624204,1787624204,1787040447,1787023024,1786416418,1786415516,1785809838,1785809538,1785213158,1785205949,1784614111,1784602396,1784000610,1783992501,1783406372,1783390453,1782785387,1782171577];
+        let timestamps = [1796112731,1796098317,1795519233,1795513960,1794897750,1794894747,1794300617,1794279897,1793686608,1793686608,1793079812,1793075607,1792463260,1792462058,1791863358,1791857652,1791283285,1791279328,1790659048,1790657245,1790053727,1790044115,1789438812,1789438812,1788867363,1788855347,1788243698,1788239793,1787624204,1787624204,1787040447,1787023024,1786416418,1786415516,1785809838,1785809538,1785213158,1785205949,1784614111,1784602396,1784000610,1783992501,1783406372,1783390453,1782785387,1782171577];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -144,6 +145,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/06 | 5-1 | [Bastille FR](https://ws.tsl.rocks/corp/910f3de039463150a8be5828e846a65c435f5ee4a5ae8ec2d27ab040614e5aa8/) |
 | ✅ | 2026/12/06 | 13-3 | [ParalleL](https://ws.tsl.rocks/corp/b0d15e4f5192e204134729b5923bfc506025455da73f5f107bddc44e5d673b22/) |
 | ❌ | 2026/11/29 | 3-6 | [九州·华夏](https://ws.tsl.rocks/corp/b9cbe11f1e67c4fe116f0b88f6a09cd820c689366a96b35d8393a6ef34b8558f/) |
 | ❌ | 2026/11/29 | 3-27 | [CIS](https://ws.tsl.rocks/corp/3efaab24560531ff257e73bfb281a7e9c0a9d591ac5aff55d05d35f2fb5e1d73/) |
@@ -196,5 +198,5 @@ Corporation ID: b2358fac70c7c1072563046f11245b78c51ec7b9bdf54e329487b89dfa60c371
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796530317"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796544731"></span>
 </div>
