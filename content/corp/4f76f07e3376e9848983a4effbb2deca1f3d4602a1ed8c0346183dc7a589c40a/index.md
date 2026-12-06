@@ -1,9 +1,9 @@
 ---
 title: ​维埃星云氮氢钨钽
-description: W:9 L:14 D:4 Bonus ❌ 6%
+description: W:9 L:15 D:4 Bonus ❌ 6%
 image: ./favicon.png
-Summary: ❌ 0 - 1 **imperio viltrum**
-date: 2026-11-28T01:47:13.000Z
+Summary: ❌ 2 - 3 **Void Blade**
+date: 2026-12-06T12:37:28.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-11-28T01:47:13.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1154 🔻  (-10)|
-| ELO Competitive | 1259 🔻  (-10)|
-| Total Matches | 27 |
+| ELO Regular | 1140 🔻  (-14)|
+| ELO Competitive | 1240 🔻  (-18)|
+| Total Matches | 28 |
 | Wins | 9 |
-| Losses | 14 |
+| Losses | 15 |
 | Draws | 4 |
 | Streak Record | 3 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795398433,1795347118,1794894747,1794894747,1793589593,1793513291,1789846678,1789818206,1789188842,1789178454,1788553691,1788514621,1788065543,1787979019,1787614292,1787147404,1780240389,1774788855,1774267576,1773348830,1773322687,1772621806,1772616699,1772121569,1771681146,1771248820,1770779831];
+        let timestamps = [1796128648,1795398433,1795347118,1794894747,1794894747,1793589593,1793513291,1789846678,1789818206,1789188842,1789178454,1788553691,1788514621,1788065543,1787979019,1787614292,1787147404,1780240389,1774788855,1774267576,1773348830,1773322687,1772621806,1772616699,1772121569,1771681146,1771248820,1770779831];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/06 | 2-3 | [Void Blade](https://ws.tsl.rocks/corp/c5fe94d2b0619190543803f19aea2f70714f32e99c3461b55728522afb0090cc/) |
 | ❌ | 2026/11/28 | 0-1 | [imperio viltrum](https://ws.tsl.rocks/corp/1a05510a2d3a1b3ace3e9e8a00750bf17d53a3cd2d4c6d846f98d54658ffd17f/) |
 | ❌ | 2026/11/27 | 0-1 | [Knights of Solo](https://ws.tsl.rocks/corp/ca874c061d1c3941f5931bd0b184d1c32396462f0fad4751e2ae5a9b15b188e5/) |
 | ❌ | 2026/11/22 | 1-6 | [拼好团](https://ws.tsl.rocks/corp/a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a/) |
@@ -175,5 +176,5 @@ Corporation ID: 4f76f07e3376e9848983a4effbb2deca1f3d4602a1ed8c0346183dc7a589c40a
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795830433"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796560648"></span>
 </div>

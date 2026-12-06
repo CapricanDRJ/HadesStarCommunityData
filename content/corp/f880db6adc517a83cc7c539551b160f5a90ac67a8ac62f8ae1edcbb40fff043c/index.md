@@ -1,6 +1,6 @@
 ---
 title: ​莫比乌斯-星环
-description: W:38 L:29 D:1 Bonus ✅ 42%
+description: W:38 L:29 D:1 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ❌ 1 - 37 **Internationals**
 date: 2026-11-30T06:41:57.000Z
@@ -15,7 +15,7 @@ date: 2026-11-30T06:41:57.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |

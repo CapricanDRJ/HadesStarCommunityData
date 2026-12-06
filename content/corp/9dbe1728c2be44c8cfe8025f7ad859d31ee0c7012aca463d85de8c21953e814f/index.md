@@ -1,6 +1,6 @@
 ---
 title: ​星域
-description: W:85 L:81 D:3 Bonus ✅ 50%
+description: W:85 L:81 D:3 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ❌ 6 - 8 **Crazy Elite**
 date: 2026-11-29T14:15:48.000Z
@@ -15,7 +15,7 @@ Arrogant people are not allowed to enter.傲慢者禁止入内 （2024.10.1）
 ```
 <br>
 
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |

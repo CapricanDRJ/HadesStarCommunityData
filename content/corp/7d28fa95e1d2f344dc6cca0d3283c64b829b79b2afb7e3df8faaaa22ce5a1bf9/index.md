@@ -1,6 +1,6 @@
 ---
 title: ​Hand Of NOD!
-description: W:123 L:45 D:2 Bonus ✅ 50%
+description: W:123 L:45 D:2 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ❌ 19 - 22 **Ƭιтαηѕ Ф тєʀʀσƦ**
 date: 2026-12-06T08:27:12.000Z
@@ -16,7 +16,7 @@ PEACE THROUGH POWER!
 <br>
 
 ### [Discord](https://discord.gg/HfGM4PkP8d)
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |

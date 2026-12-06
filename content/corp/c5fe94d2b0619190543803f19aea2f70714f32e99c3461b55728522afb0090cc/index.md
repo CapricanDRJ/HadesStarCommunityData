@@ -1,9 +1,9 @@
 ---
 title: ​Void Blade
-description: W:0 L:1 D:0 Bonus ❌ 
+description: W:1 L:1 D:0 Bonus ✅ 
 image: ./favicon.png
-Summary: ❌ 3 - 11 **秉元握枢斡化坎离玄墟旌部**
-date: 2026-12-01T06:18:34.000Z
+Summary: ✅ 3 - 2 **维埃星云氮氢钨钽**
+date: 2026-12-06T12:37:28.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-12-01T06:18:34.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ✅ 
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1184 🔻  (-16)|
-| ELO Competitive | 1186 🔻  (-14)|
-| Total Matches | 1 |
-| Wins | 0 |
+| ELO Regular | 1197 🔺  (14)|
+| ELO Competitive | 1204 🔺  (18)|
+| Total Matches | 2 |
+| Wins | 1 |
 | Losses | 1 |
 | Draws | 0 |
 | Flagship | 0 |
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795673914];
+        let timestamps = [1796128648,1795673914];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/06 | 3-2 | [维埃星云氮氢钨钽](https://ws.tsl.rocks/corp/4f76f07e3376e9848983a4effbb2deca1f3d4602a1ed8c0346183dc7a589c40a/) |
 | ❌ | 2026/12/01 | 3-11 | [秉元握枢斡化坎离玄墟旌部](https://ws.tsl.rocks/corp/f92ac64755d82856a50cfc4d8c59f8741e2cfeb50a5a2f9cb46e0769d22a1bcf/) |
 
 ---
@@ -142,5 +143,5 @@ Corporation ID: c5fe94d2b0619190543803f19aea2f70714f32e99c3461b55728522afb0090cc
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796105914"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796560648"></span>
 </div>
