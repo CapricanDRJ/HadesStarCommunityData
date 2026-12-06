@@ -1,9 +1,9 @@
 ---
 title: ​Dominion
-description: W:16 L:13 D:4 Bonus ❌ 7%
+description: W:16 L:14 D:4 Bonus ❌ 7%
 image: ./favicon.png
-Summary: ❌ 0 - 1 **Wolf \- Star**
-date: 2026-11-29T22:05:38.000Z
+Summary: ❌ 0 - 12 **ParalleL**
+date: 2026-12-06T18:22:54.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-11-29T22:05:38.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1220 🔻  (-11)|
-| ELO Competitive | 1333 🔻  (-15)|
-| Total Matches | 33 |
+| ELO Regular | 1202 🔻  (-18)|
+| ELO Competitive | 1320 🔻  (-14)|
+| Total Matches | 34 |
 | Wins | 16 |
-| Losses | 13 |
+| Losses | 14 |
 | Draws | 4 |
 | Streak Record | 4 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795557938,1793155840,1793092429,1791731265,1782975857,1781774361,1781454991,1780867875,1780698560,1780287140,1780059227,1779711597,1779592660,1779209818,1779006111,1778650102,1778539250,1778212949,1778084664,1777778832,1777610289,1777228436,1777147608,1776768436,1776701141,1776268219,1776175686,1775814858,1775550467,1775037011,1774529260,1774019104,1773216505];
+        let timestamps = [1796149374,1795557938,1793155840,1793092429,1791731265,1782975857,1781774361,1781454991,1780867875,1780698560,1780287140,1780059227,1779711597,1779592660,1779209818,1779006111,1778650102,1778539250,1778212949,1778084664,1777778832,1777610289,1777228436,1777147608,1776768436,1776701141,1776268219,1776175686,1775814858,1775550467,1775037011,1774529260,1774019104,1773216505];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -142,6 +142,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/06 | 0-12 | [ParalleL](https://ws.tsl.rocks/corp/b0d15e4f5192e204134729b5923bfc506025455da73f5f107bddc44e5d673b22/) |
 | ❌ | 2026/11/29 | 0-1 | [Wolf \- Star](https://ws.tsl.rocks/corp/844f43d1959cce8e1bba67fe4a0ed6530d5b72b4525ad44c013a81bfcf085d69/) |
 | ↔️ | 2026/11/02 | 0-0 | [生仔未必就系幅](https://ws.tsl.rocks/corp/d087f782474b1b2a225621d23892285b3c3e5c90b0b88e3bb81c8cbb972d28f7/) |
 | ❌ | 2026/11/01 | 0-5 | [Quantum Mass](https://ws.tsl.rocks/corp/44d9c6eeca8ee3bf778e4151cd31aa5ac12fb892236081fc3d7d09271a821f2b/) |
@@ -182,5 +183,5 @@ Corporation ID: b21694860ba07663daf94aff0e0f35e80ab28f41fd94d70e3caee0aa6bacbb12
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795989938"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796581374"></span>
 </div>

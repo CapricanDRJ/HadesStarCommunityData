@@ -1,6 +1,6 @@
 ---
 title: ​alienigenas
-description: W:66 L:19 D:0 Bonus ✅ 48%
+description: W:66 L:19 D:0 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 26 - 8 **Omega Alpha**
 date: 2026-11-29T17:41:04.000Z
@@ -20,7 +20,7 @@ guna actividad con los demas compañeros
 <br>
 
 ### [Discord](https://discord.gg/szv4DVuHA5)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
