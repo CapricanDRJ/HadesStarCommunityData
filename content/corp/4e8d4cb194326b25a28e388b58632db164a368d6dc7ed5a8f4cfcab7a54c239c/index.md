@@ -1,6 +1,6 @@
 ---
 title: ​Тихий Омут
-description: W:212 L:166 D:3 Bonus ✅ 56%
+description: W:212 L:166 D:3 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ❌ 6 - 32 **Deadspace**
 date: 2026-12-05T18:46:19.000Z
@@ -15,7 +15,7 @@ Only for Russian speakers 🇷🇺
 ```
 <br>
 
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |

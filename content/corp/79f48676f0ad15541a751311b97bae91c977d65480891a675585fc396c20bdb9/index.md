@@ -1,6 +1,6 @@
 ---
 title: ​初始之音
-description: W:14 L:17 D:0 Bonus ✅ 32%
+description: W:14 L:17 D:0 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ❌ 3 - 13 **E\.T\.A**
 date: 2026-12-02T06:10:09.000Z
@@ -15,7 +15,7 @@ date: 2026-12-02T06:10:09.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 32%
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |

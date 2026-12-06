@@ -1,6 +1,6 @@
 ---
 title: ​Legion Prime
-description: W:33 L:28 D:0 Bonus ✅ 42%
+description: W:33 L:28 D:0 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ✅ 27 - 0 **太空的猫**
 date: 2026-11-29T00:14:54.000Z
@@ -17,7 +17,7 @@ S!
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |
