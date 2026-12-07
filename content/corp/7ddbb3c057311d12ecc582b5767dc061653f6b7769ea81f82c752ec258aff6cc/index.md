@@ -1,6 +1,6 @@
 ---
 title: ​Internationals
-description: W:119 L:84 D:0 Bonus ✅ 58%
+description: W:119 L:84 D:0 Bonus ❌ 19%
 image: ./favicon.png
 Summary: ✅ 37 - 1 **莫比乌斯\-星环**
 date: 2026-11-30T06:41:57.000Z
@@ -18,7 +18,7 @@ S2 donations welcome.
 <br>
 
 ### [Discord](https://discord.gg/gBPEdZt)
-### Whitestar Bonus ✅ 58%
+### Whitestar Bonus ❌ 19%
 
 | Statistic | Value |
 | --- | --- |

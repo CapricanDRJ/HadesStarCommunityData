@@ -1,6 +1,6 @@
 ---
 title: ​UAGC
-description: W:127 L:132 D:3 Bonus ✅ 54%
+description: W:127 L:132 D:3 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ❌ 16 - 20 **Stargate Corp**
 date: 2026-12-06T12:27:28.000Z
@@ -17,7 +17,7 @@ date: 2026-12-06T12:27:28.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

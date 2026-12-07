@@ -1,6 +1,6 @@
 ---
 title: ​第一序列
-description: W:82 L:78 D:1 Bonus ✅ 54%
+description: W:82 L:78 D:1 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ✅ 10 - 3 **Hellfire Club**
 date: 2026-11-30T05:25:52.000Z
@@ -18,7 +18,7 @@ date: 2026-11-30T05:25:52.000Z
 <br>
 
 ### [Discord](https://discord.gg/U7S2BaueGU)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

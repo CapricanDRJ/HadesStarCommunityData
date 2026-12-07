@@ -1,6 +1,6 @@
 ---
 title: ​Russian space 3
-description: W:122 L:18 D:0 Bonus ✅ 52%
+description: W:122 L:18 D:0 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 35 - 3 **Dumpster Fire**
 date: 2026-11-30T04:46:50.000Z
@@ -15,7 +15,7 @@ date: 2026-11-30T04:46:50.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

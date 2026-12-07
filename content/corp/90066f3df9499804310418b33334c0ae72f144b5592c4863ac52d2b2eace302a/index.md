@@ -1,6 +1,6 @@
 ---
 title: ​DarkMoon
-description: W:112 L:23 D:4 Bonus ✅ 52%
+description: W:112 L:23 D:4 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 38 - 1 **Dumpster Fire**
 date: 2026-11-30T05:46:54.000Z
@@ -17,7 +17,7 @@ date: 2026-11-30T05:46:54.000Z
 <br>
 
 ### [Discord](https://discord.gg/Vaf5WV2QQs)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
