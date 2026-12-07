@@ -1,6 +1,6 @@
 ---
 title: ​星落※
-description: W:1 L:2 D:0 Bonus ✅ 26%
+description: W:1 L:2 D:0 Bonus ❌ 3%
 image: ./favicon.png
 Summary: ✅ 10 - 0 **Sunat\.**
 date: 2026-11-30T14:47:30.000Z
@@ -15,7 +15,7 @@ date: 2026-11-30T14:47:30.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 26%
+### Whitestar Bonus ❌ 3%
 
 | Statistic | Value |
 | --- | --- |
