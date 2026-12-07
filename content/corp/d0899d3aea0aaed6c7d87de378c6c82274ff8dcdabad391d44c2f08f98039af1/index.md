@@ -1,6 +1,6 @@
 ---
 title: ​Croce del Sud
-description: W:50 L:43 D:0 Bonus ✅ 50%
+description: W:50 L:43 D:0 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ❌ 0 - 10 **three kitties**
 date: 2026-11-30T23:58:11.000Z
@@ -18,7 +18,7 @@ date: 2026-11-30T23:58:11.000Z
 <br>
 
 ### [Discord](https://discord.gg/jPZ6zuXRmv)
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |

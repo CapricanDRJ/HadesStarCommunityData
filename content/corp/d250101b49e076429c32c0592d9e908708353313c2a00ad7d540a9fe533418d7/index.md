@@ -1,6 +1,6 @@
 ---
 title: ​Mosaic
-description: W:8 L:1 D:0 Bonus ✅ 32%
+description: W:8 L:1 D:0 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ✅ 18 - 2 **Deathwatch**
 date: 2026-11-30T21:18:00.000Z
@@ -15,7 +15,7 @@ date: 2026-11-30T21:18:00.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 32%
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |

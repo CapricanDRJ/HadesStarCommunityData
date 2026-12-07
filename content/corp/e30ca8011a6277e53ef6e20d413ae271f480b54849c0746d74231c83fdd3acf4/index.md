@@ -1,6 +1,6 @@
 ---
 title: ​ALPHA
-description: W:82 L:69 D:7 Bonus ✅ 46%
+description: W:82 L:69 D:7 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ❌ 3 - 11 **碧霄殿**
 date: 2026-12-06T03:06:54.000Z
@@ -16,7 +16,7 @@ Crecer principal objetivo        Leko:Join us we need active member
 ```
 <br>
 
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |
