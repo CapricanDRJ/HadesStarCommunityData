@@ -1,6 +1,6 @@
 ---
 title: ​imperio galacti
-description: W:131 L:50 D:2 Bonus ✅ 52%
+description: W:131 L:50 D:2 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 10 - 24 **Лунный Феникс**
 date: 2026-12-05T14:35:59.000Z
@@ -17,7 +17,7 @@ telar, Alfa Omega GuistonRA
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

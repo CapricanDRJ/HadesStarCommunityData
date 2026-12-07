@@ -1,6 +1,6 @@
 ---
 title: ​ITALIA
-description: W:101 L:8 D:2 Bonus ✅ 48%
+description: W:101 L:8 D:2 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 40 - 2 **Kelebra**
 date: 2026-11-30T12:02:17.000Z
@@ -17,7 +17,7 @@ ui giàce NONNA DI CAPPUCCETTO.
 <br>
 
 ### [Discord](https://discord.gg/https://discord.gg/WWfeyVes)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

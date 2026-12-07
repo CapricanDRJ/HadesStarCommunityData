@@ -1,6 +1,6 @@
 ---
 title: ​龙的传人
-description: W:46 L:50 D:5 Bonus ✅ 44%
+description: W:46 L:50 D:5 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ❌ 3 - 19 **imperio galacti**
 date: 2026-11-30T12:07:17.000Z
@@ -15,7 +15,7 @@ date: 2026-11-30T12:07:17.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |

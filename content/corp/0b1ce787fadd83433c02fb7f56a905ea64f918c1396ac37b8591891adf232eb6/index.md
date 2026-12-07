@@ -1,6 +1,6 @@
 ---
 title: ​Kelebra
-description: W:80 L:74 D:2 Bonus ✅ 48%
+description: W:80 L:74 D:2 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 19 - 0 **Stargate Sg7**
 date: 2026-11-30T12:19:41.000Z
@@ -17,7 +17,7 @@ date: 2026-11-30T12:19:41.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
