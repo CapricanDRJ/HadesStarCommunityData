@@ -1,6 +1,6 @@
 ---
 title: ​Wolf - Star
-description: W:15 L:1 D:0 Bonus ✅ 34%
+description: W:15 L:1 D:0 Bonus ❌ 7%
 image: ./favicon.png
 Summary: ✅ 1 - 0 **Dominion**
 date: 2026-11-29T22:05:38.000Z
@@ -15,7 +15,7 @@ date: 2026-11-29T22:05:38.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 34%
+### Whitestar Bonus ❌ 7%
 
 | Statistic | Value |
 | --- | --- |

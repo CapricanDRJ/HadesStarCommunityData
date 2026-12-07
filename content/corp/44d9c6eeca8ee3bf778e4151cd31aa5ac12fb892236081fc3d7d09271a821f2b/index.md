@@ -1,6 +1,6 @@
 ---
 title: ​Quantum Mass
-description: W:25 L:11 D:0 Bonus ✅ 36%
+description: W:25 L:11 D:0 Bonus ❌ 8%
 image: ./favicon.png
 Summary: ❌ 6 - 29 **Terransubempire**
 date: 2026-12-05T16:16:07.000Z
@@ -15,7 +15,7 @@ date: 2026-12-05T16:16:07.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 36%
+### Whitestar Bonus ❌ 8%
 
 | Statistic | Value |
 | --- | --- |
