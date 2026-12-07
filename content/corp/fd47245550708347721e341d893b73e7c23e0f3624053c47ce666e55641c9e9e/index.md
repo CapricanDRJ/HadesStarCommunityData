@@ -1,6 +1,6 @@
 ---
 title: ​Nine's Own Goal
-description: W:59 L:55 D:2 Bonus ✅ 48%
+description: W:59 L:55 D:2 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 32 - 0 **Argentina 1\.0**
 date: 2026-11-30T18:32:47.000Z
@@ -17,7 +17,7 @@ on events. No alts.
 <br>
 
 ### [Discord](https://discord.gg/zVyGtnjRyy)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

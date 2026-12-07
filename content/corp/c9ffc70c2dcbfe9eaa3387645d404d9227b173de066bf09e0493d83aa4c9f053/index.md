@@ -1,6 +1,6 @@
 ---
 title: ​Лютые
-description: W:80 L:30 D:1 Bonus ✅ 50%
+description: W:80 L:30 D:1 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ✅ 26 - 3 **Spacekill**
 date: 2026-11-30T16:27:38.000Z
@@ -16,7 +16,7 @@ date: 2026-11-30T16:27:38.000Z
 <br>
 
 ### [Discord](https://discord.gg/https://t.me/Lyutyee)
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |

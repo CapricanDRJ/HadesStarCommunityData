@@ -1,6 +1,6 @@
 ---
 title: ​lonewolf
-description: W:92 L:27 D:3 Bonus ✅ 48%
+description: W:92 L:27 D:3 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 26 - 4 **Os Guild**
 date: 2026-11-30T17:12:41.000Z
@@ -18,7 +18,7 @@ nks
 <br>
 
 ### [Discord](https://discord.gg/bCDnyHe57T)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
