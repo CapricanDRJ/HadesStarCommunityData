@@ -1,9 +1,9 @@
 ---
 title: ​Quantum Cats
-description: W:11 L:13 D:0 Bonus ❌ 7%
+description: W:11 L:14 D:0 Bonus ❌ 7%
 image: ./favicon.png
-Summary: ❌ 4 - 11 **северный шторм**
-date: 2026-02-25T05:51:24.000Z
+Summary: ❌ 1 - 18 **Russian space 3**
+date: 2026-12-08T12:40:51.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -22,11 +22,11 @@ lease join us on Discord and don't be a stranger!
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1185 🔻  (-8)|
-| ELO Competitive | 1253 🔻  (-2)|
-| Total Matches | 24 |
+| ELO Regular | 1183 🔻  (-2)|
+| ELO Competitive | 1253 🔻  (0)|
+| Total Matches | 25 |
 | Wins | 11 |
-| Losses | 13 |
+| Losses | 14 |
 | Draws | 0 |
 | Streak Record | 2 |
 | Flagship | 6 |
@@ -47,7 +47,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1771566684,1769810273,1761508062,1753849085,1741269060,1738860837,1737613131,1736390609,1735280816,1734576236,1733365011,1732171145,1730964634,1729751827,1728620632,1727318502,1725957346,1717733812,1716871871,1715226553,1712504266,1707426280,1702600821,1700423064];
+        let timestamps = [1796301651,1771566684,1769810273,1761508062,1753849085,1741269060,1738860837,1737613131,1736390609,1735280816,1734576236,1733365011,1732171145,1730964634,1729751827,1728620632,1727318502,1725957346,1717733812,1716871871,1715226553,1712504266,1707426280,1702600821,1700423064];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -138,6 +138,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/08 | 1-18 | [Russian space 3](https://ws.tsl.rocks/corp/e801d288bf6d95e9705e8f7d791fdcb030abe8bebaf2980bc32fb453f95575d7/) |
 | ❌ | 2026/02/25 | 4-11 | [северный шторм](https://ws.tsl.rocks/corp/6f96aa1102eb9f74854d6fec810da14ef1d04b0c3ce3e61044affea7ecb920dc/) |
 | ✅ | 2026/02/04 | 28-3 | [繁星一夢](https://ws.tsl.rocks/corp/aa5c727d4c474affdae1b8a4ceaa1a4d1749c24368741cfaf77e72e2bef86764/) |
 | ✅ | 2025/10/31 | 16-9 | [The X \- Files](https://ws.tsl.rocks/corp/f13cb0ae2dbb0654a2067c8749f86bce49edc5b520bd391c7af11948f23a41fb/) |
@@ -169,5 +170,5 @@ Corporation ID: 0b6309a414bde261db3ee5592ae72168ca48d02558f5bc597950f11e55f92ae6
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1771998684"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796733651"></span>
 </div>
