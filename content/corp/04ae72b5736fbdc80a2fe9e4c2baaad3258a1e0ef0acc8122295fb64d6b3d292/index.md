@@ -1,6 +1,6 @@
 ---
 title: ​three kitties
-description: W:134 L:106 D:7 Bonus ✅ 52%
+description: W:134 L:106 D:7 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 6 - 28 **Rogue One**
 date: 2026-12-02T08:05:16.000Z
@@ -17,7 +17,7 @@ e Infos on Discord or at: hadestitans.com
 <br>
 
 ### [Discord](https://discord.gg/YPC7XenfdY)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​Solar Corp
-description: W:53 L:7 D:0 Bonus ✅ 42%
+description: W:53 L:7 D:0 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ✅ 15 - 3 **101**
 date: 2026-12-01T00:43:14.000Z
@@ -15,7 +15,7 @@ date: 2026-12-01T00:43:14.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |

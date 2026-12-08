@@ -1,6 +1,6 @@
 ---
 title: ​Stella☆Glow
-description: W:106 L:43 D:1 Bonus ✅ 52%
+description: W:106 L:43 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 19 - 7 **Death Star llc\.**
 date: 2026-11-30T23:23:09.000Z
@@ -29,7 +29,7 @@ Discord required for WS.
 <br>
 
 ### [Discord](https://discord.gg/uhka53GbmX)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​仙女座星雲
-description: W:265 L:104 D:5 Bonus ✅ 58%
+description: W:265 L:104 D:5 Bonus ❌ 19%
 image: ./favicon.png
 Summary: ✅ 13 - 6 **Grater U**
 date: 2026-11-30T23:51:32.000Z
@@ -30,7 +30,7 @@ B站d音搜：仙女座星雲土豆
 <br>
 
 ### [Discord](https://discord.gg/snwFMgDPms)
-### Whitestar Bonus ✅ 58%
+### Whitestar Bonus ❌ 19%
 
 | Statistic | Value |
 | --- | --- |
