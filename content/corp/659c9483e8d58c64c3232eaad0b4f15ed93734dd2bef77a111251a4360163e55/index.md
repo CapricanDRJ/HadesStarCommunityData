@@ -1,9 +1,9 @@
 ---
 title: ​Ereboros
-description: W:17 L:6 D:0 Bonus ✅ 36%
+description: W:17 L:7 D:0 Bonus ✅ 36%
 image: ./favicon.png
-Summary: ✅ 18 - 0 **W\.A\.L\.R\.U\.S\.**
-date: 2026-12-01T21:59:41.000Z
+Summary: ❌ 3 - 7 **CORE INFLICTION**
+date: 2026-12-08T09:05:36.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-12-01T21:59:41.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1300 🔺  (5)|
-| ELO Competitive | 1380 🔺  (5)|
-| Total Matches | 23 |
+| ELO Regular | 1282 🔻  (-18)|
+| ELO Competitive | 1360 🔻  (-20)|
+| Total Matches | 24 |
 | Wins | 17 |
-| Losses | 6 |
+| Losses | 7 |
 | Draws | 0 |
 | Streak Record | 8 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795730381,1795058453,1794511482,1793919399,1793291360,1792672690,1792107148,1791472838,1790774098,1790248687,1789633765,1789043128,1788490602,1787831502,1787237236,1786702719,1786043265,1785421660,1784823508,1784201293,1783599243,1783013711,1782127402];
+        let timestamps = [1796288736,1795730381,1795058453,1794511482,1793919399,1793291360,1792672690,1792107148,1791472838,1790774098,1790248687,1789633765,1789043128,1788490602,1787831502,1787237236,1786702719,1786043265,1785421660,1784823508,1784201293,1783599243,1783013711,1782127402];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/08 | 3-7 | [CORE INFLICTION](https://ws.tsl.rocks/corp/3f19dc83ca1c752b1580721e286ad8904ba9035827b1efc238a25d7f62179b62/) |
 | ✅ | 2026/12/01 | 18-0 | [W\.A\.L\.R\.U\.S\.](https://ws.tsl.rocks/corp/3360cfbc27ced65ef69f7de87380357cd8d4a316d8701e67b93a624d481bf313/) |
 | ❌ | 2026/11/24 | 0-9 | [九州·白星](https://ws.tsl.rocks/corp/1ece3c742f5a63f10019098583abc17ef0a392394933e56e5c657f4f0b920820/) |
 | ❌ | 2026/11/17 | 2-3 | [Rabid Butterfly](https://ws.tsl.rocks/corp/a0d763a104c0d28dfd61ffe359b2ee604d5027b7db65bbae8e9d4a1b95a2929a/) |
@@ -171,5 +172,5 @@ Corporation ID: 659c9483e8d58c64c3232eaad0b4f15ed93734dd2bef77a111251a4360163e55
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796162381"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796720736"></span>
 </div>

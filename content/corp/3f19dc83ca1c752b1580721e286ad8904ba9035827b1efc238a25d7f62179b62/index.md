@@ -1,9 +1,9 @@
 ---
 title: ​CORE INFLICTION
-description: W:6 L:8 D:0 Bonus ✅ 40%
+description: W:8 L:8 D:0 Bonus ✅ 40%
 image: ./favicon.png
-Summary: ✅ 4 - 1 **Страж Галактики**
-date: 2026-12-01T12:33:58.000Z
+Summary: ✅ 7 - 3 **Ereboros**
+date: 2026-12-08T09:05:36.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -24,14 +24,14 @@ Project for Permanent Peace
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1204 🔺  (12)|
-| ELO Competitive | 1235 🔺  (17)|
-| Total Matches | 14 |
-| Wins | 6 |
+| ELO Regular | 1238 🔺  (18)|
+| ELO Competitive | 1256 🔺  (21)|
+| Total Matches | 16 |
+| Wins | 8 |
 | Losses | 8 |
 | Draws | 0 |
-| Streak | 2 |
-| Streak Record | 2 |
+| Streak | 4 |
+| Streak Record | 4 |
 | Flagship | 6 |
 
 ---
@@ -50,7 +50,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795696438,1795682022,1795085781,1794477238,1793889602,1793230666,1792667425,1792053504,1791437389,1790835086,1790162771,1789715166,1789225498,1701919177];
+        let timestamps = [1796288736,1796288436,1795696438,1795682022,1795085781,1794477238,1793889602,1793230666,1792667425,1792053504,1791437389,1790835086,1790162771,1789715166,1789225498,1701919177];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -146,6 +146,8 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/08 | 7-3 | [Ereboros](https://ws.tsl.rocks/corp/659c9483e8d58c64c3232eaad0b4f15ed93734dd2bef77a111251a4360163e55/) |
+| ✅ | 2026/12/08 | 4-0 | [永恒之梦](https://ws.tsl.rocks/corp/51524c100011292acfff96dc47f5b506950922c6e467b1586d5c571cc281fd4d/) |
 | ✅ | 2026/12/01 | 4-1 | [Страж Галактики](https://ws.tsl.rocks/corp/ab4f340d0afdb0896e9ea68431795c811edc1afc130d1e15d53b78abfaf1bace/) |
 | ✅ | 2026/12/01 | 7-0 | [CORPORATION](https://ws.tsl.rocks/corp/e62cf4475620e696f2b0371ab2ecab802b6a0e02fb76a6adc05a14aa2fc9d49e/) |
 | ❌ | 2026/11/24 | 3-8 | [九州·华夏](https://ws.tsl.rocks/corp/b9cbe11f1e67c4fe116f0b88f6a09cd820c689366a96b35d8393a6ef34b8558f/) |
@@ -167,5 +169,5 @@ Corporation ID: 3f19dc83ca1c752b1580721e286ad8904ba9035827b1efc238a25d7f62179b62
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796128438"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796720736"></span>
 </div>

@@ -1,9 +1,9 @@
 ---
 title: ​永恒之梦
-description: W:6 L:3 D:2 Bonus ❌ 5%
+description: W:6 L:4 D:2 Bonus ❌ 5%
 image: ./favicon.png
-Summary: ✅ 3 - 0 **地球星际集团**
-date: 2024-09-02T13:45:14.000Z
+Summary: ❌ 0 - 4 **CORE INFLICTION**
+date: 2026-12-08T09:00:36.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -20,11 +20,11 @@ date: 2024-09-02T13:45:14.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1225 🔺  (6)|
-| ELO Competitive | 1243 🔺  (9)|
-| Total Matches | 11 |
+| ELO Regular | 1210 🔻  (-16)|
+| ELO Competitive | 1228 🔻  (-15)|
+| Total Matches | 12 |
 | Wins | 6 |
-| Losses | 3 |
+| Losses | 4 |
 | Draws | 2 |
 | Streak Record | 3 |
 | Flagship | 2 |
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1724852714,1724304888,1723778928,1723755531,1723013581,1723004867,1722569423,1722569123,1722091905,1721635716,1721203587];
+        let timestamps = [1796288436,1724852714,1724304888,1723778928,1723755531,1723013581,1723004867,1722569423,1722569123,1722091905,1721635716,1721203587];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/08 | 0-4 | [CORE INFLICTION](https://ws.tsl.rocks/corp/3f19dc83ca1c752b1580721e286ad8904ba9035827b1efc238a25d7f62179b62/) |
 | ✅ | 2024/09/02 | 3-0 | [地球星际集团](https://ws.tsl.rocks/corp/05094116a999d8e077c5e53dc2241a870c7dc2e68e016455c606ada0dcb40b62/) |
 | ↔️ | 2024/08/27 | 0-0 | [舰队联邦\[FF\]](https://ws.tsl.rocks/corp/a416c5b53512093490461bf0dab583fbb401f5850470774f6de02dafe6ca3655/) |
 | ✅ | 2024/08/21 | 3-0 | [Weyland Yutani](https://ws.tsl.rocks/corp/9799c33a0ecdcf321ad446a18f4e7f520610d26ec5f13e0c6b7a411dec2e2e46/) |
@@ -154,5 +155,5 @@ Corporation ID: 51524c100011292acfff96dc47f5b506950922c6e467b1586d5c571cc281fd4d
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1725284714"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796720436"></span>
 </div>

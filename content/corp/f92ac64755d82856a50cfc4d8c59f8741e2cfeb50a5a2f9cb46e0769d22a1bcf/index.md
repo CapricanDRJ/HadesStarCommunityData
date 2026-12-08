@@ -1,6 +1,6 @@
 ---
 title: ​秉元握枢斡化坎离玄墟旌部
-description: W:3 L:3 D:0 Bonus ✅ 
+description: W:3 L:3 D:0 Bonus ❌ 
 image: ./favicon.png
 Summary: ✅ 10 - 9 **New YuGiOh**
 date: 2026-12-01T09:43:05.000Z
@@ -15,7 +15,7 @@ date: 2026-12-01T09:43:05.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 
+### Whitestar Bonus ❌ 
 
 | Statistic | Value |
 | --- | --- |
