@@ -1,6 +1,6 @@
 ---
 title: ​Schnuppenfarm
-description: W:14 L:18 D:0 Bonus ✅ 40%
+description: W:14 L:18 D:0 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ✅ 13 - 1 **Terranova**
 date: 2026-12-01T01:23:16.000Z
@@ -17,7 +17,7 @@ date: 2026-12-01T01:23:16.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |
