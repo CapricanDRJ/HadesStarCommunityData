@@ -1,6 +1,6 @@
 ---
 title: ​First Legion
-description: W:130 L:126 D:3 Bonus ✅ 52%
+description: W:130 L:126 D:3 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 0 - 27 **柯伊伯带**
 date: 2026-12-08T03:45:16.000Z
@@ -17,7 +17,7 @@ Sister corporations: TeddisaurusWrex, Armored Union
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

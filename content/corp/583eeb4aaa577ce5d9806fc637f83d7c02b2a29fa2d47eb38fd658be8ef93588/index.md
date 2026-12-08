@@ -1,6 +1,6 @@
 ---
 title: ​Bunker
-description: W:53 L:71 D:2 Bonus ✅ 42%
+description: W:53 L:71 D:2 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ❌ 3 - 17 **柯伊伯带**
 date: 2026-12-01T21:44:40.000Z
@@ -18,7 +18,7 @@ IS DEAD//THE CORP IS DEAD//THE CORP IS DEAD//THE CORP IS DEAD|
 <br>
 
 ### [Discord](https://discord.gg/TZRY8esKFz)
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |
