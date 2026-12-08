@@ -1,6 +1,6 @@
 ---
 title: ​GDZ
-description: W:108 L:77 D:1 Bonus ✅ 52%
+description: W:108 L:77 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 13 - 20 **Internationals**
 date: 2026-12-07T12:44:07.000Z
@@ -16,7 +16,7 @@ date: 2026-12-07T12:44:07.000Z
 <br>
 
 ### [Discord](https://discord.gg/3Kn48fX)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

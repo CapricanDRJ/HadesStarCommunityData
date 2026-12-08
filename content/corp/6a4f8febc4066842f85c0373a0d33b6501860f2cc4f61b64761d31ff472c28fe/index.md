@@ -1,9 +1,9 @@
 ---
 title: ​Quilliance
-description: W:54 L:11 D:0 Bonus ❌ 12%
+description: W:55 L:11 D:0 Bonus ✅ 46%
 image: ./favicon.png
-Summary: ✅ 39 - 0 **星域**
-date: 2026-11-04T06:45:42.000Z
+Summary: ✅ 38 - 4 **BRhue**
+date: 2026-12-08T14:20:59.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -18,16 +18,17 @@ Discord Active • Coop DRS7-10
 <br>
 
 ### [Discord](https://discord.gg/6QQJkJ4)
-### Whitestar Bonus ❌ 12%
+### Whitestar Bonus ✅ 46%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1460 🔺  (2)|
-| ELO Competitive | 1699 🔺  (7)|
-| Total Matches | 65 |
-| Wins | 54 |
+| ELO Regular | 1461 🔺  (2)|
+| ELO Competitive | 1704 🔺  (5)|
+| Total Matches | 66 |
+| Wins | 55 |
 | Losses | 11 |
 | Draws | 0 |
+| Streak | 2 |
 | Streak Record | 17 |
 | Flagship | 7 |
 
@@ -47,7 +48,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1793342742,1792078139,1790858216,1789664106,1787257972,1786030345,1784810287,1781171980,1780123221,1778763659,1777553206,1776337916,1772727851,1771503891,1770308137,1769108675,1767868983,1766074707,1765471707,1763121782,1761838858,1759403777,1756826718,1755600340,1754390850,1751969260,1749529851,1747109983,1745919903,1744701875,1743411461,1742191590,1741085770,1739775260,1738582266,1737349902,1736148986,1734926584,1733993911,1732767939,1731582896,1730384080,1729771357,1728558118,1727354859,1726144846,1724935052,1723739613,1722524650,1721313871,1720697755,1719494469,1718276035,1717098463,1715863511,1714659195,1712232628,1711022298,1709815614,1708595658,1707383004,1706173583,1704970331,1702549122,1701338827];
+        let timestamps = [1796307659,1793342742,1792078139,1790858216,1789664106,1787257972,1786030345,1784810287,1781171980,1780123221,1778763659,1777553206,1776337916,1772727851,1771503891,1770308137,1769108675,1767868983,1766074707,1765471707,1763121782,1761838858,1759403777,1756826718,1755600340,1754390850,1751969260,1749529851,1747109983,1745919903,1744701875,1743411461,1742191590,1741085770,1739775260,1738582266,1737349902,1736148986,1734926584,1733993911,1732767939,1731582896,1730384080,1729771357,1728558118,1727354859,1726144846,1724935052,1723739613,1722524650,1721313871,1720697755,1719494469,1718276035,1717098463,1715863511,1714659195,1712232628,1711022298,1709815614,1708595658,1707383004,1706173583,1704970331,1702549122,1701338827];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +137,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 | Opponent | Wins | Losses | Draws | Total Matches |
 | --- | --- | --- | --- | --- |
+| [BRhue](https://ws.tsl.rocks/corp/cf382c812409b617906f693517aebeee55e827f37c20a515ff23810e49d6310d/) | 2 | 0 | 0 | 2 |
 | [ГОРИЗОНТ](https://ws.tsl.rocks/corp/fc3e048fc6343ca1150c739ea0ee3851e467726090f1a6be2e8ce1f4851c7362/) | 2 | 0 | 0 | 2 |
 | [Слава Украине\!](https://ws.tsl.rocks/corp/15bb6468a62584f5281a81614dde743b4bbf2196289e4c346da53f96e2e140c1/) | 0 | 2 | 0 | 2 |
 | [The Star League](https://ws.tsl.rocks/corp/f8b4a4ab48d0f4dc8e2d35c049289e4cd31960c34c0d114426164f223cdb5140/) | 2 | 0 | 0 | 2 |
@@ -152,6 +154,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/08 | 38-4 | [BRhue](https://ws.tsl.rocks/corp/cf382c812409b617906f693517aebeee55e827f37c20a515ff23810e49d6310d/) |
 | ✅ | 2026/11/04 | 39-0 | [星域](https://ws.tsl.rocks/corp/9dbe1728c2be44c8cfe8025f7ad859d31ee0c7012aca463d85de8c21953e814f/) |
 | ❌ | 2026/10/20 | 7-11 | [BlackStar Order](https://ws.tsl.rocks/corp/e75857448fb1e8d620c964ec4abe23f7e07374a4a70fde79f655862152e8f428/) |
 | ✅ | 2026/10/06 | 31-7 | [Hamburg AG 2](https://ws.tsl.rocks/corp/d4075195191cabef801494d3accc0e6cc8c09f534fd9203f6e43c9930acffa56/) |
@@ -224,5 +227,5 @@ Corporation ID: 6a4f8febc4066842f85c0373a0d33b6501860f2cc4f61b64761d31ff472c28fe
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1793774742"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796739659"></span>
 </div>
