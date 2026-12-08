@@ -1,6 +1,6 @@
 ---
 title: ​Deathwatch
-description: W:37 L:21 D:1 Bonus ✅ 42%
+description: W:37 L:21 D:1 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ✅ 21 - 0 **太阳系星盟·白星观测站**
 date: 2026-12-01T06:31:54.000Z
@@ -15,7 +15,7 @@ date: 2026-12-01T06:31:54.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |

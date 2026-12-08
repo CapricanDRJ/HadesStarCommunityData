@@ -1,9 +1,9 @@
 ---
 title: ​太阳系星盟
-description: W:10 L:9 D:2 Bonus ❌ 6%
+description: W:11 L:9 D:2 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ❌ 0 - 10 **阿尔特拉集团**
-date: 2026-12-03T16:02:38.000Z
+Summary: ✅ 6 - 0 **CORPORATION**
+date: 2026-12-08T04:50:20.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-12-03T16:02:38.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 6%
+### Whitestar Bonus ✅ 32%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1204 🔻  (-18)|
-| ELO Competitive | 1299 🔻  (-13)|
-| Total Matches | 21 |
-| Wins | 10 |
+| ELO Regular | 1220 🔺  (16)|
+| ELO Competitive | 1312 🔺  (12)|
+| Total Matches | 22 |
+| Wins | 11 |
 | Losses | 9 |
 | Draws | 2 |
 | Streak Record | 3 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795881758,1795630966,1795096295,1794671276,1794567344,1794126665,1794059673,1793538526,1793486562,1793022719,1792950129,1792462058,1792424805,1791808986,1791123780,1790604676,1787401866,1748267201,1747834466,1747361990,1746891517];
+        let timestamps = [1796273420,1795881758,1795630966,1795096295,1794671276,1794567344,1794126665,1794059673,1793538526,1793486562,1793022719,1792950129,1792462058,1792424805,1791808986,1791123780,1790604676,1787401866,1748267201,1747834466,1747361990,1746891517];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/08 | 6-0 | [CORPORATION](https://ws.tsl.rocks/corp/e62cf4475620e696f2b0371ab2ecab802b6a0e02fb76a6adc05a14aa2fc9d49e/) |
 | ❌ | 2026/12/03 | 0-10 | [阿尔特拉集团](https://ws.tsl.rocks/corp/b44d9d872fc500197dc86de9d5038463acd771333da46a48b5b55cd33baea1cf/) |
 | ❌ | 2026/11/30 | 3-4 | [ParalleL](https://ws.tsl.rocks/corp/b0d15e4f5192e204134729b5923bfc506025455da73f5f107bddc44e5d673b22/) |
 | ↔️ | 2026/11/24 | 5-5 | [Sunat\.](https://ws.tsl.rocks/corp/b5e4c85c4fa82637c82ad54be6551a9383eaeb40c8df386d51de2b7fafd6a562/) |
@@ -168,5 +169,5 @@ Corporation ID: 95985d5638e8398d249c8e1660b53ccf4b8c3227e16e61b8e0ee78a867db650d
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796313758"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796705420"></span>
 </div>
