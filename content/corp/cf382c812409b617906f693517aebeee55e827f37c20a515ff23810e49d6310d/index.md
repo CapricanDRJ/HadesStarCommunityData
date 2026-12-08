@@ -1,6 +1,6 @@
 ---
 title: ​BRhue
-description: W:47 L:160 D:1 Bonus ✅ 52%
+description: W:47 L:160 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 4 - 38 **Quilliance**
 date: 2026-12-08T14:20:59.000Z
@@ -20,7 +20,7 @@ Juntos somos mais fortes.
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
