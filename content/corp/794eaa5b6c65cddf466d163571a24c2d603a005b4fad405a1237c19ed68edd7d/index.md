@@ -1,9 +1,9 @@
 ---
 title: ​Blackwater co.
-description: W:1 L:5 D:1 Bonus ✅ 28%
+description: W:1 L:6 D:1 Bonus ✅ 28%
 image: ./favicon.png
-Summary: ✅ 1 - 0 **The Conquerors**
-date: 2026-12-04T08:58:47.000Z
+Summary: ❌ 0 - 11 **白虹贯日**
+date: 2026-12-09T13:47:37.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -22,11 +22,11 @@ miglior piazzamento in classifica: 69esimi
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1148 🔺  (18)|
-| ELO Competitive | 1154 🔺  (18)|
-| Total Matches | 7 |
+| ELO Regular | 1141 🔻  (-7)|
+| ELO Competitive | 1150 🔻  (-5)|
+| Total Matches | 8 |
 | Wins | 1 |
-| Losses | 5 |
+| Losses | 6 |
 | Draws | 1 |
 | Flagship | 0 |
 
@@ -46,7 +46,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795942727,1795495503,1792450045,1748521403,1747458635,1718149733,1699790876];
+        let timestamps = [1796392057,1795942727,1795495503,1792450045,1748521403,1747458635,1718149733,1699790876];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -137,6 +137,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/09 | 0-11 | [白虹贯日](https://ws.tsl.rocks/corp/099d8a6a1a96f71e6880717b00f60408e602eee4a4c37ddab363966664b099f9/) |
 | ✅ | 2026/12/04 | 1-0 | [The Conquerors](https://ws.tsl.rocks/corp/2e2783370b5f53187a1508c3047f31678cca6b7f8eea82d40c823f9476ffb0cc/) |
 | ❌ | 2026/11/29 | 0-5 | [蓝色星系](https://ws.tsl.rocks/corp/4199afa719f068b1e3195bebef959b1a1c22d55d5cc0ca718de807ea5d1486f9/) |
 | ❌ | 2026/10/24 | 0-8 | [休闲、红、蓝、白养老集团。](https://ws.tsl.rocks/corp/fac6071b530004bf66357eb56cba721111e0a2ef159c0ff32e5ec2eea6574946/) |
@@ -151,5 +152,5 @@ Corporation ID: 794eaa5b6c65cddf466d163571a24c2d603a005b4fad405a1237c19ed68edd7d
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796374727"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796824057"></span>
 </div>

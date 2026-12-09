@@ -1,9 +1,9 @@
 ---
 title: ​Deathwatch
-description: W:37 L:21 D:1 Bonus ❌ 11%
+description: W:38 L:21 D:1 Bonus ✅ 42%
 image: ./favicon.png
-Summary: ✅ 21 - 0 **太阳系星盟·白星观测站**
-date: 2026-12-01T06:31:54.000Z
+Summary: ✅ 15 - 0 **Cool Casual**
+date: 2026-12-09T14:47:43.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,16 +15,17 @@ date: 2026-12-01T06:31:54.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 11%
+### Whitestar Bonus ✅ 42%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1312 🔺  (14)|
-| ELO Competitive | 1480 🔺  (8)|
-| Total Matches | 59 |
-| Wins | 37 |
+| ELO Regular | 1328 🔺  (15)|
+| ELO Competitive | 1491 🔺  (11)|
+| Total Matches | 60 |
+| Wins | 38 |
 | Losses | 21 |
 | Draws | 1 |
+| Streak | 2 |
 | Streak Record | 9 |
 | Flagship | 0 |
 
@@ -44,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795674714,1795641480,1795187306,1795170183,1794673079,1794669473,1794184950,1794172636,1793712738,1793686608,1789394350,1788840262,1787203588,1785858804,1785858804,1785222469,1784559728,1784009529,1783591733,1783419288,1782732204,1782146935,1781515377,1781308681,1781000434,1780329013,1779718509,1778666622,1778599932,1777859348,1777304140,1776715866,1776701141,1776194918,1776180795,1775447206,1775422182,1774899426,1774888306,1774376942,1774361617,1773834934,1773761331,1773022262,1772444416,1771836755,1771367500,1769519415,1768908828,1768881835,1768197563,1767526789,1766580552,1766462600,1765794691,1765255081,1764787850,1764094335,1764060382];
+        let timestamps = [1796395663,1795674714,1795641480,1795187306,1795170183,1794673079,1794669473,1794184950,1794172636,1793712738,1793686608,1789394350,1788840262,1787203588,1785858804,1785858804,1785222469,1784559728,1784009529,1783591733,1783419288,1782732204,1782146935,1781515377,1781308681,1781000434,1780329013,1779718509,1778666622,1778599932,1777859348,1777304140,1776715866,1776701141,1776194918,1776180795,1775447206,1775422182,1774899426,1774888306,1774376942,1774361617,1773834934,1773761331,1773022262,1772444416,1771836755,1771367500,1769519415,1768908828,1768881835,1768197563,1767526789,1766580552,1766462600,1765794691,1765255081,1764787850,1764094335,1764060382];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -133,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 | Opponent | Wins | Losses | Draws | Total Matches |
 | --- | --- | --- | --- | --- |
+| [Cool Casual](https://ws.tsl.rocks/corp/9a2a796d16f4c8e1d525d5964621454c42a10aa6c544766a55463862c9d3b6f0/) | 2 | 0 | 0 | 2 |
 | [无人深空](https://ws.tsl.rocks/corp/932e5b765751f58f44617f33980535a067e92530b0243b0a983daa4f45dc03fc/) | 1 | 1 | 0 | 2 |
 | [新星工程分团](https://ws.tsl.rocks/corp/32118ce6bd19b8bf3c71207205af9e433ae29cc8a80ebde0a608e508b6c37895/) | 2 | 0 | 0 | 2 |
 | [Russian space 3](https://ws.tsl.rocks/corp/e801d288bf6d95e9705e8f7d791fdcb030abe8bebaf2980bc32fb453f95575d7/) | 0 | 2 | 0 | 2 |
@@ -144,6 +146,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/09 | 15-0 | [Cool Casual](https://ws.tsl.rocks/corp/9a2a796d16f4c8e1d525d5964621454c42a10aa6c544766a55463862c9d3b6f0/) |
 | ✅ | 2026/12/01 | 21-0 | [太阳系星盟·白星观测站](https://ws.tsl.rocks/corp/956fd97c2d6b7d9dc5c9859f2ca6e43bfdff0036065408f26bdd4bb179173499/) |
 | ❌ | 2026/11/30 | 2-18 | [Mosaic](https://ws.tsl.rocks/corp/d250101b49e076429c32c0592d9e908708353313c2a00ad7d540a9fe533418d7/) |
 | ✅ | 2026/11/25 | 18-0 | [无人深空](https://ws.tsl.rocks/corp/932e5b765751f58f44617f33980535a067e92530b0243b0a983daa4f45dc03fc/) |
@@ -210,5 +213,5 @@ Corporation ID: 721ab2f79e826f2b11873555f03672f2e792d867532b453e179dc4dd9cf24704
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796106714"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796827663"></span>
 </div>

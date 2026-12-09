@@ -1,6 +1,6 @@
 ---
 title: ​BrinySeal
-description: W:214 L:109 D:5 Bonus ❌ 54%
+description: W:214 L:109 D:5 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ❌ 6 - 14 **Internationals**
 date: 2026-12-08T06:50:28.000Z
@@ -18,7 +18,7 @@ quired. We can help speed your progress :)
 <br>
 
 ### [Discord](https://discord.gg/https://discord.gg/7cD2V9vm)
-### Whitestar Bonus ❌ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |
