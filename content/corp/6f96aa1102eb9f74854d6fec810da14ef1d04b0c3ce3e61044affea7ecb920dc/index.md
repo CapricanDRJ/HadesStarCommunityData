@@ -1,6 +1,6 @@
 ---
 title: ​северный шторм
-description: W:115 L:86 D:1 Bonus ✅ 52%
+description: W:115 L:86 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 2 - 20 **Imperium XIII**
 date: 2026-12-02T06:05:09.000Z
@@ -16,7 +16,7 @@ date: 2026-12-02T06:05:09.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

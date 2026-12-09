@@ -1,6 +1,6 @@
 ---
 title: ​Red Dawn
-description: W:84 L:60 D:2 Bonus ✅ 48%
+description: W:84 L:60 D:2 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 18 - 0 **Eternal**
 date: 2026-12-02T05:48:18.000Z
@@ -19,7 +19,7 @@ date: 2026-12-02T05:48:18.000Z
 <br>
 
 ### [Discord](https://discord.gg/HAUXPBta)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
