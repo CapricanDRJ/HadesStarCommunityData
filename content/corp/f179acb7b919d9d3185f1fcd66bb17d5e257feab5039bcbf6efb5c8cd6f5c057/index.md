@@ -1,6 +1,6 @@
 ---
 title: ​Star Blazers
-description: W:68 L:97 D:3 Bonus ✅ 46%
+description: W:68 L:97 D:3 Bonus ❌ 46%
 image: ./favicon.png
 Summary: ✅ 3 - 1 **无人深空**
 date: 2026-12-02T09:50:23.000Z
@@ -23,7 +23,7 @@ Corp Discord Channel https://discord.gg/bPeyG7RQ5t
 <br>
 
 ### [Discord](https://discord.gg/bPeyG7RQ5t)
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 46%
 
 | Statistic | Value |
 | --- | --- |
