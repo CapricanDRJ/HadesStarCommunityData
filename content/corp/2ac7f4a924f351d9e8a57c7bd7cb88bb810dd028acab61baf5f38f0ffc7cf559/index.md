@@ -1,6 +1,6 @@
 ---
 title: ​Regulus
-description: W:49 L:15 D:0 Bonus ✅ 52%
+description: W:49 L:15 D:0 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 29 - 0 **Hamburg AG 2**
 date: 2026-12-02T03:09:58.000Z
@@ -18,7 +18,7 @@ br>●リリース<br>🟣CdS天文台<br>Regulus活動期間2019.08〜2024.09
 <br>
 
 ### [Discord](https://discord.gg/3WAXnPcaNe)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
