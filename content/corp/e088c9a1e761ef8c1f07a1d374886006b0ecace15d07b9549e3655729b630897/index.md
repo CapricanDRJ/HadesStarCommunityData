@@ -1,6 +1,6 @@
 ---
 title: ​Germania
-description: W:33 L:89 D:4 Bonus ✅ 42%
+description: W:33 L:89 D:4 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ✅ 9 - 2 **Будущее**
 date: 2026-12-02T19:56:10.000Z
@@ -19,7 +19,7 @@ ht so ernst nehmen.
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |
