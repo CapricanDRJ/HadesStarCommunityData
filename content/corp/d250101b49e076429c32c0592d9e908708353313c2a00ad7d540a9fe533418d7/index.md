@@ -1,9 +1,9 @@
 ---
 title: ​Mosaic
-description: W:8 L:1 D:0 Bonus ❌ 6%
+description: W:8 L:2 D:0 Bonus ❌ 6%
 image: ./favicon.png
-Summary: ✅ 18 - 2 **Deathwatch**
-date: 2026-11-30T21:18:00.000Z
+Summary: ❌ 3 - 14 **九州分团**
+date: 2026-12-09T17:12:54.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,13 +19,12 @@ date: 2026-11-30T21:18:00.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1315 🔺  (16)|
-| ELO Competitive | 1372 🔺  (20)|
-| Total Matches | 9 |
+| ELO Regular | 1309 🔻  (-6)|
+| ELO Competitive | 1371 🔻  (-1)|
+| Total Matches | 10 |
 | Wins | 8 |
-| Losses | 1 |
+| Losses | 2 |
 | Draws | 0 |
-| Streak | 7 |
 | Streak Record | 7 |
 | Flagship | 0 |
 
@@ -45,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795641480,1794338168,1793106553,1791815296,1790642831,1790089773,1789304520,1788273138,1787577626];
+        let timestamps = [1796404374,1795641480,1794338168,1793106553,1791815296,1790642831,1790089773,1789304520,1788273138,1787577626];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/09 | 3-14 | [九州分团](https://ws.tsl.rocks/corp/e7374c31c95ba96f5c59c7c1de632517dd4cec2d4680e25e7f34d077133e4d4f/) |
 | ✅ | 2026/11/30 | 18-2 | [Deathwatch](https://ws.tsl.rocks/corp/721ab2f79e826f2b11873555f03672f2e792d867532b453e179dc4dd9cf24704/) |
 | ✅ | 2026/11/15 | 19-2 | [KEPLER\-442 b](https://ws.tsl.rocks/corp/c9e8ef79747025d87acfcacbae38ece23cad9cc7da1d7e440fe4dc1419e6d374/) |
 | ✅ | 2026/11/01 | 29-0 | [太阳系联邦](https://ws.tsl.rocks/corp/1511bcf209c9d65c3db8fce158834ee0365899e8a765df9554b7606eb92b1df1/) |
@@ -152,5 +152,5 @@ Corporation ID: d250101b49e076429c32c0592d9e908708353313c2a00ad7d540a9fe533418d7
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796073480"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796836374"></span>
 </div>
