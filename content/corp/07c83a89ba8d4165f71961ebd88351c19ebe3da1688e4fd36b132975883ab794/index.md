@@ -1,9 +1,9 @@
 ---
 title: ​Ordo Malleus
-description: W:6 L:9 D:2 Bonus ❌ 6%
+description: W:6 L:10 D:2 Bonus ❌ 6%
 image: ./favicon.png
-Summary: ❌ 3 - 22 **Бороская Имерия**
-date: 2026-11-28T16:16:42.000Z
+Summary: ❌ 8 - 14 **SILVER TERRA**
+date: 2026-12-08T21:46:35.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-11-28T16:16:42.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1167 🔻  (-10)|
-| ELO Competitive | 1271 🔺  (21)|
-| Total Matches | 17 |
+| ELO Regular | 1161 🔻  (-6)|
+| ELO Competitive | 1269 🔻  (-2)|
+| Total Matches | 18 |
 | Wins | 6 |
-| Losses | 9 |
+| Losses | 10 |
 | Draws | 2 |
 | Streak Record | 4 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795450602,1795447751,1794486249,1794483245,1789471694,1779835692,1775730434,1775253173,1771466489,1770832407,1770278693,1770068093,1769723131,1765739117,1765468401,1764146931,1760781748];
+        let timestamps = [1796334395,1795450602,1795447751,1794486249,1794483245,1789471694,1779835692,1775730434,1775253173,1771466489,1770832407,1770278693,1770068093,1769723131,1765739117,1765468401,1764146931,1760781748];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/08 | 8-14 | [SILVER TERRA](https://ws.tsl.rocks/corp/60e0173f2a13dc7ad21bb11315df4bdc5f9bf97737ba3b89c0d035621fc2766f/) |
 | ❌ | 2026/11/28 | 3-22 | [Бороская Имерия](https://ws.tsl.rocks/corp/13a4b881c81a63721b98078aeed9b4970eae55034b2a55cb345dc7a8fb2ff541/) |
 | ✅ | 2026/11/28 | 33-4 | [阿尔特拉集团](https://ws.tsl.rocks/corp/b44d9d872fc500197dc86de9d5038463acd771333da46a48b5b55cd33baea1cf/) |
 | ❌ | 2026/11/17 | 3-11 | [Dumpster Fire](https://ws.tsl.rocks/corp/f191bf7efb93ca805453b3e11aef9278976a4c70fe9790e7813f28fcdf899121/) |
@@ -159,5 +160,5 @@ Corporation ID: 07c83a89ba8d4165f71961ebd88351c19ebe3da1688e4fd36b132975883ab794
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795882602"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796766395"></span>
 </div>

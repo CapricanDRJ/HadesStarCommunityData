@@ -1,6 +1,6 @@
 ---
 title: ​Ereboros
-description: W:17 L:7 D:0 Bonus ✅ 36%
+description: W:17 L:7 D:0 Bonus ❌ 8%
 image: ./favicon.png
 Summary: ❌ 3 - 7 **CORE INFLICTION**
 date: 2026-12-08T09:05:36.000Z
@@ -15,7 +15,7 @@ date: 2026-12-08T09:05:36.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 36%
+### Whitestar Bonus ❌ 8%
 
 | Statistic | Value |
 | --- | --- |
