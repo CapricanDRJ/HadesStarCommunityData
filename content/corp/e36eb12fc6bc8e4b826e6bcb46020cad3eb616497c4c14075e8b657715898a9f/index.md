@@ -1,6 +1,6 @@
 ---
 title: ​INFINITY STAR
-description: W:42 L:77 D:1 Bonus ✅ 48%
+description: W:42 L:77 D:1 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 35 - 0 **Ark**
 date: 2026-12-02T12:10:33.000Z
@@ -16,7 +16,7 @@ Lost in Space...? Dann komm zu uns!
 <br>
 
 ### [Discord](https://discord.gg/qZFjFeg5wP)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
