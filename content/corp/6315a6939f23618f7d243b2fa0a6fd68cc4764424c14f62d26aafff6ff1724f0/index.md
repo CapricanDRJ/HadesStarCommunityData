@@ -1,9 +1,9 @@
 ---
 title: ​NewEmpire
-description: W:0 L:1 D:0 Bonus ❌ 
+description: W:0 L:2 D:0 Bonus ❌ 
 image: ./favicon.png
-Summary: ❌ 0 - 14 **仙女座星雲**
-date: 2026-01-30T05:15:07.000Z
+Summary: ❌ 0 - 10 **九州·华夏**
+date: 2026-12-10T21:13:55.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-01-30T05:15:07.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1194 🔻  (-6)|
-| ELO Competitive | 1199 🔻  (-1)|
-| Total Matches | 1 |
+| ELO Regular | 1187 🔻  (-8)|
+| ELO Competitive | 1198 🔻  (-1)|
+| Total Matches | 2 |
 | Wins | 0 |
-| Losses | 1 |
+| Losses | 2 |
 | Draws | 0 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1769318107];
+        let timestamps = [1796505235,1769318107];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/10 | 0-10 | [九州·华夏](https://ws.tsl.rocks/corp/b9cbe11f1e67c4fe116f0b88f6a09cd820c689366a96b35d8393a6ef34b8558f/) |
 | ❌ | 2026/01/30 | 0-14 | [仙女座星雲](https://ws.tsl.rocks/corp/e8532ebca58cb402f027fdb3db24507799f38a7123ef124fae8ab7591dac77bd/) |
 
 ---
@@ -142,5 +143,5 @@ Corporation ID: 6315a6939f23618f7d243b2fa0a6fd68cc4764424c14f62d26aafff6ff1724f0
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1769750107"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796937235"></span>
 </div>
