@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "Reiners99"
-description: "ws: 1 μ: 25.45"
+description: "ws: 2 μ: 23.93"
 ---
-- **WhiteStars**: 1
-- **Eligible**: 1
-- **Rating**: 0.54
-- **μ**: 25.45  
-- **σ**: 8.30
-- W: 1, L: 0, T: 0
+- **WhiteStars**: 2
+- **Eligible**: 2
+- **Rating**: -0.88
+- **μ**: 23.93  
+- **σ**: 8.27
+- W: 1, L: 1, T: 0
 
 ---
 
@@ -16,7 +16,7 @@ description: "ws: 1 μ: 25.45"
 
 | Corporation | WhiteStars |
 | --- | --- |
-| [Ark](https://ws.tsl.rocks/corp/febd79d038ed9af667e201309060d9662ba825ba9be2b5b95418ac20a8e70c80/) | 1 |
+| [Ark](https://ws.tsl.rocks/corp/febd79d038ed9af667e201309060d9662ba825ba9be2b5b95418ac20a8e70c80/) | 2 |
 
 ---
 
@@ -24,4 +24,5 @@ description: "ws: 1 μ: 25.45"
 
 | Date | Corp | Score | Opponent |
 | --- | --- | --- | --- |
+| 2026-12-10 | [Ark](https://ws.tsl.rocks/corp/febd79d038ed9af667e201309060d9662ba825ba9be2b5b95418ac20a8e70c80/) | 6-32 | [Best](https://ws.tsl.rocks/corp/bd123b7fcde92215ca4105138efc2319522ee5f2e23c925a0f2aa73adf49261a/) |
 | 2026-11-05 | [Ark](https://ws.tsl.rocks/corp/febd79d038ed9af667e201309060d9662ba825ba9be2b5b95418ac20a8e70c80/) | 29-6 | [Best](https://ws.tsl.rocks/corp/bd123b7fcde92215ca4105138efc2319522ee5f2e23c925a0f2aa73adf49261a/) |
