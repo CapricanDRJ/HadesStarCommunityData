@@ -1,6 +1,6 @@
 ---
 title: ​Critical Mass
-description: W:87 L:41 D:2 Bonus ✅ 50%
+description: W:87 L:41 D:2 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ❌ 22 - 24 **Final**
 date: 2026-12-09T19:38:06.000Z
@@ -15,7 +15,7 @@ date: 2026-12-09T19:38:06.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |
