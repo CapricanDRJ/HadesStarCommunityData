@@ -1,6 +1,6 @@
 ---
 title: ​Blackwater co.
-description: W:1 L:6 D:1 Bonus ✅ 28%
+description: W:1 L:6 D:1 Bonus ❌ 4%
 image: ./favicon.png
 Summary: ❌ 0 - 11 **白虹贯日**
 date: 2026-12-09T13:47:37.000Z
@@ -18,7 +18,7 @@ miglior piazzamento in classifica: 69esimi
 ```
 <br>
 
-### Whitestar Bonus ✅ 28%
+### Whitestar Bonus ❌ 4%
 
 | Statistic | Value |
 | --- | --- |
