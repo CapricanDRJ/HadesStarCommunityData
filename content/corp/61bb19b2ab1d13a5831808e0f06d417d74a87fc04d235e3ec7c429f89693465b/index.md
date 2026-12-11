@@ -1,6 +1,6 @@
 ---
 title: ​Team Elite
-description: W:36 L:26 D:1 Bonus ✅ 50%
+description: W:36 L:26 D:1 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ❌ 9 - 11 **Crux Cadre**
 date: 2026-12-09T20:08:08.000Z
@@ -18,7 +18,7 @@ tive, no stress on speed. WS players wanted. Discord: https://discord
 <br>
 
 ### [Discord](https://discord.gg/https://discord.com/invite/2anpCUHkET)
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |
