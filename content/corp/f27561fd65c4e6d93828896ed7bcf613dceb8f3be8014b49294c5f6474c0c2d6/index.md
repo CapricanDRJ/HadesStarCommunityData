@@ -1,6 +1,6 @@
 ---
 title: ​LightsOnTheVoid
-description: W:2 L:0 D:0 Bonus ✅ 
+description: W:2 L:0 D:0 Bonus ❌ 
 image: ./favicon.png
 Summary: ✅ 6 - 2 **ༀᅗBAR ESTELARᅗༀ**
 date: 2026-12-04T21:39:50.000Z
@@ -15,7 +15,7 @@ date: 2026-12-04T21:39:50.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 
+### Whitestar Bonus ❌ 
 
 | Statistic | Value |
 | --- | --- |
