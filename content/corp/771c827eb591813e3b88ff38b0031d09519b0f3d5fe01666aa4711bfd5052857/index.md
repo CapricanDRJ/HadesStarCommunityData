@@ -1,9 +1,9 @@
 ---
 title: ​a超越®/a光速℡
-description: W:16 L:10 D:0 Bonus ❌ 12%
+description: W:16 L:11 D:0 Bonus ❌ 12%
 image: ./favicon.png
-Summary: ❌ 6 - 38 **Death Star llc\.**
-date: 2025-12-23T00:22:05.000Z
+Summary: ❌ 3 - 27 **Highlife**
+date: 2026-12-11T14:46:22.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2025-12-23T00:22:05.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1231 🔻  (-13)|
-| ELO Competitive | 1296 🔻  (-9)|
-| Total Matches | 26 |
+| ELO Regular | 1204 🔻  (-27)|
+| ELO Competitive | 1283 🔻  (-14)|
+| Total Matches | 27 |
 | Wins | 16 |
-| Losses | 10 |
+| Losses | 11 |
 | Draws | 0 |
 | Streak Record | 12 |
 | Flagship | 1 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1766017325,1765247871,1761785384,1739966973,1738516457,1718845369,1718843566,1718132697,1717209344,1715059205,1714740619,1714611424,1714154110,1713708544,1713274688,1712018996,1708646588,1708189391,1707733226,1707263434,1705856848,1701343936,1700882594,1700428175,1699971873,1699293221];
+        let timestamps = [1796568382,1766017325,1765247871,1761785384,1739966973,1738516457,1718845369,1718843566,1718132697,1717209344,1715059205,1714740619,1714611424,1714154110,1713708544,1713274688,1712018996,1708646588,1708189391,1707733226,1707263434,1705856848,1701343936,1700882594,1700428175,1699971873,1699293221];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/11 | 3-27 | [Highlife](https://ws.tsl.rocks/corp/e667e116808de19118853c1729815a3431a83531f951514ab8aa77a345cc8e40/) |
 | ❌ | 2025/12/23 | 6-38 | [Death Star llc\.](https://ws.tsl.rocks/corp/3dd4906939827fa7537a3e95f8d75948c06b75a98f3c4aab253ea79857d2ce81/) |
 | ❌ | 2025/12/14 | 22-23 | [洛神峰](https://ws.tsl.rocks/corp/69e75c04e1e97e3e1e943a1b8bb5ebd468da38c5daf44840707bdcd1d4823540/) |
 | ✅ | 2025/11/04 | 24-0 | [落魄山](https://ws.tsl.rocks/corp/9d8f3705cfb7a51ea635285d0069c819d598b63819bffe518ea3c5da7b329573/) |
@@ -173,5 +174,5 @@ Corporation ID: 771c827eb591813e3b88ff38b0031d09519b0f3d5fe01666aa4711bfd5052857
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1766449325"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797000382"></span>
 </div>

@@ -1,6 +1,6 @@
 ---
 title: ​Terran empire
-description: W:151 L:47 D:1 Bonus ✅ 52%
+description: W:151 L:47 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 1 - 15 **QONQR**
 date: 2026-12-05T06:45:25.000Z
@@ -15,7 +15,7 @@ date: 2026-12-05T06:45:25.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
