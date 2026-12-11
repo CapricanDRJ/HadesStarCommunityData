@@ -1,9 +1,9 @@
 ---
 title: ​Sentencia
-description: W:50 L:6 D:0 Bonus ❌ 11%
+description: W:51 L:6 D:0 Bonus ✅ 42%
 image: ./favicon.png
-Summary: ✅ 21 - 2 **Red Dawn**
-date: 2026-04-22T11:39:00.000Z
+Summary: ✅ 38 - 2 **\*СССР\***
+date: 2026-12-11T00:00:16.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -17,17 +17,17 @@ r><b>En La tumba sin nombre junto a la de Arch Stanton.
 ```
 <br>
 
-### Whitestar Bonus ❌ 11%
+### Whitestar Bonus ✅ 42%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1578 🔺  (4)|
-| ELO Competitive | 1692 🔺  (7)|
-| Total Matches | 56 |
-| Wins | 50 |
+| ELO Regular | 1586 🔺  (8)|
+| ELO Competitive | 1712 🔺  (20)|
+| Total Matches | 57 |
+| Wins | 51 |
 | Losses | 6 |
 | Draws | 0 |
-| Streak | 13 |
+| Streak | 14 |
 | Streak Record | 14 |
 | Flagship | 7 |
 
@@ -47,7 +47,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1776425940,1773870692,1772491734,1772186760,1771584958,1770174141,1768665804,1763848877,1761681725,1758490107,1756943296,1755380388,1754623734,1754437430,1752229781,1752202739,1751054000,1749618391,1748538835,1747744621,1747276157,1746096710,1745521948,1744768286,1744716598,1743792163,1743003912,1742248995,1740709536,1738859034,1736768384,1734325344,1733474978,1731312338,1729038121,1728350160,1727429379,1725975075,1725149058,1723627221,1722818853,1720130371,1718414732,1716477923,1715025558,1714234934,1713652665,1713211592,1712438461,1711979328,1710759701,1709396461,1706320537,1705874883,1705361003,1704365995];
+        let timestamps = [1796515216,1776425940,1773870692,1772491734,1772186760,1771584958,1770174141,1768665804,1763848877,1761681725,1758490107,1756943296,1755380388,1754623734,1754437430,1752229781,1752202739,1751054000,1749618391,1748538835,1747744621,1747276157,1746096710,1745521948,1744768286,1744716598,1743792163,1743003912,1742248995,1740709536,1738859034,1736768384,1734325344,1733474978,1731312338,1729038121,1728350160,1727429379,1725975075,1725149058,1723627221,1722818853,1720130371,1718414732,1716477923,1715025558,1714234934,1713652665,1713211592,1712438461,1711979328,1710759701,1709396461,1706320537,1705874883,1705361003,1704365995];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -147,6 +147,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/11 | 38-2 | [\*СССР\*](https://ws.tsl.rocks/corp/65faf5c743dd419a1573d1c665f229a41f1724e27d160e5d2b01a4417a707e0e/) |
 | ✅ | 2026/04/22 | 21-2 | [Red Dawn](https://ws.tsl.rocks/corp/fee852a2530bc5e3cbe5b2a5fdb224d249eeceeb3688cfd71479344181831328/) |
 | ✅ | 2026/03/23 | 15-2 | [RUFORS](https://ws.tsl.rocks/corp/f1e7f82e284c8233985039ea19544dbfa937f38f2315e9ad6a1d037423071b6d/) |
 | ✅ | 2026/03/07 | 28-0 | [Red\_Coat\_Mafia](https://ws.tsl.rocks/corp/f5825bb96dc9d061496fcea5926a16ba159a26ccd5518f8e63583c52fb68dd29/) |
@@ -210,5 +211,5 @@ Corporation ID: 288393568f19d6bd87e5e3e20f7fd1d458526d8beb052622b4f5572d7959cf7b
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1776857940"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796947216"></span>
 </div>

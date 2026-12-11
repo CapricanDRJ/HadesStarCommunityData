@@ -1,9 +1,9 @@
 ---
 title: ​GermanSpaceDuo
-description: W:6 L:34 D:4 Bonus ❌ 6%
+description: W:7 L:34 D:4 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ❌ 0 - 12 **REAPERS**
-date: 2026-12-05T19:55:25.000Z
+Summary: ✅ 3 - 0 **63SALVADORES36**
+date: 2026-12-11T00:10:17.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-12-05T19:55:25.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 6%
+### Whitestar Bonus ✅ 32%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1023 🔻  (-2)|
-| ELO Competitive | 1113 🔻  (-2)|
-| Total Matches | 44 |
-| Wins | 6 |
+| ELO Regular | 1048 🔺  (24)|
+| ELO Competitive | 1141 🔺  (28)|
+| Total Matches | 45 |
+| Wins | 7 |
 | Losses | 34 |
 | Draws | 4 |
 | Streak Record | 2 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796068525,1795602318,1795028769,1794504273,1793984275,1793541531,1793108201,1792424805,1791992526,1791500480,1791053575,1790603721,1790028798,1789560166,1789058153,1788452701,1785011292,1783510428,1779397308,1778943925,1778420399,1777909818,1777472691,1776952602,1775666445,1773289941,1772046464,1769980363,1767804992,1766758250,1765651982,1764026442,1762722821,1762189496,1761407405,1760794344,1744722898,1743886589,1743102791,1741714104,1740489269,1740009962,1739331125,1738858733];
+        let timestamps = [1796515817,1796068525,1795602318,1795028769,1794504273,1793984275,1793541531,1793108201,1792424805,1791992526,1791500480,1791053575,1790603721,1790028798,1789560166,1789058153,1788452701,1785011292,1783510428,1779397308,1778943925,1778420399,1777909818,1777472691,1776952602,1775666445,1773289941,1772046464,1769980363,1767804992,1766758250,1765651982,1764026442,1762722821,1762189496,1761407405,1760794344,1744722898,1743886589,1743102791,1741714104,1740489269,1740009962,1739331125,1738858733];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -143,6 +143,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/11 | 3-0 | [63SALVADORES36](https://ws.tsl.rocks/corp/ac4e1665a51bdd039d04798e56c3bd85b526c57cf7015fd400b6c8d8ccd959a3/) |
 | ❌ | 2026/12/05 | 0-12 | [REAPERS](https://ws.tsl.rocks/corp/002d1cec93c525f87fb91bba57f25d636bf977c73b34f16b2eedc4cf04d26ebb/) |
 | ❌ | 2026/11/30 | 0-16 | [龙的传人](https://ws.tsl.rocks/corp/f9369c5d0313006c708d7e7b381841b0c32aecff0b1ef5c0d074c1a3b0a4ed55/) |
 | ❌ | 2026/11/23 | 0-18 | [九州·白星](https://ws.tsl.rocks/corp/1ece3c742f5a63f10019098583abc17ef0a392394933e56e5c657f4f0b920820/) |
@@ -194,5 +195,5 @@ Corporation ID: 4845b9c456dec1856ed2c9bdcf6e1cf6d0d18460e78de1d40daf20df8ff99933
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796500525"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1796947817"></span>
 </div>
