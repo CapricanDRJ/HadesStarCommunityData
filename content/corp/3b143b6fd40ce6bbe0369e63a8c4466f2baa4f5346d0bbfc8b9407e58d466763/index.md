@@ -1,6 +1,6 @@
 ---
 title: ​九州·养老
-description: W:38 L:39 D:2 Bonus ✅ 40%
+description: W:38 L:39 D:2 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ❌ 10 - 25 **九州分团**
 date: 2026-12-10T00:33:26.000Z
@@ -15,7 +15,7 @@ date: 2026-12-10T00:33:26.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |

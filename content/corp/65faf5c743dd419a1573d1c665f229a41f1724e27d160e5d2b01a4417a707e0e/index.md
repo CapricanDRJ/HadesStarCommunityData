@@ -1,6 +1,6 @@
 ---
 title: ​*СССР*
-description: W:133 L:119 D:1 Bonus ✅ 52%
+description: W:133 L:119 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 2 - 38 **Sentencia**
 date: 2026-12-11T00:00:16.000Z
@@ -18,7 +18,7 @@ date: 2026-12-11T00:00:16.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
