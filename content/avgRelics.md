@@ -2,7 +2,7 @@
 layout: page
 title: Average Relics
 description: Hades' Star top corporations by average relics per match (only corporations with >5 matches, last 6 months)
-date: 2026-12-12T00:55:30.747Z
+date: 2026-12-12T03:55:30.639Z
 permalink: /avgrelics/
 searchHidden: true
 ---

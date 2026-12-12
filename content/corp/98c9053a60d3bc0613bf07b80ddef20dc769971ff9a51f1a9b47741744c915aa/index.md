@@ -1,6 +1,6 @@
 ---
 title: ​Cerulean Galaxy
-description: W:6 L:9 D:1 Bonus ✅ 32%
+description: W:6 L:9 D:1 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ✅ 11 - 3 **Вселенские 40%**
 date: 2026-12-05T02:55:10.000Z
@@ -15,7 +15,7 @@ date: 2026-12-05T02:55:10.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 32%
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |

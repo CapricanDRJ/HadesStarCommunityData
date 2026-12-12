@@ -1,6 +1,6 @@
 ---
 title: ​ༀᅗBAR ESTELARᅗༀ
-description: W:33 L:23 D:1 Bonus ✅ 40%
+description: W:33 L:23 D:1 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ✅ 8 - 7 **泰拉瑞亚**
 date: 2026-12-05T01:55:07.000Z
@@ -18,7 +18,7 @@ Disfruta Nuestro De Humilde Bar  😎🤙🍻🍻
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |
