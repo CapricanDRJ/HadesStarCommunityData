@@ -1,6 +1,6 @@
 ---
 title: ​QONQR
-description: W:65 L:20 D:0 Bonus ✅ 48%
+description: W:65 L:20 D:0 Bonus ❌ 48%
 image: ./favicon.png
 Summary: ✅ 15 - 1 **Terran empire**
 date: 2026-12-05T06:45:25.000Z
@@ -18,7 +18,7 @@ t mandatory, but it's much welcome.
 <br>
 
 ### [Discord](https://discord.gg/A8AucxezBX)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 48%
 
 | Statistic | Value |
 | --- | --- |

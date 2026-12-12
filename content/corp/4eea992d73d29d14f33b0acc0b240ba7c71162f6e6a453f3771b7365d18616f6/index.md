@@ -1,9 +1,9 @@
 ---
 title: ​柯伊伯带伊甸园
-description: W:32 L:11 D:0 Bonus ✅ 36%
+description: W:33 L:11 D:0 Bonus ✅ 36%
 image: ./favicon.png
-Summary: ✅ 18 - 0 **STAR TERROR CZ**
-date: 2026-12-05T04:30:16.000Z
+Summary: ✅ 11 - 0 **UKR Spase**
+date: 2026-12-12T06:27:30.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -22,13 +22,13 @@ date: 2026-12-05T04:30:16.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1409 🔺  (11)|
-| ELO Competitive | 1569 🔺  (17)|
-| Total Matches | 43 |
-| Wins | 32 |
+| ELO Regular | 1421 🔺  (12)|
+| ELO Competitive | 1591 🔺  (23)|
+| Total Matches | 44 |
+| Wins | 33 |
 | Losses | 11 |
 | Draws | 0 |
-| Streak | 2 |
+| Streak | 3 |
 | Streak Record | 10 |
 | Flagship | 3 |
 
@@ -48,7 +48,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796013016,1795952039,1795519233,1795518633,1795079174,1794905258,1794467328,1793893565,1793735677,1792037041,1769296178,1768522187,1768063687,1766688544,1766073204,1765545312,1754181715,1753489099,1751956041,1751322031,1750404023,1749818327,1749174669,1748572787,1744956092,1732229442,1731702673,1731697564,1731029244,1730417439,1729810127,1729205791,1720232839,1719544655,1718665668,1718076198,1717319053,1716243572,1715393599,1714342505,1713615703,1713168917,1712510878];
+        let timestamps = [1796624850,1796013016,1795952039,1795519233,1795518633,1795079174,1794905258,1794467328,1793893565,1793735677,1792037041,1769296178,1768522187,1768063687,1766688544,1766073204,1765545312,1754181715,1753489099,1751956041,1751322031,1750404023,1749818327,1749174669,1748572787,1744956092,1732229442,1731702673,1731697564,1731029244,1730417439,1729810127,1729205791,1720232839,1719544655,1718665668,1718076198,1717319053,1716243572,1715393599,1714342505,1713615703,1713168917,1712510878];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -148,6 +148,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/12 | 11-0 | [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) |
 | ✅ | 2026/12/05 | 18-0 | [STAR TERROR CZ](https://ws.tsl.rocks/corp/f9c3b5fe54cb33985284a6fe5351ab51fb691af909a2172570ee549050a93af2/) |
 | ✅ | 2026/12/04 | 25-13 | [红日初升，其道大光](https://ws.tsl.rocks/corp/1be1009eb158cf7402aa36511acaab9c9400d087f4d4ee443f768ccb6b163921/) |
 | ❌ | 2026/11/29 | 3-14 | [九州分团](https://ws.tsl.rocks/corp/e7374c31c95ba96f5c59c7c1de632517dd4cec2d4680e25e7f34d077133e4d4f/) |
@@ -198,5 +199,5 @@ Corporation ID: 4eea992d73d29d14f33b0acc0b240ba7c71162f6e6a453f3771b7365d18616f6
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796445016"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797056850"></span>
 </div>

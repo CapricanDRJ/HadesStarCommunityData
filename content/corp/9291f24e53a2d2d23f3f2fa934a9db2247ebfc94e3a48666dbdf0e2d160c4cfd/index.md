@@ -1,6 +1,6 @@
 ---
 title: ​СССР
-description: W:180 L:79 D:3 Bonus ✅ 56%
+description: W:180 L:79 D:3 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ❌ 6 - 24 **Слава Украине\!**
 date: 2026-12-11T08:15:50.000Z
@@ -21,7 +21,7 @@ Discord: discord.gg/aWj7XRq
 <br>
 
 ### [Discord](https://discord.gg/aWj7XRq)
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |
