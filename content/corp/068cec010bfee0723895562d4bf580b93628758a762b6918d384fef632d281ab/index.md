@@ -1,6 +1,6 @@
 ---
 title: ​СОЮЗ
-description: W:119 L:75 D:2 Bonus ✅ 56%
+description: W:119 L:75 D:2 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ✅ 10 - 6 **Свободный флот**
 date: 2026-12-05T08:55:33.000Z
@@ -16,7 +16,7 @@ date: 2026-12-05T08:55:33.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​BlackStar Order
-description: W:177 L:143 D:2 Bonus ✅ 60%
+description: W:177 L:143 D:2 Bonus ❌ 20%
 image: ./favicon.png
 Summary: ✅ 24 - 3 **RELAX CZ/SK**
 date: 2026-12-05T09:10:34.000Z
@@ -22,7 +22,7 @@ Discord: (YTaYrhy)
 <br>
 
 ### [Discord](https://discord.gg/YTaYrhy)
-### Whitestar Bonus ✅ 60%
+### Whitestar Bonus ❌ 20%
 
 | Statistic | Value |
 | --- | --- |
