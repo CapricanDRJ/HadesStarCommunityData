@@ -2,7 +2,7 @@
 title: Corporations
 description: Hades' Star Corporation Whitestar Records and Stats Directory
 layout: page
-date: 2026-12-11T21:55:41.108Z
+date: 2026-12-12T00:55:41.446Z
 summary: "Corporation directory"
 ---
 

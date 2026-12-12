@@ -1,6 +1,6 @@
 ---
 title: ​Spacefleet
-description: W:137 L:124 D:3 Bonus ❌ 58%
+description: W:137 L:124 D:3 Bonus ❌ 19%
 image: ./favicon.png
 Summary: ❌ 3 - 12 **Auscorp**
 date: 2026-12-11T05:55:40.000Z
@@ -23,7 +23,7 @@ Discord mandatory. <b>EEpZuWf</b>
 <br>
 
 ### [Discord](https://discord.gg/EEpZuWf)
-### Whitestar Bonus ❌ 58%
+### Whitestar Bonus ❌ 19%
 
 | Statistic | Value |
 | --- | --- |
