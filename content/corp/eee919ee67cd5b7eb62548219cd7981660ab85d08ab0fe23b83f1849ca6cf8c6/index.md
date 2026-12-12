@@ -1,6 +1,6 @@
 ---
 title: ​On en a Gros !
-description: W:104 L:101 D:0 Bonus ✅ 54%
+description: W:104 L:101 D:0 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ❌ 4 - 43 **White Dwarf**
 date: 2026-12-12T13:22:58.000Z
@@ -21,7 +21,7 @@ Corpo des alts : On en a petit !
 <br>
 
 ### [Discord](https://discord.gg/EXj5vtr)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

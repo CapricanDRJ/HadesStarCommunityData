@@ -1,9 +1,9 @@
 ---
 title: ​Quantum Mass
-description: W:25 L:12 D:0 Bonus ❌ 8%
+description: W:26 L:12 D:0 Bonus ✅ 36%
 image: ./favicon.png
-Summary: ❌ 2 - 11 **Солнечные Ветры**
-date: 2026-12-07T13:49:12.000Z
+Summary: ✅ 23 - 5 **ParalleL**
+date: 2026-12-12T16:31:52.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-12-07T13:49:12.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 8%
+### Whitestar Bonus ✅ 36%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1284 🔻  (-18)|
-| ELO Competitive | 1443 🔻  (-23)|
-| Total Matches | 37 |
-| Wins | 25 |
+| ELO Regular | 1295 🔺  (11)|
+| ELO Competitive | 1456 🔺  (13)|
+| Total Matches | 38 |
+| Wins | 26 |
 | Losses | 12 |
 | Draws | 0 |
 | Streak Record | 6 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796219352,1796055367,1795562791,1795441441,1794937102,1794917572,1794362383,1794241113,1793712738,1793667990,1793095133,1793092429,1792319354,1792271606,1791732691,1791722173,1791151420,1791149018,1790635622,1790634121,1790051324,1790044716,1789546649,1789532546,1788955999,1788940678,1788365614,1788344883,1787840759,1787832704,1787339682,1787296184,1786798268,1786795564,1786270992,1786265585,1785781596];
+        let timestamps = [1796661112,1796219352,1796055367,1795562791,1795441441,1794937102,1794917572,1794362383,1794241113,1793712738,1793667990,1793095133,1793092429,1792319354,1792271606,1791732691,1791722173,1791151420,1791149018,1790635622,1790634121,1790051324,1790044716,1789546649,1789532546,1788955999,1788940678,1788365614,1788344883,1787840759,1787832704,1787339682,1787296184,1786798268,1786795564,1786270992,1786265585,1785781596];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/12 | 23-5 | [ParalleL](https://ws.tsl.rocks/corp/b0d15e4f5192e204134729b5923bfc506025455da73f5f107bddc44e5d673b22/) |
 | ❌ | 2026/12/07 | 2-11 | [Солнечные Ветры](https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/) |
 | ❌ | 2026/12/05 | 6-29 | [Terransubempire](https://ws.tsl.rocks/corp/b547cf6d4375fc9684831cdea7c28332df2e723cb5de9365905fa3af3bbb578f/) |
 | ✅ | 2026/11/29 | 6-0 | [Éire](https://ws.tsl.rocks/corp/74393f0f95cc25aa4f5d27a9895c29d439253fab515af13794ff0a990dcba856/) |
@@ -185,5 +186,5 @@ Corporation ID: 44d9c6eeca8ee3bf778e4151cd31aa5ac12fb892236081fc3d7d09271a821f2b
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796651352"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797093112"></span>
 </div>

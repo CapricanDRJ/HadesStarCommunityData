@@ -1,6 +1,6 @@
 ---
 title: ​Tuatha De Danan
-description: W:145 L:33 D:0 Bonus ✅ 54%
+description: W:145 L:33 D:0 Bonus ❌ 54%
 image: ./favicon.png
 Summary: ✅ 15 - 1 **SternenStaub**
 date: 2026-12-05T18:46:19.000Z
@@ -17,7 +17,7 @@ rk Red Stars. (First Language: English)
 <br>
 
 ### [Discord](https://discord.gg/zeDuYzkCzk)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 54%
 
 | Statistic | Value |
 | --- | --- |

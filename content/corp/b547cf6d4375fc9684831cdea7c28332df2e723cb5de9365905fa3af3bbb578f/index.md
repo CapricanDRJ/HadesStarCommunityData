@@ -1,6 +1,6 @@
 ---
 title: ​Terransubempire
-description: W:2 L:0 D:0 Bonus ✅ 
+description: W:2 L:0 D:0 Bonus ❌ 
 image: ./favicon.png
 Summary: ✅ 29 - 6 **Quantum Mass**
 date: 2026-12-05T16:16:07.000Z
@@ -15,7 +15,7 @@ date: 2026-12-05T16:16:07.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 
+### Whitestar Bonus ❌ 
 
 | Statistic | Value |
 | --- | --- |
