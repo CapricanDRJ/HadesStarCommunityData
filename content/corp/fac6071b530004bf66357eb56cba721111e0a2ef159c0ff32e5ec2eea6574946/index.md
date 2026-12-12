@@ -1,9 +1,9 @@
 ---
 title: ​休闲、红、蓝、白养老集团。
-description: W:17 L:9 D:4 Bonus ❌ 7%
+description: W:17 L:10 D:4 Bonus ❌ 7%
 image: ./favicon.png
-Summary: ❌ 0 - 13 **Akatsuki**
-date: 2026-11-20T06:38:59.000Z
+Summary: ❌ 0 - 1 **The Bois**
+date: 2026-12-12T13:19:07.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-11-20T06:38:59.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1250 🔻  (-16)|
-| ELO Competitive | 1344 🔻  (-19)|
-| Total Matches | 30 |
+| ELO Regular | 1232 🔻  (-19)|
+| ELO Competitive | 1323 🔻  (-21)|
+| Total Matches | 31 |
 | Wins | 17 |
-| Losses | 9 |
+| Losses | 10 |
 | Draws | 4 |
 | Streak Record | 5 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1794724739,1793800446,1793798944,1792893874,1792846867,1792450045,1792006359,1791546430,1791108606,1790758476,1790635622,1790202434,1789692041,1789228503,1788777230,1788325360,1787891357,1787736355,1787439728,1787207193,1786978255,1786714136,1786544695,1786241251,1786076911,1785795119,1785622066,1785326721,1785156068,1784706343];
+        let timestamps = [1796649547,1794724739,1793800446,1793798944,1792893874,1792846867,1792450045,1792006359,1791546430,1791108606,1790758476,1790635622,1790202434,1789692041,1789228503,1788777230,1788325360,1787891357,1787736355,1787439728,1787207193,1786978255,1786714136,1786544695,1786241251,1786076911,1785795119,1785622066,1785326721,1785156068,1784706343];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/12 | 0-1 | [The Bois](https://ws.tsl.rocks/corp/0e4a30107f5a253c35411aa274c6f45c78581583acbbd77218ed1779008b71f8/) |
 | ❌ | 2026/11/20 | 0-13 | [Akatsuki](https://ws.tsl.rocks/corp/0880fb62935100a6f3cdc0a0ef241c19a582d74e3886292dec7e096d3a518939/) |
 | ↔️ | 2026/11/09 | 0-0 | [拼好团](https://ws.tsl.rocks/corp/a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a/) |
 | ✅ | 2026/11/09 | 2-1 | [宇宙聯盟](https://ws.tsl.rocks/corp/430f8aef7e43dd238fa2cfd7551a778be7d5dfabeac7858dd425f605aa523ba6/) |
@@ -178,5 +179,5 @@ Corporation ID: fac6071b530004bf66357eb56cba721111e0a2ef159c0ff32e5ec2eea6574946
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795156739"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797081547"></span>
 </div>

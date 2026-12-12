@@ -1,6 +1,6 @@
 ---
 title: ​Cosmosia
-description: W:14 L:6 D:0 Bonus ✅ 34%
+description: W:14 L:6 D:0 Bonus ❌ 7%
 image: ./favicon.png
 Summary: ✅ 11 - 3 **UKR Spase**
 date: 2026-12-05T13:15:52.000Z
@@ -15,7 +15,7 @@ date: 2026-12-05T13:15:52.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 34%
+### Whitestar Bonus ❌ 7%
 
 | Statistic | Value |
 | --- | --- |
