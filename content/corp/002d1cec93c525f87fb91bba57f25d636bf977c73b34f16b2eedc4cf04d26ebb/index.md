@@ -1,6 +1,6 @@
 ---
 title: ​REAPERS
-description: W:61 L:14 D:2 Bonus ✅ 40%
+description: W:61 L:14 D:2 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ❌ 0 - 24 **63SALVADORES36**
 date: 2026-12-11T13:36:16.000Z
@@ -15,7 +15,7 @@ date: 2026-12-11T13:36:16.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |
