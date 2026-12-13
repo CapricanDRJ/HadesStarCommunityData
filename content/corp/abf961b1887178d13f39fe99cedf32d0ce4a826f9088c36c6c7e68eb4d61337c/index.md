@@ -1,6 +1,6 @@
 ---
 title: ​-=FCA=-
-description: W:24 L:89 D:0 Bonus ✅ 44%
+description: W:24 L:89 D:0 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ❌ 4 - 16 **Omega Alpha**
 date: 2026-12-12T15:03:05.000Z
@@ -15,7 +15,7 @@ date: 2026-12-12T15:03:05.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |

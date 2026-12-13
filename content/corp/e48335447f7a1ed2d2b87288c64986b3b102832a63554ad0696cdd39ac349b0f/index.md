@@ -1,9 +1,9 @@
 ---
 title: ​Milliways
-description: W:24 L:0 D:0 Bonus ✅ 36%
+description: W:25 L:0 D:0 Bonus ✅ 36%
 image: ./favicon.png
-Summary: ✅ 27 - 4 **Bastille FR**
-date: 2026-12-06T09:27:16.000Z
+Summary: ✅ 25 - 6 **King's Guard**
+date: 2026-12-13T07:33:02.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,14 +19,14 @@ date: 2026-12-06T09:27:16.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1490 🔺  (5)|
-| ELO Competitive | 1511 🔺  (18)|
-| Total Matches | 24 |
-| Wins | 24 |
+| ELO Regular | 1494 🔺  (4)|
+| ELO Competitive | 1524 🔺  (12)|
+| Total Matches | 25 |
+| Wins | 25 |
 | Losses | 0 |
 | Draws | 0 |
-| Streak | 24 |
-| Streak Record | 24 |
+| Streak | 25 |
+| Streak Record | 25 |
 | Flagship | 0 |
 
 ---
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796117236,1796109728,1795500615,1795500315,1794897750,1794897450,1794302720,1794290407,1793689912,1793687810,1793082516,1793081014,1792483082,1792476475,1791889186,1791868763,1791264663,1791264663,1790663253,1790663253,1790068444,1789934769,1789456531,1789237218];
+        let timestamps = [1796715182,1796117236,1796109728,1795500615,1795500315,1794897750,1794897450,1794302720,1794290407,1793689912,1793687810,1793082516,1793081014,1792483082,1792476475,1791889186,1791868763,1791264663,1791264663,1790663253,1790663253,1790068444,1789934769,1789456531,1789237218];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -143,6 +143,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/13 | 25-6 | [King's Guard](https://ws.tsl.rocks/corp/39833a864277b04f9bad126a54a03bfa2c9f9473d3e504b3579cbdc18a4d7e75/) |
 | ✅ | 2026/12/06 | 27-4 | [Bastille FR](https://ws.tsl.rocks/corp/910f3de039463150a8be5828e846a65c435f5ee4a5ae8ec2d27ab040614e5aa8/) |
 | ✅ | 2026/12/06 | 19-0 | [Lupus Regnum](https://ws.tsl.rocks/corp/5d09edd698e4bd37f80fdeb19605360b985df7035b132f7cf4749dd1390098a9/) |
 | ✅ | 2026/11/29 | 16-3 | [九州·华夏](https://ws.tsl.rocks/corp/b9cbe11f1e67c4fe116f0b88f6a09cd820c689366a96b35d8393a6ef34b8558f/) |
@@ -174,5 +175,5 @@ Corporation ID: e48335447f7a1ed2d2b87288c64986b3b102832a63554ad0696cdd39ac349b0f
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796549236"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797147182"></span>
 </div>
