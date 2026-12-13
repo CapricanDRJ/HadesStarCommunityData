@@ -1,6 +1,6 @@
 ---
 title: ​StarControl
-description: W:41 L:16 D:0 Bonus ✅ 52%
+description: W:41 L:16 D:0 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 24 - 8 **Deadspace**
 date: 2026-12-05T22:06:35.000Z
@@ -18,7 +18,7 @@ rs. Discord is required, please join us there before applying in game
 <br>
 
 ### [Discord](https://discord.gg/j8wnKvB)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
