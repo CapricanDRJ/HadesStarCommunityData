@@ -1,13 +1,14 @@
 ---
 layout: page
 title: "genze_1"
-description: "ws: 1 μ: 24.53"
+description: "ws: 3 μ: 25.90"
 ---
-- **WhiteStars**: 1
-- **Rating**: -0.42
-- **μ**: 24.53  
-- **σ**: 8.32
-- W: 0, L: 1, T: 0
+- **WhiteStars**: 3
+- **Eligible**: 1
+- **Rating**: 1.01
+- **μ**: 25.90  
+- **σ**: 8.30
+- W: 1, L: 2, T: 0
 
 ---
 
@@ -23,4 +24,6 @@ description: "ws: 1 μ: 24.53"
 
 | Date | Corp | Score | Opponent |
 | --- | --- | --- | --- |
+| 2026-12-13 | [AlSounT](https://ws.tsl.rocks/corp/b876a825b43edd1e21a7cc515addeb62a832c1126a5e591e562f6475572788d1/) | 27-19 | [Hinterm Mars](https://ws.tsl.rocks/corp/a49fb97adf99c630611e791c8da7d8d9a198689fda80881a5e00e4b69b564bf7/) |
+| 2026-04-19 | [AlSounT](https://ws.tsl.rocks/corp/b876a825b43edd1e21a7cc515addeb62a832c1126a5e591e562f6475572788d1/) | 0-34 | [IX Легион](https://ws.tsl.rocks/corp/1621eab3bcc1ebffe496faadcde81cd31c503b2ac667ef88fbf2d64ea1f9908b/) |
 | 2025-09-13 | [AlSounT](https://ws.tsl.rocks/corp/b876a825b43edd1e21a7cc515addeb62a832c1126a5e591e562f6475572788d1/) | 0-24 | [three kitties](https://ws.tsl.rocks/corp/04ae72b5736fbdc80a2fe9e4c2baaad3258a1e0ef0acc8122295fb64d6b3d292/) |

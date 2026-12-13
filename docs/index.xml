@@ -6,133 +6,189 @@
     <description>Recent content in Hades&#39; Star resources on Hades&#39; Star Resources</description>
     <generator>Hugo -- 0.145.0</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:06:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:05:54 +0000</lastBuildDate>
     <atom:link href="https://ws.tsl.rocks/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Discord Invites</title>
       <link>https://ws.tsl.rocks/invites/</link>
-      <pubDate>Sun, 13 Dec 2026 10:06:13 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 13:05:54 +0000</pubDate>
       <guid>https://ws.tsl.rocks/invites/</guid>
       <description>Provided by Hades&amp;#39; Link Archive.</description>
     </item>
     <item>
       <title>Average Relics</title>
       <link>https://ws.tsl.rocks/avgrelics/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/avgrelics/</guid>
       <description>Hades&amp;#39; Star top corporations by average relics per match (only corporations with &amp;gt;5 matches, last 6 months)</description>
     </item>
     <item>
       <title>Comp ELO</title>
       <link>https://ws.tsl.rocks/comp100/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/comp100/</guid>
       <description>Hades&amp;#39; Star top competitive Elo ranks</description>
     </item>
     <item>
       <title>Relics</title>
       <link>https://ws.tsl.rocks/relics100/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/relics100/</guid>
       <description>Hades&amp;#39; Star top corporations by relics collected since last 6 months</description>
     </item>
     <item>
       <title>Scanning ±12h</title>
       <link>https://ws.tsl.rocks/scanning/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/scanning/</guid>
       <description>Probability a Hades&amp;#39; Star corporation is scanning ±12h</description>
     </item>
     <item>
       <title>Scanning Friday</title>
       <link>https://ws.tsl.rocks/scanfri/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/scanfri/</guid>
       <description>Probability a Hades&amp;#39; Star corporation is scanning Friday</description>
     </item>
     <item>
       <title>Scanning Monday</title>
       <link>https://ws.tsl.rocks/scanmon/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/scanmon/</guid>
       <description>Probability a Hades&amp;#39; Star corporation is scanning Monday</description>
     </item>
     <item>
       <title>Scanning Saturday</title>
       <link>https://ws.tsl.rocks/scansat/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/scansat/</guid>
       <description>Probability a Hades&amp;#39; Star corporation is scanning Saturday</description>
     </item>
     <item>
       <title>Scanning Sunday</title>
       <link>https://ws.tsl.rocks/scansun/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/scansun/</guid>
       <description>Probability a Hades&amp;#39; Star corporation is scanning Sunday</description>
     </item>
     <item>
       <title>Scanning Thursday</title>
       <link>https://ws.tsl.rocks/scanthu/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/scanthu/</guid>
       <description>Probability a Hades&amp;#39; Star corporation is scanning Thursday</description>
     </item>
     <item>
       <title>Scanning Tuesday</title>
       <link>https://ws.tsl.rocks/scantue/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/scantue/</guid>
       <description>Probability a Hades&amp;#39; Star corporation is scanning Tuesday</description>
     </item>
     <item>
       <title>Scanning Wednesday</title>
       <link>https://ws.tsl.rocks/scanwed/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/scanwed/</guid>
       <description>Probability a Hades&amp;#39; Star corporation is scanning Wednesday</description>
     </item>
     <item>
       <title>Top Bonus</title>
       <link>https://ws.tsl.rocks/bonus/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/bonus/</guid>
       <description>Top Corporations with bonus</description>
     </item>
     <item>
       <title>Top ELO</title>
       <link>https://ws.tsl.rocks/top100/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/top100/</guid>
       <description>Hades&amp;#39; Star top Elo ranks inclusive of all whitestar matches.</description>
     </item>
     <item>
       <title>Top Lose</title>
       <link>https://ws.tsl.rocks/lose100/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/lose100/</guid>
       <description>Hades&amp;#39; Star corporations ranked by last 6 months total losses</description>
     </item>
     <item>
       <title>Top Win</title>
       <link>https://ws.tsl.rocks/win100/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/win100/</guid>
       <description>Hades&amp;#39; Star corporations ranked by last 6 months total wins</description>
     </item>
     <item>
       <title>Total WhiteStars</title>
       <link>https://ws.tsl.rocks/totalws/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/totalws/</guid>
       <description>Hades&amp;#39; Star corporations with the most whitestars since the Dark Nebula release.</description>
     </item>
     <item>
       <title>Win Streak</title>
       <link>https://ws.tsl.rocks/streak/</link>
-      <pubDate>Sun, 13 Dec 2026 09:55:31 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:55:30 +0000</pubDate>
       <guid>https://ws.tsl.rocks/streak/</guid>
       <description>Hades&amp;#39; Star corporations longest win streak leaderboard</description>
+    </item>
+    <item>
+      <title>​Cosmosia</title>
+      <link>https://ws.tsl.rocks/corp/56cc90239a46d322efd7150bef2ccf52550d39c7a7c91c8167ab8a3d6239ee38/</link>
+      <pubDate>Sun, 13 Dec 2026 12:13:23 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/corp/56cc90239a46d322efd7150bef2ccf52550d39c7a7c91c8167ab8a3d6239ee38/</guid>
+      <description>W:15 L:6 D:0 Bonus ✅ 34%</description>
+    </item>
+    <item>
+      <title>​Lupus Regnum</title>
+      <link>https://ws.tsl.rocks/corp/5d09edd698e4bd37f80fdeb19605360b985df7035b132f7cf4749dd1390098a9/</link>
+      <pubDate>Sun, 13 Dec 2026 12:13:23 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/corp/5d09edd698e4bd37f80fdeb19605360b985df7035b132f7cf4749dd1390098a9/</guid>
+      <description>W:99 L:98 D:3 Bonus ✅ 50%</description>
+    </item>
+    <item>
+      <title>​death squadron</title>
+      <link>https://ws.tsl.rocks/corp/7177b5a598ff387d35b2348e1ec750a9f237fbf70d8016207ea3da1619c44e5b/</link>
+      <pubDate>Sun, 13 Dec 2026 11:43:21 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/corp/7177b5a598ff387d35b2348e1ec750a9f237fbf70d8016207ea3da1619c44e5b/</guid>
+      <description>W:22 L:22 D:0 Bonus ✅ 36%</description>
+    </item>
+    <item>
+      <title>​Солнечные Ветры</title>
+      <link>https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/</link>
+      <pubDate>Sun, 13 Dec 2026 11:43:21 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/</guid>
+      <description>W:6 L:2 D:2 Bonus ✅</description>
+    </item>
+    <item>
+      <title>​Elysium</title>
+      <link>https://ws.tsl.rocks/corp/d29949a00f7b1588ef5b9c7b7ca61c20fad0439b4d887721f32fbe9f018e11f1/</link>
+      <pubDate>Sun, 13 Dec 2026 11:13:18 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/corp/d29949a00f7b1588ef5b9c7b7ca61c20fad0439b4d887721f32fbe9f018e11f1/</guid>
+      <description>W:118 L:31 D:1 Bonus ❌ 14%</description>
+    </item>
+    <item>
+      <title>​HUN TERS</title>
+      <link>https://ws.tsl.rocks/corp/99c45cb17fdcbf89bf806b294ebe42a042ff774e913c216800fb7b1435d255a1/</link>
+      <pubDate>Sun, 13 Dec 2026 11:13:18 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/corp/99c45cb17fdcbf89bf806b294ebe42a042ff774e913c216800fb7b1435d255a1/</guid>
+      <description>W:72 L:38 D:3 Bonus ✅ 48%</description>
+    </item>
+    <item>
+      <title>​E.T.A</title>
+      <link>https://ws.tsl.rocks/corp/33dd13a30f1fb86a48aa1e97053cb0d1d12985b0fc5f258edb5f36632dd42082/</link>
+      <pubDate>Sun, 13 Dec 2026 10:28:14 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/corp/33dd13a30f1fb86a48aa1e97053cb0d1d12985b0fc5f258edb5f36632dd42082/</guid>
+      <description>W:72 L:133 D:1 Bonus ✅ 56%</description>
+    </item>
+    <item>
+      <title>​Widow Makers</title>
+      <link>https://ws.tsl.rocks/corp/ac1ddcbbd45ccdfa74185d7f40b3a67b0b5b477f7b0bd6f3d7a5a7821ee55bdd/</link>
+      <pubDate>Sun, 13 Dec 2026 10:28:14 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/corp/ac1ddcbbd45ccdfa74185d7f40b3a67b0b5b477f7b0bd6f3d7a5a7821ee55bdd/</guid>
+      <description>W:66 L:31 D:0 Bonus ✅ 52%</description>
     </item>
     <item>
       <title>​BlackStar Order</title>
@@ -191,13 +247,6 @@
       <description>W:36 L:10 D:2 Bonus ✅ 40%</description>
     </item>
     <item>
-      <title>​Lupus Regnum</title>
-      <link>https://ws.tsl.rocks/corp/5d09edd698e4bd37f80fdeb19605360b985df7035b132f7cf4749dd1390098a9/</link>
-      <pubDate>Sun, 13 Dec 2026 07:23:01 +0000</pubDate>
-      <guid>https://ws.tsl.rocks/corp/5d09edd698e4bd37f80fdeb19605360b985df7035b132f7cf4749dd1390098a9/</guid>
-      <description>W:99 L:97 D:3 Bonus ✅ 50%</description>
-    </item>
-    <item>
       <title>​Ƭιтαηѕ Ф тєʀʀσƦ</title>
       <link>https://ws.tsl.rocks/corp/61696db57416971a365d3034c85eb5815c9ff04c0fbe5fa4be99689883df54af/</link>
       <pubDate>Sun, 13 Dec 2026 07:13:01 +0000</pubDate>
@@ -217,13 +266,6 @@
       <pubDate>Sun, 13 Dec 2026 05:12:53 +0000</pubDate>
       <guid>https://ws.tsl.rocks/corp/ca5552c1a800772ddb6671c92cdaed340e0dcac55d22809ed72c1ead2a701c2d/</guid>
       <description>W:151 L:48 D:1 Bonus ❌ 16%</description>
-    </item>
-    <item>
-      <title>​Солнечные Ветры</title>
-      <link>https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/</link>
-      <pubDate>Sun, 13 Dec 2026 05:02:52 +0000</pubDate>
-      <guid>https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/</guid>
-      <description>W:6 L:1 D:2 Bonus ✅</description>
     </item>
     <item>
       <title>​休闲、红、蓝、白养老集团。</title>
@@ -511,13 +553,6 @@
       <pubDate>Sat, 12 Dec 2026 07:47:35 +0000</pubDate>
       <guid>https://ws.tsl.rocks/corp/1621eab3bcc1ebffe496faadcde81cd31c503b2ac667ef88fbf2d64ea1f9908b/</guid>
       <description>W:258 L:58 D:0 Bonus ✅ 60%</description>
-    </item>
-    <item>
-      <title>​E.T.A</title>
-      <link>https://ws.tsl.rocks/corp/33dd13a30f1fb86a48aa1e97053cb0d1d12985b0fc5f258edb5f36632dd42082/</link>
-      <pubDate>Sat, 12 Dec 2026 06:32:31 +0000</pubDate>
-      <guid>https://ws.tsl.rocks/corp/33dd13a30f1fb86a48aa1e97053cb0d1d12985b0fc5f258edb5f36632dd42082/</guid>
-      <description>W:72 L:132 D:1 Bonus ✅ 56%</description>
     </item>
     <item>
       <title>​Spacefleet</title>
@@ -1626,20 +1661,6 @@
       <description>W:31 L:35 D:1 Bonus ❌ 10%</description>
     </item>
     <item>
-      <title>​HUN TERS</title>
-      <link>https://ws.tsl.rocks/corp/99c45cb17fdcbf89bf806b294ebe42a042ff774e913c216800fb7b1435d255a1/</link>
-      <pubDate>Sun, 06 Dec 2026 09:04:11 +0000</pubDate>
-      <guid>https://ws.tsl.rocks/corp/99c45cb17fdcbf89bf806b294ebe42a042ff774e913c216800fb7b1435d255a1/</guid>
-      <description>W:71 L:38 D:3 Bonus ❌ 14%</description>
-    </item>
-    <item>
-      <title>​Elysium</title>
-      <link>https://ws.tsl.rocks/corp/d29949a00f7b1588ef5b9c7b7ca61c20fad0439b4d887721f32fbe9f018e11f1/</link>
-      <pubDate>Sun, 06 Dec 2026 09:02:14 +0000</pubDate>
-      <guid>https://ws.tsl.rocks/corp/d29949a00f7b1588ef5b9c7b7ca61c20fad0439b4d887721f32fbe9f018e11f1/</guid>
-      <description>W:118 L:30 D:1 Bonus ❌ 14%</description>
-    </item>
-    <item>
       <title>​Бороская Имерия</title>
       <link>https://ws.tsl.rocks/corp/13a4b881c81a63721b98078aeed9b4970eae55034b2a55cb345dc7a8fb2ff541/</link>
       <pubDate>Sun, 06 Dec 2026 08:37:13 +0000</pubDate>
@@ -1694,13 +1715,6 @@
       <pubDate>Sat, 05 Dec 2026 14:51:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/corp/451b249473bf36e9f688ffd82a5955f04fc586b1dc545ff81277a4d73af47623/</guid>
       <description>W:72 L:144 D:1 Bonus ❌ 16%</description>
-    </item>
-    <item>
-      <title>​Cosmosia</title>
-      <link>https://ws.tsl.rocks/corp/56cc90239a46d322efd7150bef2ccf52550d39c7a7c91c8167ab8a3d6239ee38/</link>
-      <pubDate>Sat, 05 Dec 2026 13:15:52 +0000</pubDate>
-      <guid>https://ws.tsl.rocks/corp/56cc90239a46d322efd7150bef2ccf52550d39c7a7c91c8167ab8a3d6239ee38/</guid>
-      <description>W:14 L:6 D:0 Bonus ❌ 7%</description>
     </item>
     <item>
       <title>​Свободный флот</title>
@@ -1883,13 +1897,6 @@
       <pubDate>Tue, 01 Dec 2026 19:54:32 +0000</pubDate>
       <guid>https://ws.tsl.rocks/corp/fe891afa0c4737cff1e5e7b8cd019f384c5c886148577182a92ef575e56c2490/</guid>
       <description>W:1 L:7 D:0 Bonus ❌</description>
-    </item>
-    <item>
-      <title>​Widow Makers</title>
-      <link>https://ws.tsl.rocks/corp/ac1ddcbbd45ccdfa74185d7f40b3a67b0b5b477f7b0bd6f3d7a5a7821ee55bdd/</link>
-      <pubDate>Tue, 01 Dec 2026 15:39:12 +0000</pubDate>
-      <guid>https://ws.tsl.rocks/corp/ac1ddcbbd45ccdfa74185d7f40b3a67b0b5b477f7b0bd6f3d7a5a7821ee55bdd/</guid>
-      <description>W:65 L:31 D:0 Bonus ❌ 16%</description>
     </item>
     <item>
       <title>​Polish Pirates</title>
@@ -2352,13 +2359,6 @@
       <pubDate>Wed, 25 Nov 2026 10:08:02 +0000</pubDate>
       <guid>https://ws.tsl.rocks/corp/c386df71c7dd8a60eec01472189e0b470eeeed5ac48646cd153516aa4349aee3/</guid>
       <description>W:34 L:20 D:2 Bonus ❌ 10%</description>
-    </item>
-    <item>
-      <title>​death squadron</title>
-      <link>https://ws.tsl.rocks/corp/7177b5a598ff387d35b2348e1ec750a9f237fbf70d8016207ea3da1619c44e5b/</link>
-      <pubDate>Tue, 24 Nov 2026 16:31:48 +0000</pubDate>
-      <guid>https://ws.tsl.rocks/corp/7177b5a598ff387d35b2348e1ec750a9f237fbf70d8016207ea3da1619c44e5b/</guid>
-      <description>W:21 L:22 D:0 Bonus ❌ 8%</description>
     </item>
     <item>
       <title>​Out landers</title>
@@ -17816,7 +17816,7 @@
       <link>https://ws.tsl.rocks/players/295e404b3bcc0d898cc933e12215493a7097f26f3607452948d1adae8a855d24/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/295e404b3bcc0d898cc933e12215493a7097f26f3607452948d1adae8a855d24/</guid>
-      <description>ws: 4 μ: 26.23</description>
+      <description>ws: 5 μ: 25.16</description>
     </item>
     <item>
       <title>_V_Armagedon_</title>
@@ -22289,7 +22289,7 @@
       <link>https://ws.tsl.rocks/players/199f763c98266f43d3fd923e7e24975b3610109201985c4145639af408579cef/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/199f763c98266f43d3fd923e7e24975b3610109201985c4145639af408579cef/</guid>
-      <description>ws: 9 μ: 24.86</description>
+      <description>ws: 10 μ: 24.17</description>
     </item>
     <item>
       <title>Aurora</title>
@@ -28624,7 +28624,7 @@
       <link>https://ws.tsl.rocks/players/081bfdeba173f5fd6914c853fc943e19be55fc87d2b05711c8fc1841786d1f0c/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/081bfdeba173f5fd6914c853fc943e19be55fc87d2b05711c8fc1841786d1f0c/</guid>
-      <description>ws: 3 μ: 24.37</description>
+      <description>ws: 4 μ: 23.70</description>
     </item>
     <item>
       <title>Dervishh1980</title>
@@ -30717,7 +30717,14 @@
       <link>https://ws.tsl.rocks/players/013ef242b25842328260d12ea28899acd28de874e5670fc4388805a32d3d79db/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/013ef242b25842328260d12ea28899acd28de874e5670fc4388805a32d3d79db/</guid>
-      <description>ws: 1 μ: 24.39</description>
+      <description>ws: 4 μ: 25.90</description>
+    </item>
+    <item>
+      <title>emiylan2014</title>
+      <link>https://ws.tsl.rocks/players/faaa13e4f612f960a138b677088975e1fc894a479bc2d564764ddfe8410a5ea9/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/players/faaa13e4f612f960a138b677088975e1fc894a479bc2d564764ddfe8410a5ea9/</guid>
+      <description>ws: 1 μ: 25.90</description>
     </item>
     <item>
       <title>emkay100</title>
@@ -33307,14 +33314,14 @@
       <link>https://ws.tsl.rocks/players/cf2662eb72e6ba1cbabe25cf644e97de7de485aa4dfca65ac8bbbf326485b05c/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/cf2662eb72e6ba1cbabe25cf644e97de7de485aa4dfca65ac8bbbf326485b05c/</guid>
-      <description>ws: 1 μ: 24.39</description>
+      <description>ws: 4 μ: 25.90</description>
     </item>
     <item>
       <title>genze_1</title>
       <link>https://ws.tsl.rocks/players/d241893bd32e4b8323bff98e965e2ac6b862f63a1f3c5de970bb76f3a3206150/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/d241893bd32e4b8323bff98e965e2ac6b862f63a1f3c5de970bb76f3a3206150/</guid>
-      <description>ws: 1 μ: 24.53</description>
+      <description>ws: 3 μ: 25.90</description>
     </item>
     <item>
       <title>Geo-Storm</title>
@@ -36954,7 +36961,7 @@
       <link>https://ws.tsl.rocks/players/895dc31019c5ade9ffd433510530853f835c0037c4e121b89d390a2e8b7c8ca6/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/895dc31019c5ade9ffd433510530853f835c0037c4e121b89d390a2e8b7c8ca6/</guid>
-      <description>ws: 8 μ: 23.45</description>
+      <description>ws: 9 μ: 23.05</description>
     </item>
     <item>
       <title>Jackthesage</title>
@@ -38236,6 +38243,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/3291e21341545c93f74fcc0734a5813d93b2f6a0da8fb5f3efcd43659233b200/</guid>
       <description>ws: 4 μ: 25.23</description>
+    </item>
+    <item>
+      <title>KadZama</title>
+      <link>https://ws.tsl.rocks/players/7dc1c1428ebc506e0fa46d635a269e8e1747560fdf1651e82b2d769b4e6c209f/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/players/7dc1c1428ebc506e0fa46d635a269e8e1747560fdf1651e82b2d769b4e6c209f/</guid>
+      <description>ws: 3 μ: 25.90</description>
     </item>
     <item>
       <title>KadZamaKG</title>
@@ -41056,7 +41070,7 @@
       <link>https://ws.tsl.rocks/players/5ada3bbc74919f268905a73aaa0b18ee9232aea49e6bda2d5886c06c3ba513bb/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/5ada3bbc74919f268905a73aaa0b18ee9232aea49e6bda2d5886c06c3ba513bb/</guid>
-      <description>ws: 1 μ: 24.35</description>
+      <description>ws: 2 μ: 23.67</description>
     </item>
     <item>
       <title>Leko</title>
@@ -42463,7 +42477,7 @@
       <link>https://ws.tsl.rocks/players/497258645311c038c4b75211c88bba6fb4440e795576176fbfb2adf5557b5f99/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/497258645311c038c4b75211c88bba6fb4440e795576176fbfb2adf5557b5f99/</guid>
-      <description>ws: 7 μ: 22.31</description>
+      <description>ws: 8 μ: 21.66</description>
     </item>
     <item>
       <title>Lynoo42</title>
@@ -47713,7 +47727,7 @@
       <link>https://ws.tsl.rocks/players/92816f9d8920e97db14c65716ea1cf492a557bd3272c0de5fe40ed053f2cf63e/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/92816f9d8920e97db14c65716ea1cf492a557bd3272c0de5fe40ed053f2cf63e/</guid>
-      <description>ws: 2 μ: 25.72</description>
+      <description>ws: 3 μ: 24.12</description>
     </item>
     <item>
       <title>Overdork</title>
@@ -50471,7 +50485,7 @@
       <link>https://ws.tsl.rocks/players/05df985f98113a4fd9d7f6c80d23e611f9d8c38052e2db705f7a06e69f95b111/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/05df985f98113a4fd9d7f6c80d23e611f9d8c38052e2db705f7a06e69f95b111/</guid>
-      <description>ws: 15 μ: 24.85</description>
+      <description>ws: 16 μ: 24.20</description>
     </item>
     <item>
       <title>republica zaufu</title>
@@ -57786,7 +57800,7 @@
       <link>https://ws.tsl.rocks/players/72b65908a84d9ffb471249cdcc41e587b4bad656457efed2b54089cb0bb94089/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/72b65908a84d9ffb471249cdcc41e587b4bad656457efed2b54089cb0bb94089/</guid>
-      <description>ws: 1 μ: 24.37</description>
+      <description>ws: 3 μ: 24.10</description>
     </item>
     <item>
       <title>timesink</title>
@@ -58389,6 +58403,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/4505c090b67994808573369961620feb0531d60da9b6e9e2b51ef7982b2db46f/</guid>
       <description>ws: 1 μ: 25.73</description>
+    </item>
+    <item>
+      <title>trobeu</title>
+      <link>https://ws.tsl.rocks/players/1482ccf0b9de068535421e4328fff92ff5528cfb5343b444ece5b542be365905/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/players/1482ccf0b9de068535421e4328fff92ff5528cfb5343b444ece5b542be365905/</guid>
+      <description>ws: 1 μ: 24.10</description>
     </item>
     <item>
       <title>Troels</title>
@@ -59613,7 +59634,7 @@
       <link>https://ws.tsl.rocks/players/323f005d9c06d2211c2072083a7d467cc0518c36d0910f17a12b7ac6ba7d02da/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/323f005d9c06d2211c2072083a7d467cc0518c36d0910f17a12b7ac6ba7d02da/</guid>
-      <description>ws: 1 μ: 24.39</description>
+      <description>ws: 4 μ: 25.90</description>
     </item>
     <item>
       <title>Vertiga</title>
@@ -63872,6 +63893,13 @@
       <description>ws: 4 μ: 24.31</description>
     </item>
     <item>
+      <title>Ирфин</title>
+      <link>https://ws.tsl.rocks/players/8da89a2ec9d506cb9c29a9de344d4c78ef024a4667845839ffecf3e5f85f42e9/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/players/8da89a2ec9d506cb9c29a9de344d4c78ef024a4667845839ffecf3e5f85f42e9/</guid>
+      <description>ws: 3 μ: 25.90</description>
+    </item>
+    <item>
       <title>Итккис</title>
       <link>https://ws.tsl.rocks/players/82fc693ce36f6f2e8e77566ba8848881f16db842530f2c56431124989ddf585e/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -63897,7 +63925,7 @@
       <link>https://ws.tsl.rocks/players/ddd5b511df19a120e9e178e2040b8aacd8db047145c480e6727de2070b65eedc/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/ddd5b511df19a120e9e178e2040b8aacd8db047145c480e6727de2070b65eedc/</guid>
-      <description>ws: 1 μ: 24.53</description>
+      <description>ws: 4 μ: 25.90</description>
     </item>
     <item>
       <title>Калдор Драйго</title>
@@ -64136,6 +64164,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/2c2a1c452536c18800992d52d3a15867cd668ed63488b8de0c7c872c7e55f5f9/</guid>
       <description>ws: 2 μ: 25.16</description>
+    </item>
+    <item>
+      <title>лешук</title>
+      <link>https://ws.tsl.rocks/players/54fc79b68ededc0db2d8e68a1f0d79efb67c2c934116fdd3ff6938ed106d254c/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://ws.tsl.rocks/players/54fc79b68ededc0db2d8e68a1f0d79efb67c2c934116fdd3ff6938ed106d254c/</guid>
+      <description>ws: 1 μ: 25.90</description>
     </item>
     <item>
       <title>Лирон</title>
@@ -64842,7 +64877,7 @@
       <link>https://ws.tsl.rocks/players/7e9913a7d8ca2056fc767d0e1cf40d736486e055eb0a665d01c64d5a59b30dcd/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://ws.tsl.rocks/players/7e9913a7d8ca2056fc767d0e1cf40d736486e055eb0a665d01c64d5a59b30dcd/</guid>
-      <description>ws: 1 μ: 24.39</description>
+      <description>ws: 4 μ: 25.90</description>
     </item>
     <item>
       <title>Сиам</title>
