@@ -1,6 +1,6 @@
 ---
 title: ​Black Pearl FR
-description: W:91 L:47 D:2 Bonus ✅ 50%
+description: W:91 L:47 D:2 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ✅ 28 - 0 **KARI**
 date: 2026-12-06T13:37:33.000Z
@@ -15,7 +15,7 @@ date: 2026-12-06T13:37:33.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |

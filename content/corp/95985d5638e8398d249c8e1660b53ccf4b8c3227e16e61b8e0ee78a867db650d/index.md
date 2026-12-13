@@ -1,9 +1,9 @@
 ---
 title: ​太阳系星盟
-description: W:12 L:9 D:2 Bonus ✅ 34%
+description: W:12 L:10 D:2 Bonus ✅ 34%
 image: ./favicon.png
-Summary: ✅ 9 - 3 **红日初升，其道大光**
-date: 2026-12-09T12:32:32.000Z
+Summary: ❌ 2 - 11 **The Imperium**
+date: 2026-12-13T13:48:31.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,13 +19,12 @@ date: 2026-12-09T12:32:32.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1227 🔺  (8)|
-| ELO Competitive | 1321 🔺  (22)|
-| Total Matches | 23 |
+| ELO Regular | 1212 🔻  (-15)|
+| ELO Competitive | 1302 🔻  (-19)|
+| Total Matches | 24 |
 | Wins | 12 |
-| Losses | 9 |
+| Losses | 10 |
 | Draws | 2 |
-| Streak | 2 |
 | Streak Record | 3 |
 | Flagship | 0 |
 
@@ -45,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796387552,1796273420,1795881758,1795630966,1795096295,1794671276,1794567344,1794126665,1794059673,1793538526,1793486562,1793022719,1792950129,1792462058,1792424805,1791808986,1791123780,1790604676,1787401866,1748267201,1747834466,1747361990,1746891517];
+        let timestamps = [1796737711,1796387552,1796273420,1795881758,1795630966,1795096295,1794671276,1794567344,1794126665,1794059673,1793538526,1793486562,1793022719,1792950129,1792462058,1792424805,1791808986,1791123780,1790604676,1787401866,1748267201,1747834466,1747361990,1746891517];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -142,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/13 | 2-11 | [The Imperium](https://ws.tsl.rocks/corp/3938ea9ad4f69fb545e94e7343756fae99e9f090e50a1120664b0024d9b09fea/) |
 | ✅ | 2026/12/09 | 9-3 | [红日初升，其道大光](https://ws.tsl.rocks/corp/1be1009eb158cf7402aa36511acaab9c9400d087f4d4ee443f768ccb6b163921/) |
 | ✅ | 2026/12/08 | 6-0 | [CORPORATION](https://ws.tsl.rocks/corp/e62cf4475620e696f2b0371ab2ecab802b6a0e02fb76a6adc05a14aa2fc9d49e/) |
 | ❌ | 2026/12/03 | 0-10 | [阿尔特拉集团](https://ws.tsl.rocks/corp/b44d9d872fc500197dc86de9d5038463acd771333da46a48b5b55cd33baea1cf/) |
@@ -172,5 +172,5 @@ Corporation ID: 95985d5638e8398d249c8e1660b53ccf4b8c3227e16e61b8e0ee78a867db650d
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796819552"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797169711"></span>
 </div>
