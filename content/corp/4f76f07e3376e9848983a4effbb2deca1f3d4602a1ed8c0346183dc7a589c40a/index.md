@@ -1,6 +1,6 @@
 ---
 title: ​维埃星云氮氢钨钽
-description: W:10 L:15 D:4 Bonus ✅ 32%
+description: W:10 L:15 D:4 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ✅ 1 - 0 **General**
 date: 2026-12-06T17:02:49.000Z
@@ -15,7 +15,7 @@ date: 2026-12-06T17:02:49.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 32%
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |

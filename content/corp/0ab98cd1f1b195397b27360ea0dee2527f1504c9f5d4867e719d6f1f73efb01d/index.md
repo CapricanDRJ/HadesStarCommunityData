@@ -1,6 +1,6 @@
 ---
 title: ​Grunthal Gang
-description: W:125 L:77 D:0 Bonus ✅ 58%
+description: W:125 L:77 D:0 Bonus ❌ 19%
 image: ./favicon.png
 Summary: ✅ 27 - 3 **Ƭιтαηѕ Ф тєʀʀσƦ**
 date: 2026-12-06T16:52:48.000Z
@@ -18,7 +18,7 @@ r of our corp. https://discord.gg/jUQReQtRJN
 <br>
 
 ### [Discord](https://discord.gg/https://discord.gg/jUQReQtRJN)
-### Whitestar Bonus ✅ 58%
+### Whitestar Bonus ❌ 19%
 
 | Statistic | Value |
 | --- | --- |

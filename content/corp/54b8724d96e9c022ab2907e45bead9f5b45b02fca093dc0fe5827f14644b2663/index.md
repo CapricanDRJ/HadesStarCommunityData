@@ -1,6 +1,6 @@
 ---
 title: ​IMPERIAL ARMADA
-description: W:42 L:23 D:0 Bonus ✅ 42%
+description: W:42 L:23 D:0 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ✅ 29 - 6 **BRASIL ACADEMY**
 date: 2026-12-06T17:37:51.000Z
@@ -27,7 +27,7 @@ English only.
 <br>
 
 ### [Discord](https://discord.gg/https://discord.gg/bAAYCqG2cE)
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |
