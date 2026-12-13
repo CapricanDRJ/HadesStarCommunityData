@@ -1,6 +1,6 @@
 ---
 title: ​King's Guard
-description: W:75 L:153 D:7 Bonus ✅ 48%
+description: W:75 L:153 D:7 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 15 - 9 **HUN TERS**
 date: 2026-12-06T05:02:00.000Z
@@ -17,7 +17,7 @@ Corp. designed primarily for WS players of any level advanced to just
 <br>
 
 ### [Discord](https://discord.gg/XQ4BnnSKvC)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

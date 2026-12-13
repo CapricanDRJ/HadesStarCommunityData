@@ -1,9 +1,9 @@
 ---
 title: ​Солнечные Ветры
-description: W:5 L:1 D:2 Bonus ✅ 
+description: W:6 L:1 D:2 Bonus ✅ 
 image: ./favicon.png
-Summary: ✅ 11 - 2 **Quantum Mass**
-date: 2026-12-07T13:49:12.000Z
+Summary: ✅ 13 - 0 **休闲、红、蓝、白养老集团。**
+date: 2026-12-13T05:02:52.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,12 +19,13 @@ date: 2026-12-07T13:49:12.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1258 🔺  (18)|
-| ELO Competitive | 1287 🔺  (22)|
-| Total Matches | 8 |
-| Wins | 5 |
+| ELO Regular | 1272 🔺  (14)|
+| ELO Competitive | 1304 🔺  (17)|
+| Total Matches | 9 |
+| Wins | 6 |
 | Losses | 1 |
 | Draws | 2 |
+| Streak | 2 |
 | Streak Record | 2 |
 | Flagship | 0 |
 
@@ -44,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796219352,1795754404,1795722872,1795280432,1795110415,1794673079,1794240813,1793807657];
+        let timestamps = [1796706172,1796219352,1795754404,1795722872,1795280432,1795110415,1794673079,1794240813,1793807657];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/13 | 13-0 | [休闲、红、蓝、白养老集团。](https://ws.tsl.rocks/corp/fac6071b530004bf66357eb56cba721111e0a2ef159c0ff32e5ec2eea6574946/) |
 | ✅ | 2026/12/07 | 11-2 | [Quantum Mass](https://ws.tsl.rocks/corp/44d9c6eeca8ee3bf778e4151cd31aa5ac12fb892236081fc3d7d09271a821f2b/) |
 | ↔️ | 2026/12/02 | 0-0 | [hades star萌新指引站](https://ws.tsl.rocks/corp/06feef105195a4e2ec026c0e3e2c62fce31204dfe6be8e4b26863935efbf8a50/) |
 | ✅ | 2026/12/01 | 11-0 | [Selerium](https://ws.tsl.rocks/corp/fe891afa0c4737cff1e5e7b8cd019f384c5c886148577182a92ef575e56c2490/) |
@@ -150,5 +152,5 @@ Corporation ID: 53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796651352"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797138172"></span>
 </div>
