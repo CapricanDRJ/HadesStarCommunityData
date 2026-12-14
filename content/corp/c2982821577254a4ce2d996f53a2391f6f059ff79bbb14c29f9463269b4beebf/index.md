@@ -1,6 +1,6 @@
 ---
 title: ​Curiosity + Cat
-description: W:93 L:76 D:2 Bonus ✅ 50%
+description: W:93 L:76 D:2 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ✅ 13 - 3 **Space Dragons**
 date: 2026-12-07T10:13:57.000Z
@@ -21,7 +21,7 @@ No Discord!
 ```
 <br>
 
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |
