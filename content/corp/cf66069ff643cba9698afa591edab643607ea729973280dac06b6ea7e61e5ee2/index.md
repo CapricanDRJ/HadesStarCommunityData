@@ -1,6 +1,6 @@
 ---
 title: ​Españoles
-description: W:84 L:107 D:1 Bonus ✅ 54%
+description: W:84 L:107 D:1 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ✅ 10 - 8 **Hexacropians**
 date: 2026-12-07T05:18:38.000Z
@@ -19,7 +19,7 @@ Discord obligatorio: KAguMmM
 <br>
 
 ### [Discord](https://discord.gg/KAguMmM)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

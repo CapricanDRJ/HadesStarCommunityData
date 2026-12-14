@@ -1,6 +1,6 @@
 ---
 title: ​Dark Monarchs
-description: W:43 L:38 D:1 Bonus ✅ 40%
+description: W:43 L:38 D:1 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ✅ 16 - 0 **GhostNakcoorp**
 date: 2026-12-07T06:43:44.000Z
@@ -15,7 +15,7 @@ date: 2026-12-07T06:43:44.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |

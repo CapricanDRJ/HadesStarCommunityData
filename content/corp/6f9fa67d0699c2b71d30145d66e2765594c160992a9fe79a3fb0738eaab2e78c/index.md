@@ -1,6 +1,6 @@
 ---
 title: ​星落苑
-description: W:72 L:37 D:3 Bonus ✅ 48%
+description: W:72 L:37 D:3 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 29 - 6 **Новый Мир**
 date: 2026-12-07T06:44:53.000Z
@@ -17,7 +17,7 @@ d>        勿捐旗舰         <color=white>    QQ: 914778570
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
