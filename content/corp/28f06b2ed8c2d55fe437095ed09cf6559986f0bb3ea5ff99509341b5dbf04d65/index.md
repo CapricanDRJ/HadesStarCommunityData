@@ -1,6 +1,6 @@
 ---
 title: ​六大天神
-description: W:274 L:127 D:4 Bonus ✅ 58%
+description: W:274 L:127 D:4 Bonus ❌ 19%
 image: ./favicon.png
 Summary: ❌ 0 - 26 **Tuatha De Danan**
 date: 2026-12-14T11:25:13.000Z
@@ -23,7 +23,7 @@ date: 2026-12-14T11:25:13.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 58%
+### Whitestar Bonus ❌ 19%
 
 | Statistic | Value |
 | --- | --- |

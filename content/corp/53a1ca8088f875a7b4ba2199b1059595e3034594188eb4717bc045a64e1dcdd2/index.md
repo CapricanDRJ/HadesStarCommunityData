@@ -1,6 +1,6 @@
 ---
 title: ​imperio galacti
-description: W:132 L:52 D:2 Bonus ❌ 52%
+description: W:132 L:52 D:2 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 7 - 17 **元素联邦**
 date: 2026-12-14T12:40:20.000Z
@@ -17,7 +17,7 @@ telar, Alfa Omega GuistonRA
 ```
 <br>
 
-### Whitestar Bonus ❌ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
