@@ -1,6 +1,6 @@
 ---
 title: ​Nine's Own Goal
-description: W:60 L:55 D:2 Bonus ✅ 48%
+description: W:60 L:55 D:2 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 10 - 0 **Void**
 date: 2026-12-07T19:19:40.000Z
@@ -17,7 +17,7 @@ on events. No alts.
 <br>
 
 ### [Discord](https://discord.gg/zVyGtnjRyy)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
