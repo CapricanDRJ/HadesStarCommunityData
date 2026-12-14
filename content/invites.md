@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Discord Invites
-date: 2026-12-14T16:05:56.338Z
+date: 2026-12-14T19:06:02.995Z
 permalink: /invites/
 searchHidden: true
 description: "Provided by Hades' Link Archive."

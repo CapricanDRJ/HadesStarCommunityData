@@ -1,6 +1,6 @@
 ---
 title: ​Village of Evil
-description: W:82 L:1 D:1 Bonus ✅ 46%
+description: W:82 L:1 D:1 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ✅ 1 - 0 **testims**
 date: 2026-12-07T16:41:39.000Z
@@ -15,7 +15,7 @@ date: 2026-12-07T16:41:39.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​Space Dragons
-description: W:41 L:52 D:2 Bonus ✅ 40%
+description: W:41 L:52 D:2 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ❌ 0 - 9 **Tuatha De Danan**
 date: 2026-12-14T10:55:11.000Z
@@ -15,7 +15,7 @@ date: 2026-12-14T10:55:11.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |
