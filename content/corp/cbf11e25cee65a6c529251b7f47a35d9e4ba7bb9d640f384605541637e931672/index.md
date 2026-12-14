@@ -1,6 +1,6 @@
 ---
 title: ​Держава Русь
-description: W:36 L:132 D:1 Bonus ✅ 48%
+description: W:36 L:132 D:1 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ❌ 0 - 22 **UKR Spase**
 date: 2026-12-12T06:12:30.000Z
@@ -15,7 +15,7 @@ date: 2026-12-12T06:12:30.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
