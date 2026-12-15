@@ -1,6 +1,6 @@
 ---
 title: ​新?的星际集团?
-description: W:84 L:71 D:10 Bonus ✅ 46%
+description: W:84 L:71 D:10 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ❌ 3 - 21 **阿尔特拉集团**
 date: 2026-12-09T01:21:49.000Z
@@ -23,7 +23,7 @@ date: 2026-12-09T01:21:49.000Z
 <br>
 
 ### [Discord](https://discord.gg/新星团总部)
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |
