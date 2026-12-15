@@ -1,9 +1,9 @@
 ---
 title: ​拼好团
-description: W:4 L:3 D:3 Bonus ✅ 30%
+description: W:5 L:3 D:3 Bonus ✅ 30%
 image: ./favicon.png
-Summary: ✅ 6 - 5 **Void\_Cosmic\_BR☄**
-date: 2026-12-09T17:47:58.000Z
+Summary: ✅ 8 - 2 **维埃星云氮氢钨钽**
+date: 2026-12-15T11:22:07.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,12 +19,13 @@ date: 2026-12-09T17:47:58.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1220 🔺  (15)|
-| ELO Competitive | 1246 🔺  (14)|
-| Total Matches | 10 |
-| Wins | 4 |
+| ELO Regular | 1232 🔺  (12)|
+| ELO Competitive | 1262 🔺  (16)|
+| Total Matches | 11 |
+| Wins | 5 |
 | Losses | 3 |
 | Draws | 3 |
+| Streak | 2 |
 | Streak Record | 2 |
 | Flagship | 0 |
 
@@ -44,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796406478,1795792248,1795331797,1794894747,1794740958,1794339370,1793800446,1793368288,1792899582,1792440732];
+        let timestamps = [1796901727,1796406478,1795792248,1795331797,1794894747,1794740958,1794339370,1793800446,1793368288,1792899582,1792440732];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -129,12 +130,18 @@ This chart shows the frequency of days of the week when whitestars were matched 
 </script>
     
 ---
+### Recurring Opponents
+
+| Opponent | Wins | Losses | Draws | Total Matches |
+| --- | --- | --- | --- | --- |
+| [维埃星云氮氢钨钽](https://ws.tsl.rocks/corp/4f76f07e3376e9848983a4effbb2deca1f3d4602a1ed8c0346183dc7a589c40a/) | 2 | 0 | 0 | 2 |
 
 ---
 ### Match History
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/15 | 8-2 | [维埃星云氮氢钨钽](https://ws.tsl.rocks/corp/4f76f07e3376e9848983a4effbb2deca1f3d4602a1ed8c0346183dc7a589c40a/) |
 | ✅ | 2026/12/09 | 6-5 | [Void\_Cosmic\_BR☄](https://ws.tsl.rocks/corp/82b8be4237a8efb72dbeb579e3d7e44a7006286de3e3ccf9c597d8a0131fdb79/) |
 | ↔️ | 2026/12/02 | 4-4 | [Cosmic Astrolog](https://ws.tsl.rocks/corp/c238c03530574fba94433f9889c7dee830e49de41c0174ae36beeacd7c6b1fd2/) |
 | ✅ | 2026/11/27 | 7-3 | [Keltiad](https://ws.tsl.rocks/corp/65e85bf371d3816b9fde6543ff13b0911ac57ac916e3a589dbce3b1a95b40618/) |
@@ -152,5 +159,5 @@ Corporation ID: a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796838478"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797333727"></span>
 </div>

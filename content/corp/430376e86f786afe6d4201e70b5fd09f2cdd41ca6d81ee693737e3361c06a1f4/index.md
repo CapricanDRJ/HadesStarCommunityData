@@ -1,6 +1,6 @@
 ---
 title: ​Likapa
-description: W:285 L:19 D:0 Bonus ✅ 58%
+description: W:285 L:19 D:0 Bonus ❌ 19%
 image: ./favicon.png
 Summary: ✅ 15 - 3 **Ark Summit**
 date: 2026-12-08T12:10:48.000Z
@@ -18,7 +18,7 @@ or></size></b>
 <br>
 
 ### [Discord](https://discord.gg/3CE2zAs)
-### Whitestar Bonus ✅ 58%
+### Whitestar Bonus ❌ 19%
 
 | Statistic | Value |
 | --- | --- |
