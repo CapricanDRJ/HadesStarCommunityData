@@ -1,6 +1,6 @@
 ---
 title: ​Bacon Warriors
-description: W:102 L:87 D:3 Bonus ✅ 50%
+description: W:102 L:87 D:3 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ✅ 10 - 7 **BrinySeal**
 date: 2026-12-08T02:20:11.000Z
@@ -16,7 +16,7 @@ e lose amd every two weeks if we win. No discord required.
 ```
 <br>
 
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |
