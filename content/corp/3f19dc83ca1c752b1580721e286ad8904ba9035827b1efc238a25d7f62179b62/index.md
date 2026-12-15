@@ -1,6 +1,6 @@
 ---
 title: ​CORE INFLICTION
-description: W:8 L:8 D:0 Bonus ✅ 40%
+description: W:8 L:8 D:0 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ✅ 7 - 3 **Ereboros**
 date: 2026-12-08T09:05:36.000Z
@@ -20,7 +20,7 @@ Project for Permanent Peace
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |
