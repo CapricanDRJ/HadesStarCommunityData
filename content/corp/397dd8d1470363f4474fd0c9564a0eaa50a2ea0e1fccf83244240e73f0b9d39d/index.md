@@ -1,9 +1,9 @@
 ---
 title: ​Extinct Honor
-description: W:8 L:0 D:0 Bonus ✅ 30%
+description: W:9 L:0 D:0 Bonus ✅ 30%
 image: ./favicon.png
-Summary: ✅ 24 - 6 **Star Field**
-date: 2026-12-10T17:59:48.000Z
+Summary: ✅ 21 - 0 **Страж Галактики**
+date: 2026-12-15T18:02:43.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,14 +19,14 @@ date: 2026-12-10T17:59:48.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1306 🔺  (11)|
-| ELO Competitive | 1329 🔺  (12)|
-| Total Matches | 8 |
-| Wins | 8 |
+| ELO Regular | 1313 🔺  (7)|
+| ELO Competitive | 1337 🔺  (7)|
+| Total Matches | 9 |
+| Wins | 9 |
 | Losses | 0 |
 | Draws | 0 |
-| Streak | 8 |
-| Streak Record | 8 |
+| Streak | 9 |
+| Streak Record | 9 |
 | Flagship | 0 |
 
 ---
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796493588,1796044905,1795543266,1795110415,1794646043,1794199664,1793767406,1793075607];
+        let timestamps = [1796925763,1796493588,1796044905,1795543266,1795110415,1794646043,1794199664,1793767406,1793075607];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/15 | 21-0 | [Страж Галактики](https://ws.tsl.rocks/corp/ab4f340d0afdb0896e9ea68431795c811edc1afc130d1e15d53b78abfaf1bace/) |
 | ✅ | 2026/12/10 | 24-6 | [Star Field](https://ws.tsl.rocks/corp/7160932eb85654ce07649c2689bb5b3e5abcbe84175203e4668b2247c11ffb97/) |
 | ✅ | 2026/12/05 | 23-0 | [11th Engineers](https://ws.tsl.rocks/corp/7341e9a33a1baf2162870c795632dcd551d3c624b06456dac041fa049ba67a9a/) |
 | ✅ | 2026/11/29 | 19-0 | [Wolf \- Star](https://ws.tsl.rocks/corp/844f43d1959cce8e1bba67fe4a0ed6530d5b72b4525ad44c013a81bfcf085d69/) |
@@ -151,5 +152,5 @@ Corporation ID: 397dd8d1470363f4474fd0c9564a0eaa50a2ea0e1fccf83244240e73f0b9d39d
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796925588"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797357763"></span>
 </div>

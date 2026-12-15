@@ -1,6 +1,6 @@
 ---
 title: ​lonewolf
-description: W:93 L:27 D:3 Bonus ❌ 48%
+description: W:93 L:27 D:3 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 33 - 1 **Dumpster Fire**
 date: 2026-12-08T15:46:06.000Z
@@ -18,7 +18,7 @@ nks
 <br>
 
 ### [Discord](https://discord.gg/bCDnyHe57T)
-### Whitestar Bonus ❌ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
