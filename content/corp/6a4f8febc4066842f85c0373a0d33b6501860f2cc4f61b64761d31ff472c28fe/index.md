@@ -1,6 +1,6 @@
 ---
 title: ​Quilliance
-description: W:55 L:11 D:0 Bonus ✅ 46%
+description: W:55 L:11 D:0 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ✅ 38 - 4 **BRhue**
 date: 2026-12-08T14:20:59.000Z
@@ -18,7 +18,7 @@ Discord Active • Coop DRS7-10
 <br>
 
 ### [Discord](https://discord.gg/6QQJkJ4)
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |
