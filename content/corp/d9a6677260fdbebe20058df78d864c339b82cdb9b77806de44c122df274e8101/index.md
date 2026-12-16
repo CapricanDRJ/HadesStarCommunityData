@@ -1,6 +1,6 @@
 ---
 title: ​Company W
-description: W:7 L:1 D:0 Bonus ✅ 30%
+description: W:7 L:1 D:0 Bonus ❌ 5%
 image: ./favicon.png
 Summary: ✅ 14 - 2 **Akatsuki**
 date: 2026-12-09T12:57:33.000Z
@@ -15,7 +15,7 @@ date: 2026-12-09T12:57:33.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 30%
+### Whitestar Bonus ❌ 5%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​Akatsuki
-description: W:9 L:3 D:0 Bonus ❌ 32%
+description: W:9 L:3 D:0 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ❌ 2 - 14 **Company W**
 date: 2026-12-09T12:57:33.000Z
@@ -15,7 +15,7 @@ date: 2026-12-09T12:57:33.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 32%
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |

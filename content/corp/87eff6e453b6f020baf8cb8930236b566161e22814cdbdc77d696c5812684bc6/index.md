@@ -1,6 +1,6 @@
 ---
 title: ​Space Pirates
-description: W:29 L:141 D:0 Bonus ✅ 44%
+description: W:29 L:141 D:0 Bonus ❌ 44%
 image: ./favicon.png
 Summary: ❌ 6 - 40 **OPA**
 date: 2026-12-15T13:47:20.000Z
@@ -17,7 +17,7 @@ Discord invite code is https://discord.gg/44nD9yX
 ```
 <br>
 
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ❌ 44%
 
 | Statistic | Value |
 | --- | --- |
