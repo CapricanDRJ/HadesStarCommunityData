@@ -1,9 +1,9 @@
 ---
 title: ​Void Blade
-description: W:2 L:1 D:0 Bonus ✅ 28%
+description: W:2 L:2 D:0 Bonus ✅ 28%
 image: ./favicon.png
-Summary: ✅ 3 - 2 **宇宙聯盟分團**
-date: 2026-12-11T13:41:16.000Z
+Summary: ❌ 2 - 5 **Cosmic Astrolog**
+date: 2026-12-16T16:04:25.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,13 +19,12 @@ date: 2026-12-11T13:41:16.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1211 🔺  (14)|
-| ELO Competitive | 1218 🔺  (14)|
-| Total Matches | 3 |
+| ELO Regular | 1197 🔻  (-15)|
+| ELO Competitive | 1204 🔻  (-14)|
+| Total Matches | 4 |
 | Wins | 2 |
-| Losses | 1 |
+| Losses | 2 |
 | Draws | 0 |
-| Streak | 2 |
 | Streak Record | 2 |
 | Flagship | 0 |
 
@@ -45,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796564476,1796128648,1795673914];
+        let timestamps = [1797005065,1796564476,1796128648,1795673914];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/16 | 2-5 | [Cosmic Astrolog](https://ws.tsl.rocks/corp/c238c03530574fba94433f9889c7dee830e49de41c0174ae36beeacd7c6b1fd2/) |
 | ✅ | 2026/12/11 | 3-2 | [宇宙聯盟分團](https://ws.tsl.rocks/corp/5e799aa429afe1c26044bf43ff4693145b19f195375f6d74ac76b9a15fb433fb/) |
 | ✅ | 2026/12/06 | 3-2 | [维埃星云氮氢钨钽](https://ws.tsl.rocks/corp/4f76f07e3376e9848983a4effbb2deca1f3d4602a1ed8c0346183dc7a589c40a/) |
 | ❌ | 2026/12/01 | 3-11 | [秉元握枢斡化坎离玄墟旌部](https://ws.tsl.rocks/corp/f92ac64755d82856a50cfc4d8c59f8741e2cfeb50a5a2f9cb46e0769d22a1bcf/) |
@@ -146,5 +146,5 @@ Corporation ID: c5fe94d2b0619190543803f19aea2f70714f32e99c3461b55728522afb0090cc
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796996476"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797437065"></span>
 </div>
