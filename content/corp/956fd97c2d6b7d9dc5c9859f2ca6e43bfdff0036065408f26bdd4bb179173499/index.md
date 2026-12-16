@@ -1,6 +1,6 @@
 ---
 title: ​太阳系星盟·白星观测站
-description: W:13 L:6 D:0 Bonus ✅ 34%
+description: W:13 L:6 D:0 Bonus ❌ 7%
 image: ./favicon.png
 Summary: ✅ 5 - 3 **Keltiad**
 date: 2026-12-09T07:32:11.000Z
@@ -15,7 +15,7 @@ date: 2026-12-09T07:32:11.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 34%
+### Whitestar Bonus ❌ 7%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,9 +1,9 @@
 ---
 title: ​Ark Summit
-description: W:44 L:1 D:0 Bonus ❌ 14%
+description: W:45 L:1 D:0 Bonus ✅ 48%
 image: ./favicon.png
-Summary: ❌ 3 - 15 **Likapa**
-date: 2026-12-08T12:10:48.000Z
+Summary: ✅ 28 - 3 **северный шторм**
+date: 2026-12-16T07:03:41.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -18,14 +18,14 @@ duct yourself appropriately, for we are a highly experienced WS Group
 <br>
 
 ### [Discord](https://discord.gg/teAN7k5Mc7)
-### Whitestar Bonus ❌ 14%
+### Whitestar Bonus ✅ 48%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1626 🔻  (-7)|
-| ELO Competitive | 1814 🔻  (-2)|
-| Total Matches | 45 |
-| Wins | 44 |
+| ELO Regular | 1633 🔺  (7)|
+| ELO Competitive | 1833 🔺  (19)|
+| Total Matches | 46 |
+| Wins | 45 |
 | Losses | 1 |
 | Draws | 0 |
 | Streak Record | 44 |
@@ -47,7 +47,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796299848,1795490405,1794736153,1793958140,1793204517,1785824857,1784619218,1782121994,1779699578,1776059419,1773714464,1771299899,1768118969,1765263492,1761633049,1760510413,1759216592,1756809890,1753271246,1752046485,1749619099,1748241961,1747114190,1745819769,1744695566,1743399142,1742125776,1741450873,1740301761,1739144825,1737860140,1737426831,1736994086,1725869901,1722783090,1720949321,1710932164,1709243516,1707530846,1706191314,1704389439,1702640786,1701144078,1699962556,1698736968];
+        let timestamps = [1796972621,1796299848,1795490405,1794736153,1793958140,1793204517,1785824857,1784619218,1782121994,1779699578,1776059419,1773714464,1771299899,1768118969,1765263492,1761633049,1760510413,1759216592,1756809890,1753271246,1752046485,1749619099,1748241961,1747114190,1745819769,1744695566,1743399142,1742125776,1741450873,1740301761,1739144825,1737860140,1737426831,1736994086,1725869901,1722783090,1720949321,1710932164,1709243516,1707530846,1706191314,1704389439,1702640786,1701144078,1699962556,1698736968];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -146,6 +146,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/16 | 28-3 | [северный шторм](https://ws.tsl.rocks/corp/6f96aa1102eb9f74854d6fec810da14ef1d04b0c3ce3e61044affea7ecb920dc/) |
 | ❌ | 2026/12/08 | 3-15 | [Likapa](https://ws.tsl.rocks/corp/430376e86f786afe6d4201e70b5fd09f2cdd41ca6d81ee693737e3361c06a1f4/) |
 | ✅ | 2026/11/29 | 28-0 | [Corp\. Estelar](https://ws.tsl.rocks/corp/aec01be59075af2b2995f74e3e14f47e2b3ce1bd3b74abc78200a1d6330b8a72/) |
 | ✅ | 2026/11/20 | 26-1 | [STAR TERROR CZ](https://ws.tsl.rocks/corp/f9c3b5fe54cb33985284a6fe5351ab51fb691af909a2172570ee549050a93af2/) |
@@ -198,5 +199,5 @@ Corporation ID: 5940b759f3f833f4c6b35733e1f642a64d5589c1c692e34d030383be08e95e02
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796731848"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797404621"></span>
 </div>
