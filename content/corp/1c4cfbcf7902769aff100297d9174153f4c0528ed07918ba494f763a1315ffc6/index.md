@@ -1,6 +1,6 @@
 ---
 title: ​The Allegiant
-description: W:69 L:86 D:3 Bonus ✅ 46%
+description: W:69 L:86 D:3 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ❌ 6 - 29 **Critical Mass**
 date: 2026-12-16T15:39:23.000Z
@@ -19,7 +19,7 @@ Red_Coat_Mafia
 <br>
 
 ### [Discord](https://discord.gg/https://discord.com/invite/MgcvvsKa8q)
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |

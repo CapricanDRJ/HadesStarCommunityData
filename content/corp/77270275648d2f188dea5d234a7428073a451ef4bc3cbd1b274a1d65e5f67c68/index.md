@@ -1,6 +1,6 @@
 ---
 title: ​Final
-description: W:62 L:43 D:1 Bonus ✅ 52%
+description: W:62 L:43 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 24 - 22 **Critical Mass**
 date: 2026-12-09T19:38:06.000Z
@@ -21,7 +21,7 @@ Are you RS6+ & want to join?
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

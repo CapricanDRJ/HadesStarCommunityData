@@ -1,6 +1,6 @@
 ---
 title: ​Crux Cadre
-description: W:85 L:78 D:4 Bonus ✅ 52%
+description: W:85 L:78 D:4 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 11 - 9 **Team Elite**
 date: 2026-12-09T20:08:08.000Z
@@ -18,7 +18,7 @@ e run with us! Say hi on Discord!
 <br>
 
 ### [Discord](https://discord.gg/8ZxKUEuxvy)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
