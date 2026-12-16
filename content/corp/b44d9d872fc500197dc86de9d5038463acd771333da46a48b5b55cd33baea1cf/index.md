@@ -1,6 +1,6 @@
 ---
 title: ​阿尔特拉集团
-description: W:53 L:66 D:7 Bonus ✅ 42%
+description: W:53 L:66 D:7 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ❌ 0 - 7 **九州·养老**
 date: 2026-12-14T23:38:48.000Z
@@ -21,7 +21,7 @@ DON'T DONATE CREDITS TO THE FLAGSHIP!
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |

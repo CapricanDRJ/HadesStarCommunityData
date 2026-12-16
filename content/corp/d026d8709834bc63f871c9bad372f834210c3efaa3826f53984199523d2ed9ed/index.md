@@ -1,6 +1,6 @@
 ---
 title: ​万星联盟
-description: W:145 L:85 D:1 Bonus ✅ 52%
+description: W:145 L:85 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 22 - 8 **TheBasics**
 date: 2026-12-09T02:01:51.000Z
@@ -17,7 +17,7 @@ red>Q群852308177<br><color=yellow>福利不会自动发放，有需要请找团
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

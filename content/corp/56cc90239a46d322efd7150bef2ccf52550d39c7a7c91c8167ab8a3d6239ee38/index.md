@@ -1,6 +1,6 @@
 ---
 title: ​Cosmosia
-description: W:15 L:6 D:0 Bonus ✅ 34%
+description: W:15 L:6 D:0 Bonus ✅ 36%
 image: ./favicon.png
 Summary: ✅ 21 - 3 **Lupus Regnum**
 date: 2026-12-13T12:13:23.000Z
@@ -15,7 +15,7 @@ date: 2026-12-13T12:13:23.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 34%
+### Whitestar Bonus ✅ 36%
 
 | Statistic | Value |
 | --- | --- |

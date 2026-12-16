@@ -1,9 +1,9 @@
 ---
 title: ​+SATELLITE•卫星联+
-description: W:12 L:18 D:4 Bonus ❌ 7%
+description: W:12 L:19 D:4 Bonus ❌ 7%
 image: ./favicon.png
-Summary: ❌ 0 - 4 **ParalleL**
-date: 2026-11-15T00:34:48.000Z
+Summary: ❌ 0 - 7 **仙女座星雲**
+date: 2026-12-16T03:15:55.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-11-15T00:34:48.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1169 🔻  (-19)|
-| ELO Competitive | 1221 🔻  (-11)|
-| Total Matches | 34 |
+| ELO Regular | 1167 🔻  (-1)|
+| ELO Competitive | 1220 🔻  (0)|
+| Total Matches | 35 |
 | Wins | 12 |
-| Losses | 18 |
+| Losses | 19 |
 | Draws | 4 |
 | Streak Record | 5 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1794270888,1793123055,1792379662,1791614476,1791174714,1790141233,1788867363,1787997644,1787541275,1786098992,1785346758,1784811790,1784700036,1784012025,1783579116,1783144392,1781083657,1780034293,1754295598,1753767354,1753321132,1752852033,1752378227,1751822622,1751382119,1750887536,1750366641,1749931631,1749490790,1749048768,1748590814,1748143386,1747594083,1747147243];
+        let timestamps = [1796958955,1794270888,1793123055,1792379662,1791614476,1791174714,1790141233,1788867363,1787997644,1787541275,1786098992,1785346758,1784811790,1784700036,1784012025,1783579116,1783144392,1781083657,1780034293,1754295598,1753767354,1753321132,1752852033,1752378227,1751822622,1751382119,1750887536,1750366641,1749931631,1749490790,1749048768,1748590814,1748143386,1747594083,1747147243];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -133,7 +133,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 | Opponent | Wins | Losses | Draws | Total Matches |
 | --- | --- | --- | --- | --- |
-| [仙女座星雲](https://ws.tsl.rocks/corp/e8532ebca58cb402f027fdb3db24507799f38a7123ef124fae8ab7591dac77bd/) | 0 | 3 | 0 | 3 |
+| [仙女座星雲](https://ws.tsl.rocks/corp/e8532ebca58cb402f027fdb3db24507799f38a7123ef124fae8ab7591dac77bd/) | 0 | 4 | 0 | 4 |
 | [星光舰队](https://ws.tsl.rocks/corp/e48d364ccf6d36f1f00db66d6bbae7b5d5aee09d90aeee03264b3a6cede3252c/) | 1 | 0 | 1 | 2 |
 | [Salmon\_Imperium](https://ws.tsl.rocks/corp/b5faa201fbeb2e298123635203c4f54acf0f85cf9e9b60a05d5fd6e7227e0d18/) | 1 | 1 | 0 | 2 |
 
@@ -142,6 +142,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/16 | 0-7 | [仙女座星雲](https://ws.tsl.rocks/corp/e8532ebca58cb402f027fdb3db24507799f38a7123ef124fae8ab7591dac77bd/) |
 | ❌ | 2026/11/15 | 0-4 | [ParalleL](https://ws.tsl.rocks/corp/b0d15e4f5192e204134729b5923bfc506025455da73f5f107bddc44e5d673b22/) |
 | ↔️ | 2026/11/01 | 0-0 | [Grater U](https://ws.tsl.rocks/corp/0e4162ae372602616761a4d3d17986722b9cc8c4371f9ddeadb3d0d37aace4fa/) |
 | ❌ | 2026/10/24 | 0-18 | [仙女座星雲](https://ws.tsl.rocks/corp/e8532ebca58cb402f027fdb3db24507799f38a7123ef124fae8ab7591dac77bd/) |
@@ -183,5 +184,5 @@ Corporation ID: 0435e7afc53ca549df7205484bd692be15c4e4773b36a0cdebae12a40149efc9
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1794702888"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797390955"></span>
 </div>
