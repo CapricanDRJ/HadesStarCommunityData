@@ -1,9 +1,9 @@
 ---
 title: ​Dadsw/Daughterz
-description: W:4 L:5 D:0 Bonus ❌ 6%
+description: W:4 L:6 D:0 Bonus ❌ 6%
 image: ./favicon.png
-Summary: ❌ 3 - 6 **Highlife**
-date: 2026-01-04T10:18:47.000Z
+Summary: ❌ 2 - 23 **TheBasics**
+date: 2026-12-16T05:58:37.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ This is a team building exercise
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1190 🔻  (-22)|
-| ELO Competitive | 1212 🔻  (-10)|
-| Total Matches | 9 |
+| ELO Regular | 1184 🔻  (-6)|
+| ELO Competitive | 1212 🔻  (0)|
+| Total Matches | 10 |
 | Wins | 4 |
-| Losses | 5 |
+| Losses | 6 |
 | Draws | 0 |
 | Streak Record | 3 |
 | Flagship | 4 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1767089927,1760742064,1758947688,1753507125,1747415584,1714163126,1713514763,1712951968,1702110618];
+        let timestamps = [1796968717,1767089927,1760742064,1758947688,1753507125,1747415584,1714163126,1713514763,1712951968,1702110618];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/16 | 2-23 | [TheBasics](https://ws.tsl.rocks/corp/8c9069f3ec3e766d51d76851b0d21a0fb065a026e597cfebc7d8cc8cbf2b998f/) |
 | ❌ | 2026/01/04 | 3-6 | [Highlife](https://ws.tsl.rocks/corp/e667e116808de19118853c1729815a3431a83531f951514ab8aa77a345cc8e40/) |
 | ✅ | 2025/10/22 | 3-0 | [沐星楼](https://ws.tsl.rocks/corp/8dc700398a6a7fa7f9903b0ddea4181ff7eb16833cc774d5a1441f81cfcd3538/) |
 | ✅ | 2025/10/02 | 6-0 | [●Black•Sails●](https://ws.tsl.rocks/corp/fe048ff17e9dd095f7071da69d7f3933dd7a9cd3d7168cc2add063c0ff686d31/) |
@@ -151,5 +152,5 @@ Corporation ID: bb8c5e4620815c4e35eb2575adf4bf75ba6f74ed21f402e5dfebf3ea0d127229
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1767521927"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797400717"></span>
 </div>

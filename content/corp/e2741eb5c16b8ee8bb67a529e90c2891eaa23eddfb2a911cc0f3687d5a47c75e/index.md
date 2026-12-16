@@ -1,6 +1,6 @@
 ---
 title: ​Blood Hounds
-description: W:230 L:70 D:3 Bonus ✅ 56%
+description: W:230 L:70 D:3 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ❌ 6 - 15 **ДИВЕРСАНТЫ**
 date: 2026-12-09T16:57:53.000Z
@@ -16,7 +16,7 @@ No camping. Discord mandatory for ws
 <br>
 
 ### [Discord](https://discord.gg/https://discord.com/invite/jMqZD8XskE)
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |
