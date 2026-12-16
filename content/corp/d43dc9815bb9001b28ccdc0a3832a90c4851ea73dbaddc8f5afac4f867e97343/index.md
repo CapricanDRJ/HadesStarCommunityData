@@ -1,6 +1,6 @@
 ---
 title: ​-time-
-description: W:0 L:1 D:0 Bonus ❌ 
+description: W:0 L:1 D:0 Bonus ❌ 1%
 image: ./favicon.png
 Summary: ❌ 0 - 4 **九州·白星**
 date: 2026-08-02T13:35:12.000Z
@@ -15,7 +15,7 @@ date: 2026-08-02T13:35:12.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 1%
 
 | Statistic | Value |
 | --- | --- |

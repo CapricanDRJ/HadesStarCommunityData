@@ -1,6 +1,6 @@
 ---
 title: ​LightsOnTheVoid
-description: W:3 L:0 D:0 Bonus ✅ 
+description: W:3 L:0 D:0 Bonus ✅ 28%
 image: ./favicon.png
 Summary: ✅ 9 - 0 **太空的猫**
 date: 2026-12-12T08:08:05.000Z
@@ -15,7 +15,7 @@ date: 2026-12-12T08:08:05.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 
+### Whitestar Bonus ✅ 28%
 
 | Statistic | Value |
 | --- | --- |

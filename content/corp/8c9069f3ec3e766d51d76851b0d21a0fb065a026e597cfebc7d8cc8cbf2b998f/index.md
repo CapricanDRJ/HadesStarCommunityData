@@ -1,6 +1,6 @@
 ---
 title: ​TheBasics
-description: W:168 L:165 D:4 Bonus ✅ 54%
+description: W:168 L:165 D:4 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ❌ 8 - 22 **万星联盟**
 date: 2026-12-09T02:01:51.000Z
@@ -16,7 +16,7 @@ Just log in and play once per day.
 <br>
 
 ### [Discord](https://discord.gg/pTS382n7ZR)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

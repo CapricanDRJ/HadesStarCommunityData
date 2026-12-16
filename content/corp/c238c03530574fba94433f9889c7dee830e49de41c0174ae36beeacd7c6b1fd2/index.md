@@ -1,6 +1,6 @@
 ---
 title: ​Cosmic Astrolog
-description: W:2 L:1 D:1 Bonus ❌ 
+description: W:2 L:1 D:1 Bonus ❌ 4%
 image: ./favicon.png
 Summary: ❌ 3 - 17 **Deathwatch**
 date: 2026-12-09T16:07:49.000Z
@@ -15,7 +15,7 @@ date: 2026-12-09T16:07:49.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 4%
 
 | Statistic | Value |
 | --- | --- |

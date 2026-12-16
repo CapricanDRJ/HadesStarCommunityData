@@ -1,6 +1,6 @@
 ---
 title: ​何为真理
-description: W:37 L:31 D:3 Bonus ✅ 38%
+description: W:37 L:31 D:3 Bonus ✅ 40%
 image: ./favicon.png
 Summary: ✅ 9 - 0 **Страж Галактики**
 date: 2026-12-10T05:36:55.000Z
@@ -15,7 +15,7 @@ date: 2026-12-10T05:36:55.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 38%
+### Whitestar Bonus ✅ 40%
 
 | Statistic | Value |
 | --- | --- |

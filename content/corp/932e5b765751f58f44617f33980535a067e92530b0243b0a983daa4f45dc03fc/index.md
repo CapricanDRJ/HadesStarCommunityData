@@ -1,6 +1,6 @@
 ---
 title: ​无人深空
-description: W:30 L:19 D:2 Bonus ❌ 9%
+description: W:30 L:19 D:2 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ❌ 1 - 3 **何为真理**
 date: 2026-12-09T11:47:28.000Z
@@ -15,7 +15,7 @@ date: 2026-12-09T11:47:28.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 9%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |

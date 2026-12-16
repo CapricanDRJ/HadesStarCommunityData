@@ -1,6 +1,6 @@
 ---
 title: ​General
-description: W:20 L:71 D:2 Bonus ❌ 
+description: W:20 L:71 D:2 Bonus ❌ 9%
 image: ./favicon.png
 Summary: ❌ 0 - 18 **BRASIL ACADEMY**
 date: 2026-12-13T02:42:42.000Z
@@ -15,7 +15,7 @@ date: 2026-12-13T02:42:42.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 9%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​Dark Monarchs
-description: W:43 L:39 D:1 Bonus ❌ 10%
+description: W:43 L:39 D:1 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ❌ 2 - 31 **Warriorlords**
 date: 2026-12-14T18:50:55.000Z
@@ -15,7 +15,7 @@ date: 2026-12-14T18:50:55.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 10%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |

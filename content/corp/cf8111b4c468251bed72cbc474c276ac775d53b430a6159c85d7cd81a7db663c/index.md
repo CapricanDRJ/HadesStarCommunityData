@@ -1,6 +1,6 @@
 ---
 title: ​Vitare Corp
-description: W:1 L:3 D:1 Bonus ✅ 
+description: W:1 L:3 D:1 Bonus ✅ 26%
 image: ./favicon.png
 Summary: ✅ 2 - 0 **RELAX CZ/SK 2**
 date: 2026-12-15T15:50:44.000Z
@@ -15,7 +15,7 @@ date: 2026-12-15T15:50:44.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 
+### Whitestar Bonus ✅ 26%
 
 | Statistic | Value |
 | --- | --- |

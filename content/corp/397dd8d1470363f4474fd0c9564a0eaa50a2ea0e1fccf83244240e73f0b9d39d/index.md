@@ -1,6 +1,6 @@
 ---
 title: ​Extinct Honor
-description: W:9 L:0 D:0 Bonus ✅ 30%
+description: W:9 L:0 D:0 Bonus ✅ 32%
 image: ./favicon.png
 Summary: ✅ 21 - 0 **Страж Галактики**
 date: 2026-12-15T18:02:43.000Z
@@ -15,7 +15,7 @@ date: 2026-12-15T18:02:43.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 30%
+### Whitestar Bonus ✅ 32%
 
 | Statistic | Value |
 | --- | --- |

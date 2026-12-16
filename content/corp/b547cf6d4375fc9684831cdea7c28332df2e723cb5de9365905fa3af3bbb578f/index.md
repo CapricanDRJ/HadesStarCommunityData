@@ -1,6 +1,6 @@
 ---
 title: ​Terransubempire
-description: W:3 L:0 D:0 Bonus ✅ 
+description: W:3 L:0 D:0 Bonus ✅ 26%
 image: ./favicon.png
 Summary: ✅ 27 - 3 **Spacekill**
 date: 2026-12-15T14:52:26.000Z
@@ -15,7 +15,7 @@ date: 2026-12-15T14:52:26.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 
+### Whitestar Bonus ✅ 26%
 
 | Statistic | Value |
 | --- | --- |

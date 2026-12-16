@@ -1,6 +1,6 @@
 ---
 title: ​契约-璃月
-description: W:66 L:30 D:2 Bonus ✅ 44%
+description: W:66 L:30 D:2 Bonus ✅ 46%
 image: ./favicon.png
 Summary: ✅ 30 - 3 **111**
 date: 2026-12-12T09:47:53.000Z
@@ -15,7 +15,7 @@ date: 2026-12-12T09:47:53.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ✅ 46%
 
 | Statistic | Value |
 | --- | --- |

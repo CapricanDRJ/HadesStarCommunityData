@@ -1,9 +1,9 @@
 ---
 title: ​CORE INFLICTION
-description: W:9 L:8 D:0 Bonus ✅ 40%
+description: W:10 L:8 D:0 Bonus ✅ 42%
 image: ./favicon.png
-Summary: ✅ 12 - 0 **维埃星云氮氢钨钽**
-date: 2026-12-15T12:22:12.000Z
+Summary: ✅ 6 - 0 **红日初升，其道大光**
+date: 2026-12-15T21:58:59.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -20,18 +20,18 @@ Project for Permanent Peace
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ✅ 42%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1249 🔺  (11)|
-| ELO Competitive | 1271 🔺  (15)|
-| Total Matches | 17 |
-| Wins | 9 |
+| ELO Regular | 1256 🔺  (7)|
+| ELO Competitive | 1280 🔺  (23)|
+| Total Matches | 18 |
+| Wins | 10 |
 | Losses | 8 |
 | Draws | 0 |
-| Streak | 5 |
-| Streak Record | 5 |
+| Streak | 6 |
+| Streak Record | 6 |
 | Flagship | 6 |
 
 ---
@@ -50,7 +50,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796905332,1796288736,1796288436,1795696438,1795682022,1795085781,1794477238,1793889602,1793230666,1792667425,1792053504,1791437389,1790835086,1790162771,1789715166,1789225498,1701919177];
+        let timestamps = [1796939939,1796905332,1796288736,1796288436,1795696438,1795682022,1795085781,1794477238,1793889602,1793230666,1792667425,1792053504,1791437389,1790835086,1790162771,1789715166,1789225498,1701919177];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -146,6 +146,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/15 | 6-0 | [红日初升，其道大光](https://ws.tsl.rocks/corp/1be1009eb158cf7402aa36511acaab9c9400d087f4d4ee443f768ccb6b163921/) |
 | ✅ | 2026/12/15 | 12-0 | [维埃星云氮氢钨钽](https://ws.tsl.rocks/corp/4f76f07e3376e9848983a4effbb2deca1f3d4602a1ed8c0346183dc7a589c40a/) |
 | ✅ | 2026/12/08 | 7-3 | [Ereboros](https://ws.tsl.rocks/corp/659c9483e8d58c64c3232eaad0b4f15ed93734dd2bef77a111251a4360163e55/) |
 | ✅ | 2026/12/08 | 4-0 | [永恒之梦](https://ws.tsl.rocks/corp/51524c100011292acfff96dc47f5b506950922c6e467b1586d5c571cc281fd4d/) |
@@ -170,5 +171,5 @@ Corporation ID: 3f19dc83ca1c752b1580721e286ad8904ba9035827b1efc238a25d7f62179b62
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797337332"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797371939"></span>
 </div>

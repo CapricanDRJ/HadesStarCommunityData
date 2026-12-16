@@ -1,6 +1,6 @@
 ---
 title: ​萌新集团
-description: W:9 L:8 D:1 Bonus ❌ 
+description: W:9 L:8 D:1 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ❌ 0 - 8 **QVX**
 date: 2025-05-07T01:03:14.000Z
@@ -15,7 +15,7 @@ date: 2025-05-07T01:03:14.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |

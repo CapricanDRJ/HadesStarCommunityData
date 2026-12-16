@@ -1,6 +1,6 @@
 ---
 title: ​Солнечные Ветры
-description: W:6 L:2 D:2 Bonus ✅ 
+description: W:6 L:2 D:2 Bonus ✅ 32%
 image: ./favicon.png
 Summary: ❌ 0 - 9 **death squadron**
 date: 2026-12-13T11:43:21.000Z
@@ -15,7 +15,7 @@ date: 2026-12-13T11:43:21.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 
+### Whitestar Bonus ✅ 32%
 
 | Statistic | Value |
 | --- | --- |

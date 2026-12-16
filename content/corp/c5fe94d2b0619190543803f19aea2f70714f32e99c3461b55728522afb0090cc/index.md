@@ -1,6 +1,6 @@
 ---
 title: ​Void Blade
-description: W:2 L:1 D:0 Bonus ✅ 
+description: W:2 L:1 D:0 Bonus ✅ 28%
 image: ./favicon.png
 Summary: ✅ 3 - 2 **宇宙聯盟分團**
 date: 2026-12-11T13:41:16.000Z
@@ -15,7 +15,7 @@ date: 2026-12-11T13:41:16.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 
+### Whitestar Bonus ✅ 28%
 
 | Statistic | Value |
 | --- | --- |

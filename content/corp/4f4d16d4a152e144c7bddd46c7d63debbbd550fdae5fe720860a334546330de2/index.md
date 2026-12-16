@@ -1,6 +1,6 @@
 ---
 title: ​Gold Star
-description: W:16 L:35 D:3 Bonus ✅ 36%
+description: W:16 L:35 D:3 Bonus ❌ 8%
 image: ./favicon.png
 Summary: ✅ 7 - 2 **Death Flight**
 date: 2026-12-08T23:21:41.000Z
@@ -15,7 +15,7 @@ Ruling the universe is our simple goal.
 ```
 <br>
 
-### Whitestar Bonus ✅ 36%
+### Whitestar Bonus ❌ 8%
 
 | Statistic | Value |
 | --- | --- |

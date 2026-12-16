@@ -1,6 +1,6 @@
 ---
 title: ​RELAX CZ/SK 2
-description: W:0 L:1 D:0 Bonus ❌ 
+description: W:0 L:1 D:0 Bonus ❌ 0%
 image: ./favicon.png
 Summary: ❌ 0 - 2 **Vitare Corp**
 date: 2026-12-15T15:50:44.000Z
@@ -15,7 +15,7 @@ date: 2026-12-15T15:50:44.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 0%
 
 | Statistic | Value |
 | --- | --- |
