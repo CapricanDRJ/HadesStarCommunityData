@@ -1,6 +1,6 @@
 ---
 title: ​太阳系星盟
-description: W:12 L:10 D:2 Bonus ✅ 34%
+description: W:12 L:10 D:2 Bonus ❌ 7%
 image: ./favicon.png
 Summary: ❌ 2 - 11 **The Imperium**
 date: 2026-12-13T13:48:31.000Z
@@ -15,7 +15,7 @@ date: 2026-12-13T13:48:31.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 34%
+### Whitestar Bonus ❌ 7%
 
 | Statistic | Value |
 | --- | --- |
