@@ -1,6 +1,6 @@
 ---
 title: ​何为真理
-description: W:37 L:33 D:3 Bonus ✅ 40%
+description: W:37 L:33 D:3 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ❌ 3 - 12 **Deathwatch**
 date: 2026-12-16T12:04:03.000Z
@@ -15,7 +15,7 @@ date: 2026-12-16T12:04:03.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |

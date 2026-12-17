@@ -1,6 +1,6 @@
 ---
 title: ​Russian Style
-description: W:42 L:36 D:1 Bonus ✅ 38%
+description: W:42 L:36 D:1 Bonus ❌ 9%
 image: ./favicon.png
 Summary: ✅ 4 - 0 **Ark**
 date: 2026-12-10T04:53:03.000Z
@@ -16,7 +16,7 @@ date: 2026-12-10T04:53:03.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 38%
+### Whitestar Bonus ❌ 9%
 
 | Statistic | Value |
 | --- | --- |
