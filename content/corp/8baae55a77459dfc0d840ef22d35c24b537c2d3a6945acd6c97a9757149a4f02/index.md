@@ -1,9 +1,9 @@
 ---
 title: ​Space Potatoes
-description: W:33 L:3 D:0 Bonus ❌ 10%
+description: W:34 L:3 D:0 Bonus ✅ 40%
 image: ./favicon.png
-Summary: ✅ 26 - 4 **✨ℛedstar Order«**
-date: 2026-12-02T21:56:19.000Z
+Summary: ✅ 31 - 7 **Новый Мир**
+date: 2026-12-17T14:51:20.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,17 +15,17 @@ date: 2026-12-02T21:56:19.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 10%
+### Whitestar Bonus ✅ 40%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1504 🔺  (2)|
-| ELO Competitive | 1667 🔺  (3)|
-| Total Matches | 36 |
-| Wins | 33 |
+| ELO Regular | 1509 🔺  (4)|
+| ELO Competitive | 1676 🔺  (9)|
+| Total Matches | 37 |
+| Wins | 34 |
 | Losses | 3 |
 | Draws | 0 |
-| Streak | 11 |
+| Streak | 12 |
 | Streak Record | 14 |
 | Flagship | 0 |
 
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795816579,1794874026,1794170232,1793224957,1792435923,1791702945,1790923407,1790007462,1789303618,1788380039,1787779532,1787343287,1786572338,1785868720,1785102299,1784497847,1783717013,1783032042,1781871703,1781219755,1780746880,1780015670,1779398811,1778784693,1778211147,1777588362,1776818615,1776194918,1775674559,1774894016,1774297028,1773781164,1773078441,1772502847,1772070497,1771534545];
+        let timestamps = [1797087080,1795816579,1794874026,1794170232,1793224957,1792435923,1791702945,1790923407,1790007462,1789303618,1788380039,1787779532,1787343287,1786572338,1785868720,1785102299,1784497847,1783717013,1783032042,1781871703,1781219755,1780746880,1780015670,1779398811,1778784693,1778211147,1777588362,1776818615,1776194918,1775674559,1774894016,1774297028,1773781164,1773078441,1772502847,1772070497,1771534545];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -142,6 +142,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/17 | 31-7 | [Новый Мир](https://ws.tsl.rocks/corp/5563c95f687e98cc5e151634915ffa5e0f4bb39709901c5acc52e34094f19409/) |
 | ✅ | 2026/12/02 | 26-4 | [✨ℛedstar Order«](https://ws.tsl.rocks/corp/01220718f2aba52af83767c0d2e500ff584ec88cd06a8fa451841a5576937e8d/) |
 | ✅ | 2026/11/22 | 34-3 | [ༀᅗBAR ESTELARᅗༀ](https://ws.tsl.rocks/corp/874716e0cba92e65a541f6751246b0fa1d503d7ee2b00dcde1ab424af30190be/) |
 | ✅ | 2026/11/13 | 22-6 | [Empire of Hades](https://ws.tsl.rocks/corp/5772c612f584faa0a1fcb0a9a96f08ee4ebba1f4cc1105d95634c651bddf54bf/) |
@@ -185,5 +186,5 @@ Corporation ID: 8baae55a77459dfc0d840ef22d35c24b537c2d3a6945acd6c97a9757149a4f02
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796248579"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797519080"></span>
 </div>

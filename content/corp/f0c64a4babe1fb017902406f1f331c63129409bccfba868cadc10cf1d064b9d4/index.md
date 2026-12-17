@@ -1,6 +1,6 @@
 ---
 title: ​AFronteiraFinal
-description: W:51 L:18 D:1 Bonus ❌ 11%
+description: W:51 L:18 D:1 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ❌ 9 - 14 **Internationals**
 date: 2026-11-23T11:44:40.000Z
@@ -18,7 +18,7 @@ a em dia. Temos grupo de Discord.
 <br>
 
 ### [Discord](https://discord.gg/zM5ABcAR6s)
-### Whitestar Bonus ❌ 11%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |
