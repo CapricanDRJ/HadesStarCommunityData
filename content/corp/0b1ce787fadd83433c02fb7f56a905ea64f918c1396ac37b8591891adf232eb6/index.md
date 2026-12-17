@@ -1,6 +1,6 @@
 ---
 title: ​Kelebra
-description: W:81 L:74 D:2 Bonus ✅ 48%
+description: W:81 L:74 D:2 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 34 - 0 **VoidRunners**
 date: 2026-12-10T00:03:24.000Z
@@ -17,7 +17,7 @@ date: 2026-12-10T00:03:24.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

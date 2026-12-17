@@ -1,6 +1,6 @@
 ---
 title: ​Bow Down
-description: W:10 L:14 D:0 Bonus ❌ 
+description: W:10 L:14 D:0 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ❌ 0 - 26 **华夏舰队**
 date: 2025-10-06T12:14:23.000Z
@@ -15,7 +15,7 @@ date: 2025-10-06T12:14:23.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |
