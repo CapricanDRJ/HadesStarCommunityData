@@ -1,6 +1,6 @@
 ---
 title: ​Swarm-Tech Corp
-description: W:0 L:2 D:0 Bonus ❌ 
+description: W:0 L:2 D:0 Bonus ❌ 2%
 image: ./favicon.png
 Summary: ❌ 0 - 28 **Tuatha De Danan**
 date: 2026-11-29T18:11:07.000Z
@@ -15,7 +15,7 @@ date: 2026-11-29T18:11:07.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 2%
 
 | Statistic | Value |
 | --- | --- |

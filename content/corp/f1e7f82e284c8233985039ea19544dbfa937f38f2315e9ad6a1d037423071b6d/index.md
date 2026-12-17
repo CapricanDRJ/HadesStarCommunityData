@@ -1,6 +1,6 @@
 ---
 title: ​RUFORS
-description: W:67 L:23 D:1 Bonus ✅ 44%
+description: W:67 L:23 D:1 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ✅ 13 - 12 **северный шторм**
 date: 2026-12-10T11:44:15.000Z
@@ -16,7 +16,7 @@ date: 2026-12-10T11:44:15.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |
