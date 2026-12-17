@@ -1,6 +1,6 @@
 ---
 title: ​Corp. Luminá
-description: W:48 L:29 D:0 Bonus ❌ 10%
+description: W:48 L:29 D:0 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ❌ 0 - 29 **契约\-璃月**
 date: 2026-11-29T04:10:08.000Z
@@ -17,7 +17,7 @@ Bɪᴇɴᴠᴇɴɪᴅᴏs 👾ᴄᴏʀᴘᴏʀᴀᴄɪᴏɴ ᴇɴ Cʀᴇᴄɪᴍ
 ```
 <br>
 
-### Whitestar Bonus ❌ 10%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |

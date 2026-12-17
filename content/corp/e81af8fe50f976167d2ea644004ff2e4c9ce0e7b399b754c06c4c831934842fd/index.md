@@ -1,9 +1,9 @@
 ---
 title: ​SPACING GUILD
-description: W:12 L:8 D:1 Bonus ❌ 7%
+description: W:12 L:9 D:1 Bonus ❌ 7%
 image: ./favicon.png
-Summary: ✅ 16 - 0 **Avantgarde**
-date: 2026-11-11T16:07:51.000Z
+Summary: ❌ 3 - 7 **Cerulean Galaxy**
+date: 2026-12-17T21:27:00.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-11-11T16:07:51.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1227 🔺  (1)|
-| ELO Competitive | 1282 🔺  (5)|
-| Total Matches | 21 |
+| ELO Regular | 1210 🔻  (-17)|
+| ELO Competitive | 1265 🔻  (-16)|
+| Total Matches | 22 |
 | Wins | 12 |
-| Losses | 8 |
+| Losses | 9 |
 | Draws | 1 |
 | Streak Record | 5 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1793981271,1791045681,1789797779,1787430155,1785586893,1778940920,1775927532,1774705021,1773502952,1772217707,1757083607,1754696754,1752413610,1751833444,1751047689,1749213426,1747409574,1745591059,1744474754,1742226751,1741290100];
+        let timestamps = [1797110820,1793981271,1791045681,1789797779,1787430155,1785586893,1778940920,1775927532,1774705021,1773502952,1772217707,1757083607,1754696754,1752413610,1751833444,1751047689,1749213426,1747409574,1745591059,1744474754,1742226751,1741290100];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/17 | 3-7 | [Cerulean Galaxy](https://ws.tsl.rocks/corp/98c9053a60d3bc0613bf07b80ddef20dc769971ff9a51f1a9b47741744c915aa/) |
 | ✅ | 2026/11/11 | 16-0 | [Avantgarde](https://ws.tsl.rocks/corp/5003271bb02761b202cd42865c9bde5fd2dad83ae1bb96b920c606b282744046/) |
 | ❌ | 2026/10/08 | 5-6 | [Spacekill](https://ws.tsl.rocks/corp/a27767cf8d4e8b2930810afa2fce8a73f0d2d633033a0302f931b7fdde31f780/) |
 | ✅ | 2026/09/24 | 16-0 | [Lololol](https://ws.tsl.rocks/corp/38d38bd656b1fe9bad738f05bbe6779f5bd57bf4420e737a65292da9da037531/) |
@@ -163,5 +164,5 @@ Corporation ID: e81af8fe50f976167d2ea644004ff2e4c9ce0e7b399b754c06c4c831934842fd
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1794413271"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797542820"></span>
 </div>

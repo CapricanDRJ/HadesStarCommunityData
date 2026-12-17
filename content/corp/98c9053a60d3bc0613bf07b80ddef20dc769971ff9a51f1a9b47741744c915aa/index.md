@@ -1,9 +1,9 @@
 ---
 title: ​Cerulean Galaxy
-description: W:6 L:9 D:1 Bonus ❌ 6%
+description: W:7 L:9 D:1 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ✅ 11 - 3 **Вселенские 40%**
-date: 2026-12-05T02:55:10.000Z
+Summary: ✅ 7 - 3 **SPACING GUILD**
+date: 2026-12-17T21:27:00.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,16 +15,17 @@ date: 2026-12-05T02:55:10.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 6%
+### Whitestar Bonus ✅ 32%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1180 🔺  (12)|
-| ELO Competitive | 1250 🔺  (19)|
-| Total Matches | 16 |
-| Wins | 6 |
+| ELO Regular | 1197 🔺  (17)|
+| ELO Competitive | 1267 🔺  (16)|
+| Total Matches | 17 |
+| Wins | 7 |
 | Losses | 9 |
 | Draws | 1 |
+| Streak | 2 |
 | Streak Record | 2 |
 | Flagship | 0 |
 
@@ -44,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796007310,1795448352,1794184049,1792950163,1792263193,1791648272,1790718531,1789861880,1789374825,1788809687,1788311544,1787878377,1787439728,1786920878,1786294730,1785781596];
+        let timestamps = [1797110820,1796007310,1795448352,1794184049,1792950163,1792263193,1791648272,1790718531,1789861880,1789374825,1788809687,1788311544,1787878377,1787439728,1786920878,1786294730,1785781596];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/17 | 7-3 | [SPACING GUILD](https://ws.tsl.rocks/corp/e81af8fe50f976167d2ea644004ff2e4c9ce0e7b399b754c06c4c831934842fd/) |
 | ✅ | 2026/12/05 | 11-3 | [Вселенские 40%](https://ws.tsl.rocks/corp/963d73346ebb929607f54404f481ac2273b4f483915b93144d0757b066a1fd99/) |
 | ❌ | 2026/11/28 | 0-29 | [Terransubempire](https://ws.tsl.rocks/corp/b547cf6d4375fc9684831cdea7c28332df2e723cb5de9365905fa3af3bbb578f/) |
 | ❌ | 2026/11/14 | 3-5 | [STAR TERROR CZ](https://ws.tsl.rocks/corp/f9c3b5fe54cb33985284a6fe5351ab51fb691af909a2172570ee549050a93af2/) |
@@ -158,5 +160,5 @@ Corporation ID: 98c9053a60d3bc0613bf07b80ddef20dc769971ff9a51f1a9b47741744c915aa
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796439310"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797542820"></span>
 </div>
