@@ -1,6 +1,6 @@
 ---
 title: ​落魄山
-description: W:22 L:119 D:3 Bonus ✅ 42%
+description: W:22 L:119 D:3 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ✅ 6 - 3 **繁星一夢**
 date: 2026-12-10T17:59:48.000Z
@@ -15,7 +15,7 @@ date: 2026-12-10T17:59:48.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |
