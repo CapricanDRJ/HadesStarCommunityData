@@ -1,9 +1,9 @@
 ---
 title: ​The Bois
-description: W:6 L:8 D:1 Bonus ✅ 30%
+description: W:7 L:8 D:1 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ✅ 1 - 0 **休闲、红、蓝、白养老集团。**
-date: 2026-12-12T13:19:07.000Z
+Summary: ✅ 2 - 0 **超新星联盟**
+date: 2026-12-18T02:12:01.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,16 +15,18 @@ date: 2026-12-12T13:19:07.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 30%
+### Whitestar Bonus ✅ 32%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1185 🔺  (19)|
-| ELO Competitive | 1205 🔺  (21)|
-| Total Matches | 15 |
-| Wins | 6 |
+| ELO Regular | 1195 🔺  (10)|
+| ELO Competitive | 1217 🔺  (12)|
+| Total Matches | 16 |
+| Wins | 7 |
 | Losses | 8 |
 | Draws | 1 |
+| Streak | 2 |
+| Streak Record | 2 |
 | Flagship | 0 |
 
 ---
@@ -43,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796649547,1794606582,1794126665,1793590346,1793067197,1792634920,1792108168,1791574734,1791024048,1790583648,1790108944,1789647882,1789199057,1787237236,1786795564];
+        let timestamps = [1797127921,1796649547,1794606582,1794126665,1793590346,1793067197,1792634920,1792108168,1791574734,1791024048,1790583648,1790108944,1789647882,1789199057,1787237236,1786795564];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -139,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/18 | 2-0 | [超新星联盟](https://ws.tsl.rocks/corp/c3667794c88fd0a09f565dc3b4fed5325f131a616d01d0f6890755b44997d0a1/) |
 | ✅ | 2026/12/12 | 1-0 | [休闲、红、蓝、白养老集团。](https://ws.tsl.rocks/corp/fac6071b530004bf66357eb56cba721111e0a2ef159c0ff32e5ec2eea6574946/) |
 | ❌ | 2026/11/18 | 0-4 | [Sunat\.](https://ws.tsl.rocks/corp/b5e4c85c4fa82637c82ad54be6551a9383eaeb40c8df386d51de2b7fafd6a562/) |
 | ❌ | 2026/11/13 | 3-6 | [太阳系星盟](https://ws.tsl.rocks/corp/95985d5638e8398d249c8e1660b53ccf4b8c3227e16e61b8e0ee78a867db650d/) |
@@ -161,5 +164,5 @@ Corporation ID: 0e4a30107f5a253c35411aa274c6f45c78581583acbbd77218ed1779008b71f8
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797081547"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797559921"></span>
 </div>

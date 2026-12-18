@@ -1,9 +1,9 @@
 ---
 title: ​超新星联盟
-description: W:7 L:20 D:5 Bonus ❌ 6%
+description: W:7 L:21 D:5 Bonus ❌ 6%
 image: ./favicon.png
-Summary: ❌ 1 - 13 **甜甜圈**
-date: 2026-10-15T10:28:58.000Z
+Summary: ❌ 0 - 2 **The Bois**
+date: 2026-12-18T02:12:01.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -21,11 +21,11 @@ date: 2026-10-15T10:28:58.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1067 🔻  (-9)|
-| ELO Competitive | 1134 🔻  (-10)|
-| Total Matches | 32 |
+| ELO Regular | 1057 🔻  (-10)|
+| ELO Competitive | 1122 🔻  (-12)|
+| Total Matches | 33 |
 | Wins | 7 |
-| Losses | 20 |
+| Losses | 21 |
 | Draws | 5 |
 | Streak Record | 3 |
 | Flagship | 4 |
@@ -46,7 +46,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1791628138,1791174714,1789384736,1788344883,1748689375,1746014071,1737854732,1737192376,1731020634,1727709152,1726465807,1724823179,1724761704,1724131498,1724062981,1723515435,1723433417,1723013581,1722955285,1722512928,1722051622,1721401015,1721383584,1720710383,1720150201,1719410328,1718953241,1718364685,1717727502,1717161261,1716529297,1715939523];
+        let timestamps = [1797127921,1791628138,1791174714,1789384736,1788344883,1748689375,1746014071,1737854732,1737192376,1731020634,1727709152,1726465807,1724823179,1724761704,1724131498,1724062981,1723515435,1723433417,1723013581,1722955285,1722512928,1722051622,1721401015,1721383584,1720710383,1720150201,1719410328,1718953241,1718364685,1717727502,1717161261,1716529297,1715939523];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -142,6 +142,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/18 | 0-2 | [The Bois](https://ws.tsl.rocks/corp/0e4a30107f5a253c35411aa274c6f45c78581583acbbd77218ed1779008b71f8/) |
 | ❌ | 2026/10/15 | 1-13 | [甜甜圈](https://ws.tsl.rocks/corp/b908aab2a29dfae88b897ba94f2fa7e506dd2c754e2fbc8389b8d54e22382557/) |
 | ↔️ | 2026/10/10 | 0-0 | [\+SATELLITE•卫星联\+](https://ws.tsl.rocks/corp/0435e7afc53ca549df7205484bd692be15c4e4773b36a0cdebae12a40149efc9/) |
 | ❌ | 2026/09/19 | 0-1 | [CORPORATION](https://ws.tsl.rocks/corp/e62cf4475620e696f2b0371ab2ecab802b6a0e02fb76a6adc05a14aa2fc9d49e/) |
@@ -181,5 +182,5 @@ Corporation ID: c3667794c88fd0a09f565dc3b4fed5325f131a616d01d0f6890755b44997d0a1
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1792060138"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797559921"></span>
 </div>
