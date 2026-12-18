@@ -2,7 +2,7 @@
 layout: page
 title: Scanning Wednesday
 description: Probability a Hades' Star corporation is scanning Wednesday
-date: 2026-12-18T12:55:30.925Z
+date: 2026-12-18T15:55:30.676Z
 permalink: /wed/
 searchHidden: true
 ---

@@ -1,9 +1,9 @@
 ---
 title: ​Солнечные Ветры
-description: W:6 L:2 D:2 Bonus ✅ 32%
+description: W:8 L:2 D:2 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ❌ 0 - 9 **death squadron**
-date: 2026-12-13T11:43:21.000Z
+Summary: ✅ 12 - 0 **遨游星空 kdy分盟**
+date: 2026-12-18T13:08:19.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,12 +19,13 @@ date: 2026-12-13T11:43:21.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1255 🔻  (-17)|
-| ELO Competitive | 1304 🔺  (17)|
-| Total Matches | 10 |
-| Wins | 6 |
+| ELO Regular | 1276 🔺  (10)|
+| ELO Competitive | 1315 🔺  (11)|
+| Total Matches | 12 |
+| Wins | 8 |
 | Losses | 2 |
 | Draws | 2 |
+| Streak | 2 |
 | Streak Record | 2 |
 | Flagship | 0 |
 
@@ -44,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796730201,1796706172,1796219352,1795754404,1795722872,1795280432,1795110415,1794673079,1794240813,1793807657];
+        let timestamps = [1797167299,1797167299,1796730201,1796706172,1796219352,1795754404,1795722872,1795280432,1795110415,1794673079,1794240813,1793807657];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +136,8 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/18 | 12-0 | [遨游星空 kdy分盟](https://ws.tsl.rocks/corp/74a42c9e5b716ea7c784243c029ad5dc1871f6b81692170099efdf8d3f94ba8f/) |
+| ✅ | 2026/12/18 | 5-0 | [Red Noobs](https://ws.tsl.rocks/corp/77a15a2a5ecb3dbd333ea491275d2d41c23e39c1744dd9f1c092c5e3306a2e14/) |
 | ❌ | 2026/12/13 | 0-9 | [death squadron](https://ws.tsl.rocks/corp/7177b5a598ff387d35b2348e1ec750a9f237fbf70d8016207ea3da1619c44e5b/) |
 | ✅ | 2026/12/13 | 13-0 | [休闲、红、蓝、白养老集团。](https://ws.tsl.rocks/corp/fac6071b530004bf66357eb56cba721111e0a2ef159c0ff32e5ec2eea6574946/) |
 | ✅ | 2026/12/07 | 11-2 | [Quantum Mass](https://ws.tsl.rocks/corp/44d9c6eeca8ee3bf778e4151cd31aa5ac12fb892236081fc3d7d09271a821f2b/) |
@@ -152,5 +155,5 @@ Corporation ID: 53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797162201"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797599299"></span>
 </div>

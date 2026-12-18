@@ -1,9 +1,9 @@
 ---
 title: ​遨游星空 kdy分盟
-description: W:13 L:20 D:1 Bonus ❌ 10%
+description: W:13 L:21 D:1 Bonus ❌ 10%
 image: ./favicon.png
-Summary: ❌ 0 - 14 **Empire of Light**
-date: 2026-01-30T06:40:15.000Z
+Summary: ❌ 0 - 12 **Солнечные Ветры**
+date: 2026-12-18T13:08:19.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -25,11 +25,11 @@ date: 2026-01-30T06:40:15.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1147 🔻  (-12)|
-| ELO Competitive | 1217 🔻  (-8)|
-| Total Matches | 34 |
+| ELO Regular | 1137 🔻  (-10)|
+| ELO Competitive | 1207 🔻  (-11)|
+| Total Matches | 35 |
 | Wins | 13 |
-| Losses | 20 |
+| Losses | 21 |
 | Draws | 1 |
 | Streak Record | 6 |
 | Flagship | 2 |
@@ -50,7 +50,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1769323215,1767290616,1721193973,1718828117,1713994982,1713976240,1713355180,1713355160,1712771839,1712771829,1712167703,1711733729,1711669223,1711210399,1711183052,1710750763,1710721843,1710239284,1710191216,1709714677,1709661781,1709133839,1708689111,1708222230,1708216738,1707605526,1707400132,1706984676,1706966779,1706522094,1706521581,1700242728,1700235814,1699018257];
+        let timestamps = [1797167299,1769323215,1767290616,1721193973,1718828117,1713994982,1713976240,1713355180,1713355160,1712771839,1712771829,1712167703,1711733729,1711669223,1711210399,1711183052,1710750763,1710721843,1710239284,1710191216,1709714677,1709661781,1709133839,1708689111,1708222230,1708216738,1707605526,1707400132,1706984676,1706966779,1706522094,1706521581,1700242728,1700235814,1699018257];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -148,6 +148,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/18 | 0-12 | [Солнечные Ветры](https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/) |
 | ❌ | 2026/01/30 | 0-14 | [Empire of Light](https://ws.tsl.rocks/corp/5ca200f11c7f9dedf112be9585982247820f97c82868bacb956c0ef8d19262bc/) |
 | ❌ | 2026/01/06 | 0-35 | [Destroyer](https://ws.tsl.rocks/corp/a577b516f316e05c647ba59ea2ff3d4b0f0980f1f2dd329bc71e48f08460a613/) |
 | ❌ | 2024/07/22 | 0-13 | [星光万丈](https://ws.tsl.rocks/corp/92ad2a305a74e168b57771140461b4d226e1e8cac17b4f77027d5a67ead5fa1d/) |
@@ -189,5 +190,5 @@ Corporation ID: 74a42c9e5b716ea7c784243c029ad5dc1871f6b81692170099efdf8d3f94ba8f
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1769755215"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797599299"></span>
 </div>

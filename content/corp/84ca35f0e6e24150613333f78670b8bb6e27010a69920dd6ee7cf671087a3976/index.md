@@ -1,6 +1,6 @@
 ---
 title: ​CERBERUS SYSTEM
-description: W:47 L:22 D:0 Bonus ✅ 42%
+description: W:47 L:22 D:0 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ✅ 3 - 0 **使命白星**
 date: 2026-12-11T15:39:23.000Z
@@ -15,7 +15,7 @@ date: 2026-12-11T15:39:23.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |

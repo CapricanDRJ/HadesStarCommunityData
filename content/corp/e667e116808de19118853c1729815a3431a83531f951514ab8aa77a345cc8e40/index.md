@@ -1,6 +1,6 @@
 ---
 title: ​Highlife
-description: W:61 L:180 D:3 Bonus ✅ 48%
+description: W:61 L:180 D:3 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ❌ 0 - 5 **sound round**
 date: 2026-12-12T04:17:23.000Z
@@ -18,7 +18,7 @@ Gegenseitiger Respekt und Hilfe untereinander sind selbstverständlich
 <br>
 
 ### [Discord](https://discord.gg/Y34KuSs7CE)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

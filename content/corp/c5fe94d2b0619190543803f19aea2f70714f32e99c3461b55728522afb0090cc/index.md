@@ -1,6 +1,6 @@
 ---
 title: ​Void Blade
-description: W:2 L:2 D:0 Bonus ✅ 28%
+description: W:2 L:2 D:0 Bonus ❌ 4%
 image: ./favicon.png
 Summary: ❌ 2 - 5 **Cosmic Astrolog**
 date: 2026-12-16T16:04:25.000Z
@@ -15,7 +15,7 @@ date: 2026-12-16T16:04:25.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 28%
+### Whitestar Bonus ❌ 4%
 
 | Statistic | Value |
 | --- | --- |
