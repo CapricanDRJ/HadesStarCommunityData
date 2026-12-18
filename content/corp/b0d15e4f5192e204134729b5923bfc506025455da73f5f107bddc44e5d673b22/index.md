@@ -1,9 +1,9 @@
 ---
 title: ​ParalleL
-description: W:19 L:30 D:3 Bonus ✅ 36%
+description: W:20 L:31 D:3 Bonus ✅ 36%
 image: ./favicon.png
-Summary: ❌ 5 - 23 **Quantum Mass**
-date: 2026-12-12T16:31:52.000Z
+Summary: ❌ 4 - 26 **新?的星际集团?**
+date: 2026-12-18T17:28:48.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-12-12T16:31:52.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1174 🔻  (-11)|
-| ELO Competitive | 1403 🔺  (13)|
-| Total Matches | 52 |
-| Wins | 19 |
-| Losses | 30 |
+| ELO Regular | 1177 🔻  (-13)|
+| ELO Competitive | 1410 🔺  (7)|
+| Total Matches | 54 |
+| Wins | 20 |
+| Losses | 31 |
 | Draws | 3 |
 | Streak Record | 4 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796661112,1796605332,1796149374,1796098317,1795637875,1795630966,1795180696,1795180696,1794740958,1794735552,1794270888,1794267884,1793791734,1793784527,1793352476,1793328924,1792846092,1792841360,1792215722,1792213920,1791648272,1791646168,1791182055,1791182055,1790728442,1790704708,1790281136,1790267315,1789778556,1789766240,1789331273,1789308428,1788868565,1788847477,1788432311,1788386357,1787913954,1787835108,1787402166,1787396157,1786888422,1786879405,1786440749,1786438947,1785988289,1785956743,1785483897,1785399427,1785018481,1784927450,1784511793,1784053485];
+        let timestamps = [1797182928,1797182026,1796661112,1796605332,1796149374,1796098317,1795637875,1795630966,1795180696,1795180696,1794740958,1794735552,1794270888,1794267884,1793791734,1793784527,1793352476,1793328924,1792846092,1792841360,1792215722,1792213920,1791648272,1791646168,1791182055,1791182055,1790728442,1790704708,1790281136,1790267315,1789778556,1789766240,1789331273,1789308428,1788868565,1788847477,1788432311,1788386357,1787913954,1787835108,1787402166,1787396157,1786888422,1786879405,1786440749,1786438947,1785988289,1785956743,1785483897,1785399427,1785018481,1784927450,1784511793,1784053485];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -133,6 +133,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 | Opponent | Wins | Losses | Draws | Total Matches |
 | --- | --- | --- | --- | --- |
+| [Keltiad](https://ws.tsl.rocks/corp/65e85bf371d3816b9fde6543ff13b0911ac57ac916e3a589dbce3b1a95b40618/) | 1 | 0 | 1 | 2 |
 | [无人深空](https://ws.tsl.rocks/corp/932e5b765751f58f44617f33980535a067e92530b0243b0a983daa4f45dc03fc/) | 0 | 2 | 0 | 2 |
 | [甜甜圈](https://ws.tsl.rocks/corp/b908aab2a29dfae88b897ba94f2fa7e506dd2c754e2fbc8389b8d54e22382557/) | 0 | 2 | 0 | 2 |
 | [RED STAR](https://ws.tsl.rocks/corp/245570bf3017ea0f1817668a227abc12ee58025af3539a77e59b0bc0bbd1be10/) | 1 | 1 | 0 | 2 |
@@ -142,6 +143,8 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/18 | 4-26 | [新?的星际集团?](https://ws.tsl.rocks/corp/22bf8dd694333c9c627c373b02fed1704094cf10e94618c1f79feaef53183e7e/) |
+| ✅ | 2026/12/18 | 6-0 | [Keltiad](https://ws.tsl.rocks/corp/65e85bf371d3816b9fde6543ff13b0911ac57ac916e3a589dbce3b1a95b40618/) |
 | ❌ | 2026/12/12 | 5-23 | [Quantum Mass](https://ws.tsl.rocks/corp/44d9c6eeca8ee3bf778e4151cd31aa5ac12fb892236081fc3d7d09271a821f2b/) |
 | ✅ | 2026/12/12 | 4-0 | [使命白星](https://ws.tsl.rocks/corp/88e828c55c07286950a3296b00ca2a7a9cc2f1a0139e9cf4c6e54229f821e952/) |
 | ✅ | 2026/12/06 | 12-0 | [Dominion](https://ws.tsl.rocks/corp/b21694860ba07663daf94aff0e0f35e80ab28f41fd94d70e3caee0aa6bacbb12/) |
@@ -201,5 +204,5 @@ Corporation ID: b0d15e4f5192e204134729b5923bfc506025455da73f5f107bddc44e5d673b22
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797093112"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797614928"></span>
 </div>

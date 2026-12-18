@@ -1,9 +1,9 @@
 ---
 title: ​Keltiad
-description: W:2 L:3 D:1 Bonus ❌ 4%
+description: W:2 L:4 D:1 Bonus ❌ 4%
 image: ./favicon.png
-Summary: ❌ 3 - 5 **太阳系星盟·白星观测站**
-date: 2026-12-09T07:32:11.000Z
+Summary: ❌ 0 - 6 **ParalleL**
+date: 2026-12-18T17:13:46.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-12-09T07:32:11.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1180 🔻  (-12)|
-| ELO Competitive | 1195 🔻  (-12)|
-| Total Matches | 6 |
+| ELO Regular | 1165 🔻  (-15)|
+| ELO Competitive | 1188 🔻  (-7)|
+| Total Matches | 7 |
 | Wins | 2 |
-| Losses | 3 |
+| Losses | 4 |
 | Draws | 1 |
 | Streak Record | 2 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796369531,1795331797,1793517797,1793013780,1792140593,1791646168];
+        let timestamps = [1797182026,1796369531,1795331797,1793517797,1793013780,1792140593,1791646168];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -129,12 +129,18 @@ This chart shows the frequency of days of the week when whitestars were matched 
 </script>
     
 ---
+### Recurring Opponents
+
+| Opponent | Wins | Losses | Draws | Total Matches |
+| --- | --- | --- | --- | --- |
+| [ParalleL](https://ws.tsl.rocks/corp/b0d15e4f5192e204134729b5923bfc506025455da73f5f107bddc44e5d673b22/) | 0 | 1 | 1 | 2 |
 
 ---
 ### Match History
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/18 | 0-6 | [ParalleL](https://ws.tsl.rocks/corp/b0d15e4f5192e204134729b5923bfc506025455da73f5f107bddc44e5d673b22/) |
 | ❌ | 2026/12/09 | 3-5 | [太阳系星盟·白星观测站](https://ws.tsl.rocks/corp/956fd97c2d6b7d9dc5c9859f2ca6e43bfdff0036065408f26bdd4bb179173499/) |
 | ❌ | 2026/11/27 | 3-7 | [拼好团](https://ws.tsl.rocks/corp/a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a/) |
 | ✅ | 2026/11/06 | 3-0 | [Imperial Navy](https://ws.tsl.rocks/corp/3e07bbe9ec60b90d6861b7ee28cf8803a8f175db765ab57bcc8c20b4dcd3dd09/) |
@@ -148,5 +154,5 @@ Corporation ID: 65e85bf371d3816b9fde6543ff13b0911ac57ac916e3a589dbce3b1a95b40618
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796801531"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797614026"></span>
 </div>

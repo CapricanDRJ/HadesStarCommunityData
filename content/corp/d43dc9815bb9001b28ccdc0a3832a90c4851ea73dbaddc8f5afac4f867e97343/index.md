@@ -1,9 +1,9 @@
 ---
 title: ​-time-
-description: W:0 L:1 D:0 Bonus ❌ 1%
+description: W:0 L:2 D:0 Bonus ❌ 2%
 image: ./favicon.png
-Summary: ❌ 0 - 4 **九州·白星**
-date: 2026-08-02T13:35:12.000Z
+Summary: ❌ 0 - 2 **遨游星空 kdy分盟**
+date: 2026-12-18T18:22:39.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,15 +15,15 @@ date: 2026-08-02T13:35:12.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 1%
+### Whitestar Bonus ❌ 2%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1189 🔻  (-11)|
-| ELO Competitive | 1197 🔻  (-3)|
-| Total Matches | 1 |
+| ELO Regular | 1171 🔻  (-17)|
+| ELO Competitive | 1183 🔻  (-15)|
+| Total Matches | 2 |
 | Wins | 0 |
-| Losses | 1 |
+| Losses | 2 |
 | Draws | 0 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1785245712];
+        let timestamps = [1797186159,1785245712];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/18 | 0-2 | [遨游星空 kdy分盟](https://ws.tsl.rocks/corp/74a42c9e5b716ea7c784243c029ad5dc1871f6b81692170099efdf8d3f94ba8f/) |
 | ❌ | 2026/08/02 | 0-4 | [九州·白星](https://ws.tsl.rocks/corp/1ece3c742f5a63f10019098583abc17ef0a392394933e56e5c657f4f0b920820/) |
 
 ---
@@ -142,5 +143,5 @@ Corporation ID: d43dc9815bb9001b28ccdc0a3832a90c4851ea73dbaddc8f5afac4f867e97343
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1785677712"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797618159"></span>
 </div>

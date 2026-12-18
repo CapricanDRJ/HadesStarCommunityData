@@ -1,6 +1,6 @@
 ---
 title: ​Empire of Hades
-description: W:104 L:46 D:4 Bonus ✅ 48%
+description: W:104 L:46 D:4 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 19 - 0 **STAR TERROR CZ**
 date: 2026-12-11T18:01:40.000Z
@@ -15,7 +15,7 @@ date: 2026-12-11T18:01:40.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

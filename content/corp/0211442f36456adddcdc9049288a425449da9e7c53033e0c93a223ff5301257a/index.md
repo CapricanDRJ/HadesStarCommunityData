@@ -1,9 +1,9 @@
 ---
 title: ​无念无念
-description: W:1 L:0 D:0 Bonus ❌ 
+description: W:1 L:0 D:1 Bonus ❌ 3%
 image: ./favicon.png
-Summary: ✅ 4 - 0 **长安三万里**
-date: 2026-12-11T11:28:05.000Z
+Summary: ↔️ 0 - 0 **新星帝国属－涵空阁集团**
+date: 2026-12-18T17:00:18.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,16 +15,16 @@ date: 2026-12-11T11:28:05.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 3%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1212 🔺  (12)|
-| ELO Competitive | 1213 🔺  (13)|
-| Total Matches | 1 |
+| ELO Regular | 1205 🔻  (-7)|
+| ELO Competitive | 1207 🔻  (-6)|
+| Total Matches | 2 |
 | Wins | 1 |
 | Losses | 0 |
-| Draws | 0 |
+| Draws | 1 |
 | Flagship | 0 |
 
 ---
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796556485];
+        let timestamps = [1797181218,1796556485];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ↔️ | 2026/12/18 | 0-0 | [新星帝国属－涵空阁集团](https://ws.tsl.rocks/corp/dc506c25c6cee7986f8f1ee7474f9cdbaa70ecd1c627f8f89cb0a478e66d087c/) |
 | ✅ | 2026/12/11 | 4-0 | [长安三万里](https://ws.tsl.rocks/corp/b5f1a7f43d35b5d315ce93e286f24b8d9f23f789fff4060b86dde4c8eecbbbd2/) |
 
 ---
@@ -142,5 +143,5 @@ Corporation ID: 0211442f36456adddcdc9049288a425449da9e7c53033e0c93a223ff5301257a
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796988485"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797613218"></span>
 </div>
