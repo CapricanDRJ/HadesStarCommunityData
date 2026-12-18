@@ -1,6 +1,6 @@
 ---
 title: ​GermanSpaceDuo
-description: W:7 L:34 D:4 Bonus ✅ 32%
+description: W:7 L:34 D:4 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ✅ 3 - 0 **63SALVADORES36**
 date: 2026-12-11T00:10:17.000Z
@@ -15,7 +15,7 @@ date: 2026-12-11T00:10:17.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 32%
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |

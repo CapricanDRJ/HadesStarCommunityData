@@ -1,6 +1,6 @@
 ---
 title: ​Sentencia
-description: W:51 L:6 D:0 Bonus ✅ 42%
+description: W:51 L:6 D:0 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ✅ 38 - 2 **\*СССР\***
 date: 2026-12-11T00:00:16.000Z
@@ -17,7 +17,7 @@ r><b>En La tumba sin nombre junto a la de Arch Stanton.
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |
