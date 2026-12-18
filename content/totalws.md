@@ -2,7 +2,7 @@
 layout: page
 title: Total WhiteStars
 description: Hades' Star corporations with the most whitestars since the Dark Nebula release.
-date: 2026-12-18T03:55:31.108Z
+date: 2026-12-18T06:55:32.333Z
 permalink: /totalws/
 searchHidden: true
 ---
