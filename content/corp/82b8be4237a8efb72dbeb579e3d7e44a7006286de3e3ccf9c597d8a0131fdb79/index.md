@@ -1,6 +1,6 @@
 ---
 title: ​Void_Cosmic_BR☄
-description: W:0 L:1 D:0 Bonus ❌ 
+description: W:0 L:1 D:0 Bonus ❌ 1%
 image: ./favicon.png
 Summary: ❌ 5 - 6 **拼好团**
 date: 2026-12-09T17:47:58.000Z
@@ -15,7 +15,7 @@ date: 2026-12-09T17:47:58.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 1%
 
 | Statistic | Value |
 | --- | --- |
