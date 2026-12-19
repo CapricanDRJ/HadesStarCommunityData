@@ -1,6 +1,6 @@
 ---
 title: ​柯伊伯带伊甸园
-description: W:33 L:13 D:0 Bonus ✅ 38%
+description: W:33 L:13 D:0 Bonus ❌ 9%
 image: ./favicon.png
 Summary: ❌ 2 - 7 **ༀᅗBAR ESTELARᅗༀ**
 date: 2026-12-18T05:42:38.000Z
@@ -18,7 +18,7 @@ date: 2026-12-18T05:42:38.000Z
 <br>
 
 ### [Discord](https://discord.gg/xa5t5sD3Hx)
-### Whitestar Bonus ✅ 38%
+### Whitestar Bonus ❌ 9%
 
 | Statistic | Value |
 | --- | --- |

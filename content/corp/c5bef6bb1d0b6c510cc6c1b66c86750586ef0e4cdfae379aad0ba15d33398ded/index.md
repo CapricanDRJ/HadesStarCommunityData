@@ -1,6 +1,6 @@
 ---
 title: ​sound round
-description: W:1 L:8 D:0 Bonus ✅ 30%
+description: W:1 L:8 D:0 Bonus ❌ 5%
 image: ./favicon.png
 Summary: ✅ 5 - 0 **Highlife**
 date: 2026-12-12T04:17:23.000Z
@@ -15,7 +15,7 @@ date: 2026-12-12T04:17:23.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 30%
+### Whitestar Bonus ❌ 5%
 
 | Statistic | Value |
 | --- | --- |
