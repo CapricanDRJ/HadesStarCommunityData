@@ -1,6 +1,6 @@
 ---
 title: ​pirates spatial
-description: W:185 L:105 D:0 Bonus ✅ 56%
+description: W:185 L:105 D:0 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ❌ 4 - 23 **IX Легион**
 date: 2026-12-19T07:50:06.000Z
@@ -21,7 +21,7 @@ https://discord.gg/wZcGGNZ
 <br>
 
 ### [Discord](https://discord.gg/wZcGGNZ)
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |

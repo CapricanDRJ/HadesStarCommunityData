@@ -1,6 +1,6 @@
 ---
 title: ​💮問鼎無垠💮
-description: W:77 L:43 D:0 Bonus ✅ 46%
+description: W:77 L:43 D:0 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ✅ 12 - 7 **Новый Мир**
 date: 2026-12-12T10:21:20.000Z
@@ -15,7 +15,7 @@ date: 2026-12-12T10:21:20.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |
