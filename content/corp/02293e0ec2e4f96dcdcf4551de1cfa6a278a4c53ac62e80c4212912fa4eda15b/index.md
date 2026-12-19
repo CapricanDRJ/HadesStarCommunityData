@@ -1,6 +1,6 @@
 ---
 title: ​White Dwarf
-description: W:142 L:59 D:1 Bonus ✅ 54%
+description: W:142 L:59 D:1 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ❌ 5 - 8 **第一序列**
 date: 2026-12-18T07:52:49.000Z
@@ -17,7 +17,7 @@ een Dwarf (GD), or Red Dwarf (RD) after WS or RS.
 <br>
 
 ### [Discord](https://discord.gg//invite/FtPf2FRUmU)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

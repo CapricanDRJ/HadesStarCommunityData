@@ -1,6 +1,6 @@
 ---
 title: ​alienigenas
-description: W:67 L:19 D:0 Bonus ✅ 48%
+description: W:67 L:19 D:0 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 30 - 8 **СОЮЗ**
 date: 2026-12-12T15:03:05.000Z
@@ -20,7 +20,7 @@ guna actividad con los demas compañeros
 <br>
 
 ### [Discord](https://discord.gg/szv4DVuHA5)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
