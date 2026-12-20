@@ -1,9 +1,9 @@
 ---
 title: ​Interestelar
-description: W:33 L:3 D:0 Bonus ❌ 8%
+description: W:34 L:3 D:0 Bonus ✅ 36%
 image: ./favicon.png
-Summary: ✅ 25 - 9 **Bacon Warriors**
-date: 2026-03-27T21:55:11.000Z
+Summary: ✅ 28 - 0 **Dark Monarchs**
+date: 2026-12-20T16:54:28.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -17,17 +17,17 @@ enas", nuestra corporación principal
 <br>
 
 ### [Discord](https://discord.gg/B4d7wfghZ4)
-### Whitestar Bonus ❌ 8%
+### Whitestar Bonus ✅ 36%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1498 🔺  (9)|
-| ELO Competitive | 1571 🔺  (15)|
-| Total Matches | 36 |
-| Wins | 33 |
+| ELO Regular | 1503 🔺  (6)|
+| ELO Competitive | 1585 🔺  (14)|
+| Total Matches | 37 |
+| Wins | 34 |
 | Losses | 3 |
 | Draws | 0 |
-| Streak | 3 |
+| Streak | 4 |
 | Streak Record | 21 |
 | Flagship | 4 |
 
@@ -47,7 +47,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1774216511,1773065219,1762877841,1756824314,1750007964,1749482674,1746447387,1745769283,1745165252,1744547418,1744545916,1743424683,1742763202,1742138101,1740399421,1739798396,1739331125,1738152522,1733066040,1731851725,1730636197,1730059252,1728218235,1727021024,1725804997,1715538433,1714953150,1713719062,1713108223,1712494347,1711057761,1710092060,1709467673,1708860694,1707067917,1701635466];
+        let timestamps = [1797353668,1774216511,1773065219,1762877841,1756824314,1750007964,1749482674,1746447387,1745769283,1745165252,1744547418,1744545916,1743424683,1742763202,1742138101,1740399421,1739798396,1739331125,1738152522,1733066040,1731851725,1730636197,1730059252,1728218235,1727021024,1725804997,1715538433,1714953150,1713719062,1713108223,1712494347,1711057761,1710092060,1709467673,1708860694,1707067917,1701635466];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -144,6 +144,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/20 | 28-0 | [Dark Monarchs](https://ws.tsl.rocks/corp/c23ec9ebc110eb3dd1c56d100e206f8e421ad61de0748f4c6229e6297d736b4c/) |
 | ✅ | 2026/03/27 | 25-9 | [Bacon Warriors](https://ws.tsl.rocks/corp/ec62b01fc96adc2a7b7ac4077438e5153eeefc94740fab8309dcb6613e3a7f48/) |
 | ✅ | 2026/03/14 | 15-8 | [Лунный Феникс](https://ws.tsl.rocks/corp/457b7f76314e0ee24752aaf2396afac9027cfbdcca2a9863add962250ccbf389/) |
 | ✅ | 2025/11/16 | 51-0 | [Squadron](https://ws.tsl.rocks/corp/194f44ae1f43a06eaa4483e876698cd805ed31885d8dd5fc0cd0a11e7cd98e45/) |
@@ -187,5 +188,5 @@ Corporation ID: cc9ed2698988a35d6dbb9e9762d6575b28204ab15fd7208b64e8108878a4b8f9
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1774648511"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797785668"></span>
 </div>

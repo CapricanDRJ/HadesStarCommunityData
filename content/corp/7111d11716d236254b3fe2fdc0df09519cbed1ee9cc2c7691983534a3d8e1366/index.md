@@ -1,6 +1,6 @@
 ---
 title: ​Gummibärenbande
-description: W:45 L:107 D:1 Bonus ✅ 52%
+description: W:45 L:107 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 21 - 7 **BrinySeal**
 date: 2026-12-13T16:58:49.000Z
@@ -24,7 +24,7 @@ Mitglied der Tartaros Armada
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
