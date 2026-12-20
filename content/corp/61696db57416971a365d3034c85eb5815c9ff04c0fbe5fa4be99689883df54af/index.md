@@ -1,6 +1,6 @@
 ---
 title: ​Ƭιтαηѕ Ф тєʀʀσƦ
-description: W:157 L:92 D:3 Bonus ✅ 54%
+description: W:157 L:92 D:3 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ✅ 33 - 7 **UAGC**
 date: 2026-12-13T07:13:01.000Z
@@ -18,7 +18,7 @@ date: 2026-12-13T07:13:01.000Z
 <br>
 
 ### [Discord](https://discord.gg/N9PNB6NVCZ)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |
