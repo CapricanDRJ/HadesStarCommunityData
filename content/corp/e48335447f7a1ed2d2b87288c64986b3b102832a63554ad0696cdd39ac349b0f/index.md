@@ -1,9 +1,9 @@
 ---
 title: ​Milliways
-description: W:26 L:0 D:0 Bonus ✅ 38%
+description: W:27 L:0 D:0 Bonus ✅ 38%
 image: ./favicon.png
-Summary: ✅ 21 - 0 **共联·世界**
-date: 2026-12-13T15:08:39.000Z
+Summary: ✅ 17 - 3 **Star Blazers**
+date: 2026-12-20T05:53:24.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,14 +19,14 @@ date: 2026-12-13T15:08:39.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1499 🔺  (5)|
-| ELO Competitive | 1525 🔺  (14)|
-| Total Matches | 26 |
-| Wins | 26 |
+| ELO Regular | 1506 🔺  (7)|
+| ELO Competitive | 1540 🔺  (15)|
+| Total Matches | 27 |
+| Wins | 27 |
 | Losses | 0 |
 | Draws | 0 |
-| Streak | 26 |
-| Streak Record | 26 |
+| Streak | 27 |
+| Streak Record | 27 |
 | Flagship | 0 |
 
 ---
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796742519,1796715182,1796117236,1796109728,1795500615,1795500315,1794897750,1794897450,1794302720,1794290407,1793689912,1793687810,1793082516,1793081014,1792483082,1792476475,1791889186,1791868763,1791264663,1791264663,1790663253,1790663253,1790068444,1789934769,1789456531,1789237218];
+        let timestamps = [1797314004,1796742519,1796715182,1796117236,1796109728,1795500615,1795500315,1794897750,1794897450,1794302720,1794290407,1793689912,1793687810,1793082516,1793081014,1792483082,1792476475,1791889186,1791868763,1791264663,1791264663,1790663253,1790663253,1790068444,1789934769,1789456531,1789237218];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -143,6 +143,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/20 | 17-3 | [Star Blazers](https://ws.tsl.rocks/corp/f179acb7b919d9d3185f1fcd66bb17d5e257feab5039bcbf6efb5c8cd6f5c057/) |
 | ✅ | 2026/12/13 | 21-0 | [共联·世界](https://ws.tsl.rocks/corp/27b93d92a4266844042e082f8205dd0007064f762a2559db1d45c09dde41d0bf/) |
 | ✅ | 2026/12/13 | 25-6 | [King's Guard](https://ws.tsl.rocks/corp/39833a864277b04f9bad126a54a03bfa2c9f9473d3e504b3579cbdc18a4d7e75/) |
 | ✅ | 2026/12/06 | 27-4 | [Bastille FR](https://ws.tsl.rocks/corp/910f3de039463150a8be5828e846a65c435f5ee4a5ae8ec2d27ab040614e5aa8/) |
@@ -176,5 +177,5 @@ Corporation ID: e48335447f7a1ed2d2b87288c64986b3b102832a63554ad0696cdd39ac349b0f
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797174519"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797746004"></span>
 </div>

@@ -2,7 +2,7 @@
 layout: page
 title: Scanning Friday
 description: Probability a Hades' Star corporation is scanning Friday
-date: 2026-12-20T03:55:31.196Z
+date: 2026-12-20T06:55:32.120Z
 permalink: /fri/
 searchHidden: true
 ---
