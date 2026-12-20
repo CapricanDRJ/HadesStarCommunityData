@@ -1,6 +1,6 @@
 ---
 title: ​Cerulean Star
-description: W:94 L:43 D:0 Bonus ✅ 50%
+description: W:94 L:43 D:0 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ✅ 35 - 0 **WinterComes**
 date: 2026-12-12T22:07:23.000Z
@@ -18,7 +18,7 @@ riendly community. <b>Must Join Discord</b>
 <br>
 
 ### [Discord](https://discord.gg/Bc8e4RxtnJ)
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |
