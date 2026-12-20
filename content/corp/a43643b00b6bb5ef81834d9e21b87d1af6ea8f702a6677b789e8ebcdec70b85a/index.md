@@ -1,9 +1,9 @@
 ---
 title: ​拼好团
-description: W:5 L:4 D:3 Bonus ✅ 32%
+description: W:6 L:4 D:3 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ❌ 0 - 13 **Akatsuki**
-date: 2026-12-19T16:02:08.000Z
+Summary: ✅ 6 - 2 **Vitare Corp**
+date: 2026-12-20T19:39:46.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,10 +19,10 @@ date: 2026-12-19T16:02:08.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1219 🔻  (-13)|
-| ELO Competitive | 1250 🔻  (-12)|
-| Total Matches | 12 |
-| Wins | 5 |
+| ELO Regular | 1233 🔺  (14)|
+| ELO Competitive | 1274 🔺  (12)|
+| Total Matches | 13 |
+| Wins | 6 |
 | Losses | 4 |
 | Draws | 3 |
 | Streak Record | 2 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797264128,1796901727,1796406478,1795792248,1795331797,1794894747,1794740958,1794339370,1793800446,1793368288,1792899582,1792440732];
+        let timestamps = [1797363586,1797264128,1796901727,1796406478,1795792248,1795331797,1794894747,1794740958,1794339370,1793800446,1793368288,1792899582,1792440732];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/20 | 6-2 | [Vitare Corp](https://ws.tsl.rocks/corp/cf8111b4c468251bed72cbc474c276ac775d53b430a6159c85d7cd81a7db663c/) |
 | ❌ | 2026/12/19 | 0-13 | [Akatsuki](https://ws.tsl.rocks/corp/0880fb62935100a6f3cdc0a0ef241c19a582d74e3886292dec7e096d3a518939/) |
 | ✅ | 2026/12/15 | 8-2 | [维埃星云氮氢钨钽](https://ws.tsl.rocks/corp/4f76f07e3376e9848983a4effbb2deca1f3d4602a1ed8c0346183dc7a589c40a/) |
 | ✅ | 2026/12/09 | 6-5 | [Void\_Cosmic\_BR☄](https://ws.tsl.rocks/corp/82b8be4237a8efb72dbeb579e3d7e44a7006286de3e3ccf9c597d8a0131fdb79/) |
@@ -159,5 +160,5 @@ Corporation ID: a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797696128"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797795586"></span>
 </div>

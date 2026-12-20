@@ -1,9 +1,9 @@
 ---
 title: ​Vitare Corp
-description: W:1 L:3 D:1 Bonus ✅ 26%
+description: W:1 L:4 D:1 Bonus ✅ 26%
 image: ./favicon.png
-Summary: ✅ 2 - 0 **RELAX CZ/SK 2**
-date: 2026-12-15T15:50:44.000Z
+Summary: ❌ 2 - 6 **拼好团**
+date: 2026-12-20T19:39:46.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-12-15T15:50:44.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1190 🔺  (16)|
-| ELO Competitive | 1196 🔺  (16)|
-| Total Matches | 5 |
+| ELO Regular | 1176 🔻  (-14)|
+| ELO Competitive | 1183 🔻  (-13)|
+| Total Matches | 6 |
 | Wins | 1 |
-| Losses | 3 |
+| Losses | 4 |
 | Draws | 1 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796917844,1796364171,1794537534,1771628391,1752852033];
+        let timestamps = [1797363586,1796917844,1796364171,1794537534,1771628391,1752852033];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/20 | 2-6 | [拼好团](https://ws.tsl.rocks/corp/a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a/) |
 | ✅ | 2026/12/15 | 2-0 | [RELAX CZ/SK 2](https://ws.tsl.rocks/corp/8c4a095854f4362a1c039347adfc7a517f88282e41e38adda82d3e73bf00d9a6/) |
 | ❌ | 2026/12/09 | 0-10 | [仙女座星雲](https://ws.tsl.rocks/corp/e8532ebca58cb402f027fdb3db24507799f38a7123ef124fae8ab7591dac77bd/) |
 | ↔️ | 2026/11/18 | 0-0 | [UFSG](https://ws.tsl.rocks/corp/9c9b98c2bfcf5411f6bc5502ed3163b92c8733b540071e4b70dc0bf8b0701a97/) |
@@ -146,5 +147,5 @@ Corporation ID: cf8111b4c468251bed72cbc474c276ac775d53b430a6159c85d7cd81a7db663c
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797349844"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797795586"></span>
 </div>
