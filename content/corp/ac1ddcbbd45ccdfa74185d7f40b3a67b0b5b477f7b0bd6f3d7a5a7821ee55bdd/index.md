@@ -1,6 +1,6 @@
 ---
 title: ​Widow Makers
-description: W:66 L:31 D:0 Bonus ✅ 52%
+description: W:66 L:31 D:0 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 45 - 2 **E\.T\.A**
 date: 2026-12-13T10:28:14.000Z
@@ -18,7 +18,7 @@ cord link below (Space Pals Server, Discord mandatory).
 <br>
 
 ### [Discord](https://discord.gg/3A9WHQV )
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
