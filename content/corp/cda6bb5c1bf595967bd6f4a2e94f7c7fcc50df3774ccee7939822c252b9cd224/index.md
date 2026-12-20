@@ -1,9 +1,9 @@
 ---
 title: ​萌新集团
-description: W:9 L:8 D:1 Bonus ❌ 6%
+description: W:10 L:8 D:1 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ❌ 0 - 8 **QVX**
-date: 2025-05-07T01:03:14.000Z
+Summary: ✅ 11 - 0 **Sunat\.**
+date: 2026-12-20T14:29:12.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2025-05-07T01:03:14.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 6%
+### Whitestar Bonus ✅ 32%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1205 🔻  (-18)|
-| ELO Competitive | 1236 🔻  (-19)|
-| Total Matches | 18 |
-| Wins | 9 |
+| ELO Regular | 1221 🔺  (15)|
+| ELO Competitive | 1252 🔺  (16)|
+| Total Matches | 19 |
+| Wins | 10 |
 | Losses | 8 |
 | Draws | 1 |
 | Streak Record | 4 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1746147794,1745567618,1745054660,1744420001,1743759076,1741936949,1741327355,1740656646,1740145502,1739638230,1737540713,1736604287,1736168519,1735733633,1734550999,1734099978,1733633648,1732994879];
+        let timestamps = [1797344952,1746147794,1745567618,1745054660,1744420001,1743759076,1741936949,1741327355,1740656646,1740145502,1739638230,1737540713,1736604287,1736168519,1735733633,1734550999,1734099978,1733633648,1732994879];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/20 | 11-0 | [Sunat\.](https://ws.tsl.rocks/corp/b5e4c85c4fa82637c82ad54be6551a9383eaeb40c8df386d51de2b7fafd6a562/) |
 | ❌ | 2025/05/07 | 0-8 | [QVX](https://ws.tsl.rocks/corp/7332e0f84974c827954677fdba873fd8eaf407e07c4322f503b904a9456b2665/) |
 | ↔️ | 2025/04/30 | 0-0 | [红日初升，其道大光](https://ws.tsl.rocks/corp/1be1009eb158cf7402aa36511acaab9c9400d087f4d4ee443f768ccb6b163921/) |
 | ❌ | 2025/04/24 | 0-11 | [Destroyer](https://ws.tsl.rocks/corp/a577b516f316e05c647ba59ea2ff3d4b0f0980f1f2dd329bc71e48f08460a613/) |
@@ -165,5 +166,5 @@ Corporation ID: cda6bb5c1bf595967bd6f4a2e94f7c7fcc50df3774ccee7939822c252b9cd224
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1746579794"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797776952"></span>
 </div>
