@@ -1,9 +1,9 @@
 ---
 title: ​StarControl
-description: W:42 L:16 D:0 Bonus ✅ 52%
+description: W:43 L:16 D:0 Bonus ✅ 52%
 image: ./favicon.png
-Summary: ✅ 17 - 9 **Imperium XIII**
-date: 2026-12-14T20:36:05.000Z
+Summary: ✅ 22 - 0 **万星联盟**
+date: 2026-12-21T16:26:30.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -22,14 +22,14 @@ rs. Discord is required, please join us there before applying in game
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1459 🔺  (10)|
-| ELO Competitive | 1690 🔺  (18)|
-| Total Matches | 58 |
-| Wins | 42 |
+| ELO Regular | 1466 🔺  (7)|
+| ELO Competitive | 1710 🔺  (19)|
+| Total Matches | 59 |
+| Wins | 43 |
 | Losses | 16 |
 | Draws | 0 |
-| Streak | 7 |
-| Streak Record | 7 |
+| Streak | 8 |
+| Streak Record | 8 |
 | Flagship | 15 |
 
 ---
@@ -48,7 +48,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796848565,1796076395,1795479595,1794774606,1794122459,1793403557,1792431115,1787556596,1783579417,1779821869,1778883540,1778439510,1749531955,1737560484,1736787625,1734374324,1733712683,1733166403,1731934963,1730905740,1730746485,1730037910,1729459157,1728937148,1728243786,1727684506,1727245479,1726517801,1725905968,1724679630,1724078910,1723481778,1722785796,1722269825,1721043697,1720464847,1719260684,1718790671,1718178972,1717617509,1716211736,1715561269,1714939330,1714323273,1713759619,1713142782,1711958593,1710728459,1709515756,1705929869,1705258229,1704679741,1704243694,1702761910,1701693463,1701031980,1700418855,1699824910];
+        let timestamps = [1797438390,1796848565,1796076395,1795479595,1794774606,1794122459,1793403557,1792431115,1787556596,1783579417,1779821869,1778883540,1778439510,1749531955,1737560484,1736787625,1734374324,1733712683,1733166403,1731934963,1730905740,1730746485,1730037910,1729459157,1728937148,1728243786,1727684506,1727245479,1726517801,1725905968,1724679630,1724078910,1723481778,1722785796,1722269825,1721043697,1720464847,1719260684,1718790671,1718178972,1717617509,1716211736,1715561269,1714939330,1714323273,1713759619,1713142782,1711958593,1710728459,1709515756,1705929869,1705258229,1704679741,1704243694,1702761910,1701693463,1701031980,1700418855,1699824910];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -151,6 +151,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/21 | 22-0 | [万星联盟](https://ws.tsl.rocks/corp/d026d8709834bc63f871c9bad372f834210c3efaa3826f53984199523d2ed9ed/) |
 | ✅ | 2026/12/14 | 17-9 | [Imperium XIII](https://ws.tsl.rocks/corp/0d52edf77b0cdeaaea6ebc20a7f5b6a60372b535bf96f556b31e2243dc8ee75a/) |
 | ✅ | 2026/12/05 | 24-8 | [Deadspace](https://ws.tsl.rocks/corp/45fc2bf2d1b40361071590e427fa47116d4e5e063064d17ed9933bbd61f04369/) |
 | ✅ | 2026/11/29 | 30-3 | [\-=FCA=\-](https://ws.tsl.rocks/corp/abf961b1887178d13f39fe99cedf32d0ce4a826f9088c36c6c7e68eb4d61337c/) |
@@ -216,5 +217,5 @@ Corporation ID: ec38e4998a2ba7ec763a41d4bd33a2d027e94d6a4b9eace9b11e7d89674cc90c
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797280565"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797870390"></span>
 </div>

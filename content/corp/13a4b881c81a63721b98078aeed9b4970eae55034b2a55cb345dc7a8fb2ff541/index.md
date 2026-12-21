@@ -1,6 +1,6 @@
 ---
 title: ​Бороская Имерия
-description: W:77 L:48 D:2 Bonus ✅ 46%
+description: W:77 L:48 D:2 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ❌ 6 - 16 **KEPLER\-442 b**
 date: 2026-12-14T18:25:53.000Z
@@ -17,7 +17,7 @@ date: 2026-12-14T18:25:53.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |

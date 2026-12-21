@@ -1,6 +1,6 @@
 ---
 title: ​KEPLER-442 b
-description: W:61 L:26 D:6 Bonus ✅ 40%
+description: W:61 L:26 D:6 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ❌ 9 - 22 **Terran empire**
 date: 2026-12-21T09:05:49.000Z
@@ -15,7 +15,7 @@ date: 2026-12-21T09:05:49.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |

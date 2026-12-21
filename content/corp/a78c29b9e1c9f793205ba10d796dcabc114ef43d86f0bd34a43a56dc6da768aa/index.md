@@ -1,6 +1,6 @@
 ---
 title: ​Warriorlords
-description: W:92 L:39 D:1 Bonus ✅ 50%
+description: W:92 L:39 D:1 Bonus ❌ 50%
 image: ./favicon.png
 Summary: ✅ 31 - 2 **Dark Monarchs**
 date: 2026-12-14T18:50:55.000Z
@@ -18,7 +18,7 @@ ith the Titans of Terror.
 <br>
 
 ### [Discord](https://discord.gg/2HZBvzmbtx)
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 50%
 
 | Statistic | Value |
 | --- | --- |
