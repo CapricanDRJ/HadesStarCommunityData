@@ -1,6 +1,6 @@
 ---
 title: ​Legion Prime
-description: W:34 L:28 D:0 Bonus ✅ 42%
+description: W:34 L:28 D:0 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ✅ 31 - 3 **Hexacropians**
 date: 2026-12-14T04:24:44.000Z
@@ -17,7 +17,7 @@ S!
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |
