@@ -1,6 +1,6 @@
 ---
 title: ​Españoles
-description: W:85 L:108 D:1 Bonus ✅ 54%
+description: W:85 L:108 D:1 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ❌ 0 - 13 **ДИВЕРСАНТЫ**
 date: 2026-12-21T06:50:39.000Z
@@ -19,7 +19,7 @@ Discord obligatorio: KAguMmM
 <br>
 
 ### [Discord](https://discord.gg/KAguMmM)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

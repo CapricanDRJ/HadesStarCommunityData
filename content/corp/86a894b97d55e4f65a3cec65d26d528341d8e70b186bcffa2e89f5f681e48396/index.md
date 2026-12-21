@@ -1,6 +1,6 @@
 ---
 title: ​Stella☆Glow
-description: W:107 L:44 D:1 Bonus ✅ 52%
+description: W:107 L:44 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 26 - 14 **Imperium XIII**
 date: 2026-12-14T15:15:35.000Z
@@ -29,7 +29,7 @@ Discord required for WS.
 <br>
 
 ### [Discord](https://discord.gg/uhka53GbmX)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
