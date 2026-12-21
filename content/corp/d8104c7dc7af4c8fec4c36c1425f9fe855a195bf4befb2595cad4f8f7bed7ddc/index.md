@@ -1,6 +1,6 @@
 ---
 title: ​Nearland Ind
-description: W:202 L:89 D:0 Bonus ✅ 60%
+description: W:202 L:89 D:0 Bonus ❌ 20%
 image: ./favicon.png
 Summary: ❌ 6 - 13 **Stargate Corp**
 date: 2026-12-19T18:52:26.000Z
@@ -22,7 +22,7 @@ FS2 - Closed
 <br>
 
 ### [Discord](https://discord.gg/vPsNNxs)
-### Whitestar Bonus ✅ 60%
+### Whitestar Bonus ❌ 20%
 
 | Statistic | Value |
 | --- | --- |
