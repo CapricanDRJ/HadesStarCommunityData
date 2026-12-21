@@ -1,6 +1,6 @@
 ---
 title: ​Tuatha De Danan
-description: W:147 L:33 D:0 Bonus ✅ 54%
+description: W:147 L:33 D:0 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ✅ 26 - 0 **六大天神**
 date: 2026-12-14T11:25:13.000Z
@@ -17,7 +17,7 @@ rk Red Stars. (First Language: English)
 <br>
 
 ### [Discord](https://discord.gg/zeDuYzkCzk)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,9 +1,9 @@
 ---
 title: ​Spacekill
-description: W:8 L:19 D:3 Bonus ❌ 7%
+description: W:8 L:20 D:3 Bonus ❌ 7%
 image: ./favicon.png
-Summary: ❌ 3 - 27 **Terransubempire**
-date: 2026-12-15T14:52:26.000Z
+Summary: ❌ 8 - 11 **Bunker**
+date: 2026-12-21T12:21:04.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-12-15T14:52:26.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1111 🔻  (-10)|
-| ELO Competitive | 1259 🔻  (-16)|
-| Total Matches | 30 |
+| ELO Regular | 1096 🔻  (-14)|
+| ELO Competitive | 1252 🔻  (-7)|
+| Total Matches | 31 |
 | Wins | 8 |
-| Losses | 19 |
+| Losses | 20 |
 | Draws | 3 |
 | Streak Record | 2 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796914346,1796267114,1795624058,1795180696,1794721736,1794721736,1794219184,1793779419,1793303384,1792848497,1792408879,1792321466,1791958881,1791508588,1791471936,1791045681,1791037268,1790607981,1790604676,1790166377,1790162771,1789730183,1789277778,1788837925,1787871768,1787295219,1786840947,1786389375,1785956443,1785522304];
+        let timestamps = [1797423664,1796914346,1796267114,1795624058,1795180696,1794721736,1794721736,1794219184,1793779419,1793303384,1792848497,1792408879,1792321466,1791958881,1791508588,1791471936,1791045681,1791037268,1790607981,1790604676,1790166377,1790162771,1789730183,1789277778,1788837925,1787871768,1787295219,1786840947,1786389375,1785956443,1785522304];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/21 | 8-11 | [Bunker](https://ws.tsl.rocks/corp/583eeb4aaa577ce5d9806fc637f83d7c02b2a29fa2d47eb38fd658be8ef93588/) |
 | ❌ | 2026/12/15 | 3-27 | [Terransubempire](https://ws.tsl.rocks/corp/b547cf6d4375fc9684831cdea7c28332df2e723cb5de9365905fa3af3bbb578f/) |
 | ❌ | 2026/12/08 | 0-11 | [Solar Corp](https://ws.tsl.rocks/corp/48dd63558cbd127dff205a3b4ae83bcd3885cf35d1797c558dd1ec0339e04264/) |
 | ❌ | 2026/11/30 | 3-26 | [Лютые](https://ws.tsl.rocks/corp/c9ffc70c2dcbfe9eaa3387645d404d9227b173de066bf09e0493d83aa4c9f053/) |
@@ -178,5 +179,5 @@ Corporation ID: a27767cf8d4e8b2930810afa2fce8a73f0d2d633033a0302f931b7fdde31f780
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797346346"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797855664"></span>
 </div>
