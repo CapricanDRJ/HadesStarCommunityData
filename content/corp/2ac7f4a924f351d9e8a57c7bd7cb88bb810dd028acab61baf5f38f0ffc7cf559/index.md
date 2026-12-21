@@ -1,9 +1,9 @@
 ---
 title: ​Regulus
-description: W:49 L:15 D:0 Bonus ❌ 16%
+description: W:50 L:15 D:0 Bonus ✅ 52%
 image: ./favicon.png
-Summary: ✅ 29 - 0 **Hamburg AG 2**
-date: 2026-12-02T03:09:58.000Z
+Summary: ✅ 23 - 9 **Hexacropians**
+date: 2026-12-21T03:35:24.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -18,18 +18,18 @@ br>●リリース<br>🟣CdS天文台<br>Regulus活動期間2019.08〜2024.09
 <br>
 
 ### [Discord](https://discord.gg/3WAXnPcaNe)
-### Whitestar Bonus ❌ 16%
+### Whitestar Bonus ✅ 52%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1522 🔺  (3)|
-| ELO Competitive | 1735 🔺  (3)|
-| Total Matches | 64 |
-| Wins | 49 |
+| ELO Regular | 1526 🔺  (4)|
+| ELO Competitive | 1751 🔺  (17)|
+| Total Matches | 65 |
+| Wins | 50 |
 | Losses | 15 |
 | Draws | 0 |
-| Streak | 41 |
-| Streak Record | 41 |
+| Streak | 42 |
+| Streak Record | 42 |
 | Flagship | 11 |
 
 ---
@@ -48,7 +48,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795748998,1794707020,1793332228,1793264612,1790820367,1789610639,1788480991,1787717638,1785889753,1784679910,1783467360,1782278837,1781157562,1780021677,1778801519,1777613294,1776388091,1775188432,1773883908,1772764503,1771549563,1770333979,1769135713,1767991272,1766792505,1766105355,1765514969,1764302243,1763223339,1761821128,1760782924,1759337679,1758299836,1756963122,1755838948,1754552812,1753521248,1752128818,1749727274,1747281565,1744686252,1725622582,1725600347,1724848807,1722852807,1722767159,1718003470,1713600980,1711769890,1706320537,1705213746,1705205033,1704543896,1704523162,1703904107,1703892088,1703340930,1703319590,1702697289,1701459646,1700906034,1700230403,1699640034,1698990313];
+        let timestamps = [1797392124,1795748998,1794707020,1793332228,1793264612,1790820367,1789610639,1788480991,1787717638,1785889753,1784679910,1783467360,1782278837,1781157562,1780021677,1778801519,1777613294,1776388091,1775188432,1773883908,1772764503,1771549563,1770333979,1769135713,1767991272,1766792505,1766105355,1765514969,1764302243,1763223339,1761821128,1760782924,1759337679,1758299836,1756963122,1755838948,1754552812,1753521248,1752128818,1749727274,1747281565,1744686252,1725622582,1725600347,1724848807,1722852807,1722767159,1718003470,1713600980,1711769890,1706320537,1705213746,1705205033,1704543896,1704523162,1703904107,1703892088,1703340930,1703319590,1702697289,1701459646,1700906034,1700230403,1699640034,1698990313];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -137,6 +137,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 | Opponent | Wins | Losses | Draws | Total Matches |
 | --- | --- | --- | --- | --- |
+| [Hexacropians](https://ws.tsl.rocks/corp/1663ae68266882a1c09b5a4e5a16b97770e86390b7af7bcfc66b46213334a3a2/) | 2 | 0 | 0 | 2 |
 | [大舰队がな](https://ws.tsl.rocks/corp/31c613a73fedabefb27a1d68ac5b662b294e86a0afaaddec87084b04d7791dbc/) | 2 | 0 | 0 | 2 |
 | [Españoles](https://ws.tsl.rocks/corp/cf66069ff643cba9698afa591edab643607ea729973280dac06b6ea7e61e5ee2/) | 2 | 0 | 0 | 2 |
 | [BRhue](https://ws.tsl.rocks/corp/cf382c812409b617906f693517aebeee55e827f37c20a515ff23810e49d6310d/) | 2 | 0 | 0 | 2 |
@@ -150,6 +151,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/21 | 23-9 | [Hexacropians](https://ws.tsl.rocks/corp/1663ae68266882a1c09b5a4e5a16b97770e86390b7af7bcfc66b46213334a3a2/) |
 | ✅ | 2026/12/02 | 29-0 | [Hamburg AG 2](https://ws.tsl.rocks/corp/d4075195191cabef801494d3accc0e6cc8c09f534fd9203f6e43c9930acffa56/) |
 | ✅ | 2026/11/20 | 39-0 | [大舰队がな](https://ws.tsl.rocks/corp/31c613a73fedabefb27a1d68ac5b662b294e86a0afaaddec87084b04d7791dbc/) |
 | ✅ | 2026/11/04 | 19-3 | [Red Star](https://ws.tsl.rocks/corp/779114322d677f05c7451cf2323327bd6ff62ec9513ba922e38578b0813f3bad/) |
@@ -221,5 +223,5 @@ Corporation ID: 2ac7f4a924f351d9e8a57c7bd7cb88bb810dd028acab61baf5f38f0ffc7cf559
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796180998"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797824124"></span>
 </div>

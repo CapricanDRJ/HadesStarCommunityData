@@ -1,9 +1,9 @@
 ---
 title: ​Cosmosia
-description: W:15 L:6 D:0 Bonus ❌ 8%
+description: W:15 L:6 D:1 Bonus ❌ 8%
 image: ./favicon.png
-Summary: ✅ 21 - 3 **Lupus Regnum**
-date: 2026-12-13T12:13:23.000Z
+Summary: ↔️ 14 - 14 **Лютые**
+date: 2026-12-21T01:10:14.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,13 +19,12 @@ date: 2026-12-13T12:13:23.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1348 🔺  (9)|
-| ELO Competitive | 1485 🔺  (20)|
-| Total Matches | 21 |
+| ELO Regular | 1353 🔺  (5)|
+| ELO Competitive | 1497 🔺  (11)|
+| Total Matches | 22 |
 | Wins | 15 |
 | Losses | 6 |
-| Draws | 0 |
-| Streak | 2 |
+| Draws | 1 |
 | Streak Record | 5 |
 | Flagship | 0 |
 
@@ -45,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796732003,1796044552,1795533652,1794832869,1794229397,1793625934,1792474673,1791808986,1791199175,1790607981,1789391345,1788183312,1786960830,1785844982,1783418988,1782226256,1781184298,1779707089,1777874367,1774862767,1774214708];
+        let timestamps = [1797383414,1796732003,1796044552,1795533652,1794832869,1794229397,1793625934,1792474673,1791808986,1791199175,1790607981,1789391345,1788183312,1786960830,1785844982,1783418988,1782226256,1781184298,1779707089,1777874367,1774862767,1774214708];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -142,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ↔️ | 2026/12/21 | 14-14 | [Лютые](https://ws.tsl.rocks/corp/c9ffc70c2dcbfe9eaa3387645d404d9227b173de066bf09e0493d83aa4c9f053/) |
 | ✅ | 2026/12/13 | 21-3 | [Lupus Regnum](https://ws.tsl.rocks/corp/5d09edd698e4bd37f80fdeb19605360b985df7035b132f7cf4749dd1390098a9/) |
 | ✅ | 2026/12/05 | 11-3 | [UKR Spase](https://ws.tsl.rocks/corp/e7fccd6d3669688f2a3eabd6b676436018d6566397ab5dab1897d1a2a47f2015/) |
 | ❌ | 2026/11/29 | 3-30 | [Black Pearl FR](https://ws.tsl.rocks/corp/2b852290b8f1d765b15529c7bac7b9b7eacc3ca4f427cbed0a24b2ddfde359e6/) |
@@ -170,5 +170,5 @@ Corporation ID: 56cc90239a46d322efd7150bef2ccf52550d39c7a7c91c8167ab8a3d6239ee38
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797164003"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797815414"></span>
 </div>
