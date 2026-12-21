@@ -1,6 +1,6 @@
 ---
 title: ​HIGH COMMAND
-description: W:123 L:58 D:1 Bonus ✅ 50%
+description: W:123 L:58 D:1 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ❌ 6 - 28 **King's Guard**
 date: 2026-12-19T18:42:25.000Z
@@ -15,7 +15,7 @@ date: 2026-12-19T18:42:25.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |

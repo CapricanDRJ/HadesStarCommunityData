@@ -1,6 +1,6 @@
 ---
 title: ​Continuum
-description: W:236 L:136 D:4 Bonus ❌ 60%
+description: W:236 L:136 D:4 Bonus ❌ 20%
 image: ./favicon.png
 Summary: ❌ 3 - 29 **RELAX CZ/SK**
 date: 2026-12-19T08:25:09.000Z
@@ -19,7 +19,7 @@ S. 18+, English. Discord - apply + RS queue.
 <br>
 
 ### [Discord](https://discord.gg/BaF8Wk9mFp)
-### Whitestar Bonus ❌ 60%
+### Whitestar Bonus ❌ 20%
 
 | Statistic | Value |
 | --- | --- |
