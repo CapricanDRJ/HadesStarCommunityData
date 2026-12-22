@@ -1,9 +1,9 @@
 ---
 title: ​长安三万里
-description: W:2 L:10 D:1 Bonus ❌ 5%
+description: W:2 L:11 D:1 Bonus ❌ 5%
 image: ./favicon.png
-Summary: ❌ 0 - 4 **无念无念**
-date: 2026-12-11T11:28:05.000Z
+Summary: ❌ 0 - 3 **烽烟与黎明**
+date: 2026-12-22T10:38:18.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-12-11T11:28:05.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1110 🔻  (-12)|
-| ELO Competitive | 1137 🔻  (-13)|
-| Total Matches | 13 |
+| ELO Regular | 1098 🔻  (-12)|
+| ELO Competitive | 1126 🔻  (-11)|
+| Total Matches | 14 |
 | Wins | 2 |
-| Losses | 10 |
+| Losses | 11 |
 | Draws | 1 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796556485,1795003179,1793635848,1793102946,1792412485,1791711657,1791219906,1790778733,1790329193,1789772741,1789139868,1788094686,1787650337];
+        let timestamps = [1797503898,1796556485,1795003179,1793635848,1793102946,1792412485,1791711657,1791219906,1790778733,1790329193,1789772741,1789139868,1788094686,1787650337];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/22 | 0-3 | [烽烟与黎明](https://ws.tsl.rocks/corp/6c9c6f392ebe58339d364f656c36d113a16af9d5d3e8fab0341a998605458e96/) |
 | ❌ | 2026/12/11 | 0-4 | [无念无念](https://ws.tsl.rocks/corp/0211442f36456adddcdc9049288a425449da9e7c53033e0c93a223ff5301257a/) |
 | ✅ | 2026/11/23 | 1-0 | [新星帝国属－涵空阁集团](https://ws.tsl.rocks/corp/dc506c25c6cee7986f8f1ee7474f9cdbaa70ecd1c627f8f89cb0a478e66d087c/) |
 | ❌ | 2026/11/07 | 0-10 | [Лунный Феникс](https://ws.tsl.rocks/corp/457b7f76314e0ee24752aaf2396afac9027cfbdcca2a9863add962250ccbf389/) |
@@ -160,5 +161,5 @@ Corporation ID: b5f1a7f43d35b5d315ce93e286f24b8d9f23f789fff4060b86dde4c8eecbbbd2
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796988485"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797935898"></span>
 </div>

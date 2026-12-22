@@ -1,9 +1,9 @@
 ---
 title: ​Swarm-Tech Corp
-description: W:0 L:2 D:0 Bonus ❌ 2%
+description: W:0 L:3 D:0 Bonus ❌ 2%
 image: ./favicon.png
-Summary: ❌ 0 - 28 **Tuatha De Danan**
-date: 2026-11-29T18:11:07.000Z
+Summary: ❌ 0 - 5 **Knights of Solo**
+date: 2026-12-22T09:47:55.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-11-29T18:11:07.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1187 🔻  (-2)|
-| ELO Competitive | 1191 🔻  (0)|
-| Total Matches | 2 |
+| ELO Regular | 1173 🔻  (-14)|
+| ELO Competitive | 1180 🔻  (-11)|
+| Total Matches | 3 |
 | Wins | 0 |
-| Losses | 2 |
+| Losses | 3 |
 | Draws | 0 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795543867,1752778415];
+        let timestamps = [1797500875,1795543867,1752778415];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/22 | 0-5 | [Knights of Solo](https://ws.tsl.rocks/corp/ca874c061d1c3941f5931bd0b184d1c32396462f0fad4751e2ae5a9b15b188e5/) |
 | ❌ | 2026/11/29 | 0-28 | [Tuatha De Danan](https://ws.tsl.rocks/corp/7741dbd0c9e7ddbc162e374691cb3346e4bb6600840f7962ec4a4414d5d2f780/) |
 | ❌ | 2025/07/22 | 0-25 | [Winter Star llc](https://ws.tsl.rocks/corp/89b20821cb6e619dced74a6e153a1d3ceafa70b1035fb7d61a6920d375e49f50/) |
 
@@ -143,5 +144,5 @@ Corporation ID: 1e5ddd05e91d22f85928047d933c7d385ebf8feb31d3b1f5a1bc3441e4938c91
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795975867"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797932875"></span>
 </div>
