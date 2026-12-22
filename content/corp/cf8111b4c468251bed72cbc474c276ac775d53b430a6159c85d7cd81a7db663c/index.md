@@ -1,6 +1,6 @@
 ---
 title: ​Vitare Corp
-description: W:1 L:4 D:1 Bonus ❌ 26%
+description: W:1 L:4 D:1 Bonus ❌ 3%
 image: ./favicon.png
 Summary: ❌ 2 - 6 **拼好团**
 date: 2026-12-20T19:39:46.000Z
@@ -15,7 +15,7 @@ date: 2026-12-20T19:39:46.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 26%
+### Whitestar Bonus ❌ 3%
 
 | Statistic | Value |
 | --- | --- |
