@@ -1,6 +1,6 @@
 ---
 title: ​Stellaris
-description: W:45 L:79 D:1 Bonus ✅ 48%
+description: W:45 L:79 D:1 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 10 - 5 **Вселенские 40%**
 date: 2026-12-15T21:43:02.000Z
@@ -15,7 +15,7 @@ N'hésitez pas à venir discuter ou poser vos questions
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
