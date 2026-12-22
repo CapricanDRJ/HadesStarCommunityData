@@ -1,9 +1,9 @@
 ---
 title: ​Bow Down
-description: W:10 L:14 D:0 Bonus ❌ 6%
+description: W:10 L:14 D:1 Bonus ❌ 6%
 image: ./favicon.png
-Summary: ❌ 0 - 26 **华夏舰队**
-date: 2025-10-06T12:14:23.000Z
+Summary: ↔️ 0 - 0 **异星旅人（流浪地球第2分盟）**
+date: 2026-12-22T02:04:00.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,12 +19,12 @@ date: 2025-10-06T12:14:23.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1150 🔻  (-22)|
-| ELO Competitive | 1214 🔻  (-10)|
-| Total Matches | 24 |
+| ELO Regular | 1149 🔻  (-1)|
+| ELO Competitive | 1211 🔻  (-3)|
+| Total Matches | 25 |
 | Wins | 10 |
 | Losses | 14 |
-| Draws | 0 |
+| Draws | 1 |
 | Streak Record | 3 |
 | Flagship | 0 |
 
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1759320863,1759317844,1754421205,1753967850,1753513737,1750161217,1749467346,1748934167,1748445684,1747912587,1747458635,1746991588,1746361445,1745660312,1743635779,1743618830,1742107108,1741635683,1741631140,1741108911,1740630544,1740058045,1739613884,1739072692];
+        let timestamps = [1797473040,1759320863,1759317844,1754421205,1753967850,1753513737,1750161217,1749467346,1748934167,1748445684,1747912587,1747458635,1746991588,1746361445,1745660312,1743635779,1743618830,1742107108,1741635683,1741631140,1741108911,1740630544,1740058045,1739613884,1739072692];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ↔️ | 2026/12/22 | 0-0 | [异星旅人（流浪地球第2分盟）](https://ws.tsl.rocks/corp/9dc08f39359c6ef107f59f385544278a55c72ff4689e9a06a4e639197e7dfac1/) |
 | ❌ | 2025/10/06 | 0-26 | [华夏舰队](https://ws.tsl.rocks/corp/abd6d05a100ffdde2d15abd725a209bfbbf069b60b10ddeac88e88da66191472/) |
 | ❌ | 2025/10/06 | 0-4 | [中华人民共和国](https://ws.tsl.rocks/corp/2acf0be46829b53620f0aa02fc71aaa7e3e9c54d9446951bb26288c05727ae84/) |
 | ❌ | 2025/08/10 | 3-11 | [Lemmejustwin\!](https://ws.tsl.rocks/corp/3df061e37044f80f90566ba046b4e65cf8aaa94927d03f0a134b25de37300899/) |
@@ -166,5 +167,5 @@ Corporation ID: 402b459520fde5ca47dbb493e4f75201464ab1d46cc1b8dad2f321217265bef4
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1759752863"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797905040"></span>
 </div>

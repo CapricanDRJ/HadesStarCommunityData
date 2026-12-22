@@ -1,9 +1,9 @@
 ---
 title: ​异星旅人（流浪地球第2分盟）
-description: W:2 L:11 D:5 Bonus ❌ 6%
+description: W:2 L:11 D:6 Bonus ❌ 6%
 image: ./favicon.png
-Summary: ❌ 0 - 33 **白虹贯日**
-date: 2026-12-16T02:48:24.000Z
+Summary: ↔️ 0 - 0 **Bow Down**
+date: 2026-12-22T02:04:00.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,12 +19,12 @@ date: 2026-12-16T02:48:24.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1118 🔻  (-5)|
-| ELO Competitive | 1150 🔻  (-4)|
-| Total Matches | 18 |
+| ELO Regular | 1119 🔺  (1)|
+| ELO Competitive | 1152 🔺  (3)|
+| Total Matches | 19 |
 | Wins | 2 |
 | Losses | 11 |
-| Draws | 5 |
+| Draws | 6 |
 | Streak Record | 2 |
 | Flagship | 0 |
 
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796957304,1794253620,1792319964,1791615464,1791078421,1789611540,1789172619,1788507579,1787752021,1785605319,1785167198,1784700937,1783825463,1759199471,1756964925,1754578657,1753862316,1753426900];
+        let timestamps = [1797473040,1796957304,1794253620,1792319964,1791615464,1791078421,1789611540,1789172619,1788507579,1787752021,1785605319,1785167198,1784700937,1783825463,1759199471,1756964925,1754578657,1753862316,1753426900];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ↔️ | 2026/12/22 | 0-0 | [Bow Down](https://ws.tsl.rocks/corp/402b459520fde5ca47dbb493e4f75201464ab1d46cc1b8dad2f321217265bef4/) |
 | ❌ | 2026/12/16 | 0-33 | [白虹贯日](https://ws.tsl.rocks/corp/099d8a6a1a96f71e6880717b00f60408e602eee4a4c37ddab363966664b099f9/) |
 | ↔️ | 2026/11/14 | 0-0 | [VALHALLA](https://ws.tsl.rocks/corp/5dc84c56129d08a317ddca9de06937aac5071b542a5abd6aa3ea2b0cca86b0a8/) |
 | ❌ | 2026/10/23 | 0-10 | [星落苑](https://ws.tsl.rocks/corp/6f9fa67d0699c2b71d30145d66e2765594c160992a9fe79a3fb0738eaab2e78c/) |
@@ -165,5 +166,5 @@ Corporation ID: 9dc08f39359c6ef107f59f385544278a55c72ff4689e9a06a4e639197e7dfac1
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797389304"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797905040"></span>
 </div>

@@ -1,6 +1,6 @@
 ---
 title: ​Star Blazers
-description: W:70 L:98 D:3 Bonus ✅ 46%
+description: W:70 L:98 D:3 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ❌ 3 - 17 **Milliways**
 date: 2026-12-20T05:53:24.000Z
@@ -23,7 +23,7 @@ Corp Discord Channel https://discord.gg/bPeyG7RQ5t
 <br>
 
 ### [Discord](https://discord.gg/bPeyG7RQ5t)
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |
