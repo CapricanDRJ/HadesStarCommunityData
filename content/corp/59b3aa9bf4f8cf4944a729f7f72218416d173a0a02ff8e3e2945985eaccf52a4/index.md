@@ -1,9 +1,9 @@
 ---
 title: ​Anarchy G13
-description: W:0 L:5 D:0 Bonus ❌ 3%
+description: W:0 L:6 D:0 Bonus ❌ 3%
 image: ./favicon.png
-Summary: ❌ 0 - 4 **仙女座星雲**
-date: 2026-12-16T10:19:58.000Z
+Summary: ❌ 0 - 5 **宇宙联盟（中国）**
+date: 2026-12-22T13:53:16.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -20,11 +20,11 @@ hitestar or kick
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1145 🔻  (-1)|
-| ELO Competitive | 1146 🔻  (0)|
-| Total Matches | 5 |
+| ELO Regular | 1131 🔻  (-14)|
+| ELO Competitive | 1139 🔻  (-6)|
+| Total Matches | 6 |
 | Wins | 0 |
-| Losses | 5 |
+| Losses | 6 |
 | Draws | 0 |
 | Flagship | 2 |
 
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796984398,1793767406,1707002106,1706065982,1699902345];
+        let timestamps = [1797515596,1796984398,1793767406,1707002106,1706065982,1699902345];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/22 | 0-5 | [宇宙联盟（中国）](https://ws.tsl.rocks/corp/f65e4271e098ff050b7e566effe810ba1757388a6eecf4b818ed6c3502743dec/) |
 | ❌ | 2026/12/16 | 0-4 | [仙女座星雲](https://ws.tsl.rocks/corp/e8532ebca58cb402f027fdb3db24507799f38a7123ef124fae8ab7591dac77bd/) |
 | ❌ | 2026/11/09 | 0-13 | [Extinct Honor](https://ws.tsl.rocks/corp/397dd8d1470363f4474fd0c9564a0eaa50a2ea0e1fccf83244240e73f0b9d39d/) |
 | ❌ | 2024/02/08 | 0-2 | [Eternal empire](https://ws.tsl.rocks/corp/c710661fec52581acc50c1f8a96dfb2dc3e582cf877080c41714526c98cd7193/) |
@@ -147,5 +148,5 @@ Corporation ID: 59b3aa9bf4f8cf4944a729f7f72218416d173a0a02ff8e3e2945985eaccf52a4
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797416398"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797947596"></span>
 </div>

@@ -1,6 +1,6 @@
 ---
 title: ​Likapa
-description: W:286 L:20 D:0 Bonus ✅ 58%
+description: W:286 L:20 D:0 Bonus ❌ 19%
 image: ./favicon.png
 Summary: ❌ 4 - 16 **Spacefleet**
 date: 2026-12-18T12:08:12.000Z
@@ -18,7 +18,7 @@ or></size></b>
 <br>
 
 ### [Discord](https://discord.gg/3CE2zAs)
-### Whitestar Bonus ✅ 58%
+### Whitestar Bonus ❌ 19%
 
 | Statistic | Value |
 | --- | --- |
