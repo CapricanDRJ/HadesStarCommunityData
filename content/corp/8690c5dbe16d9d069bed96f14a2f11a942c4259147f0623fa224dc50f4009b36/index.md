@@ -1,6 +1,6 @@
 ---
 title: ​Кулак
-description: W:50 L:196 D:0 Bonus ✅ 54%
+description: W:50 L:196 D:0 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ❌ 8 - 29 **SNSS**
 date: 2026-12-15T12:17:12.000Z
@@ -17,7 +17,7 @@ date: 2026-12-15T12:17:12.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

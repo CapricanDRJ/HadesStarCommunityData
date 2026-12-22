@@ -1,6 +1,6 @@
 ---
 title: ​Best
-description: W:6 L:47 D:0 Bonus ✅ 50%
+description: W:6 L:47 D:0 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ❌ 3 - 35 **Internationals**
 date: 2026-12-20T12:03:55.000Z
@@ -19,7 +19,7 @@ date: 2026-12-20T12:03:55.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |
