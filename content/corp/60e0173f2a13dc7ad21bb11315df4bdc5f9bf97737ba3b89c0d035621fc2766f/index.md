@@ -1,6 +1,6 @@
 ---
 title: ​SILVER TERRA
-description: W:101 L:71 D:2 Bonus ✅ 48%
+description: W:101 L:71 D:2 Bonus ❌ 48%
 image: ./favicon.png
 Summary: ✅ 7 - 6 **First Legion**
 date: 2026-12-15T00:51:24.000Z
@@ -18,7 +18,7 @@ date: 2026-12-15T00:51:24.000Z
 <br>
 
 ### [Discord](https://discord.gg/https://discord.com/invite/VmBbr8sy)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 48%
 
 | Statistic | Value |
 | --- | --- |
