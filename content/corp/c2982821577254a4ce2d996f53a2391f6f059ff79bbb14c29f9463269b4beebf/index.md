@@ -1,6 +1,6 @@
 ---
 title: ​Curiosity + Cat
-description: W:94 L:77 D:2 Bonus ✅ 50%
+description: W:94 L:77 D:2 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ✅ 13 - 3 **Blood Hounds**
 date: 2026-12-16T09:43:52.000Z
@@ -21,7 +21,7 @@ No Discord!
 ```
 <br>
 
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |

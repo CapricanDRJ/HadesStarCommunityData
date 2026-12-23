@@ -1,6 +1,6 @@
 ---
 title: ​Ark Summit
-description: W:45 L:1 D:0 Bonus ✅ 48%
+description: W:45 L:1 D:0 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 28 - 3 **северный шторм**
 date: 2026-12-16T07:03:41.000Z
@@ -18,7 +18,7 @@ duct yourself appropriately, for we are a highly experienced WS Group
 <br>
 
 ### [Discord](https://discord.gg/teAN7k5Mc7)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

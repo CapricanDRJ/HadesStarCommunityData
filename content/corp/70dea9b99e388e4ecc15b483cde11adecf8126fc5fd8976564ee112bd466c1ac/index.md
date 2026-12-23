@@ -1,6 +1,6 @@
 ---
 title: ​U.N.S.C
-description: W:4 L:8 D:2 Bonus ❌ 
+description: W:4 L:8 D:2 Bonus ❌ 5%
 image: ./favicon.png
 Summary: ❌ 0 - 3 **共联·世界**
 date: 2026-11-27T08:39:55.000Z
@@ -15,7 +15,7 @@ date: 2026-11-27T08:39:55.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 5%
 
 | Statistic | Value |
 | --- | --- |
