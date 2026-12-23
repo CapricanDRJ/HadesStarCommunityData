@@ -1,9 +1,9 @@
 ---
 title: ​Cosmic Astrolog
-description: W:3 L:1 D:1 Bonus ✅ 28%
+description: W:3 L:2 D:1 Bonus ❌ 5%
 image: ./favicon.png
-Summary: ✅ 5 - 2 **Void Blade**
-date: 2026-12-16T16:04:25.000Z
+Summary: ❌ 2 - 10 **Солнечные Ветры**
+date: 2026-12-23T18:14:36.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,15 +15,15 @@ date: 2026-12-16T16:04:25.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 28%
+### Whitestar Bonus ❌ 5%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1237 🔺  (15)|
-| ELO Competitive | 1250 🔺  (14)|
-| Total Matches | 5 |
+| ELO Regular | 1224 🔻  (-13)|
+| ELO Competitive | 1238 🔻  (-12)|
+| Total Matches | 6 |
 | Wins | 3 |
-| Losses | 1 |
+| Losses | 2 |
 | Draws | 1 |
 | Streak Record | 2 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797005065,1796400469,1795792248,1795191211,1794576056];
+        let timestamps = [1797617676,1797005065,1796400469,1795792248,1795191211,1794576056];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/23 | 2-10 | [Солнечные Ветры](https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/) |
 | ✅ | 2026/12/16 | 5-2 | [Void Blade](https://ws.tsl.rocks/corp/c5fe94d2b0619190543803f19aea2f70714f32e99c3461b55728522afb0090cc/) |
 | ❌ | 2026/12/09 | 3-17 | [Deathwatch](https://ws.tsl.rocks/corp/721ab2f79e826f2b11873555f03672f2e792d867532b453e179dc4dd9cf24704/) |
 | ↔️ | 2026/12/02 | 4-4 | [拼好团](https://ws.tsl.rocks/corp/a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a/) |
@@ -147,5 +148,5 @@ Corporation ID: c238c03530574fba94433f9889c7dee830e49de41c0174ae36beeacd7c6b1fd2
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797437065"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798049676"></span>
 </div>

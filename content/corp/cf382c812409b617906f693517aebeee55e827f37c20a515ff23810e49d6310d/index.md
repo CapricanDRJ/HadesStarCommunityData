@@ -1,6 +1,6 @@
 ---
 title: ​BRhue
-description: W:48 L:160 D:1 Bonus ✅ 52%
+description: W:48 L:160 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 34 - 3 **Млечный путь**
 date: 2026-12-16T16:54:30.000Z
@@ -20,7 +20,7 @@ Juntos somos mais fortes.
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
