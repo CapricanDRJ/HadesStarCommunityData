@@ -1,6 +1,6 @@
 ---
 title: ​Critical Mass
-description: W:88 L:42 D:3 Bonus ✅ 50%
+description: W:88 L:42 D:3 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ❌ 21 - 23 **Death Star llc\.**
 date: 2026-12-21T20:21:56.000Z
@@ -15,7 +15,7 @@ date: 2026-12-21T20:21:56.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |
