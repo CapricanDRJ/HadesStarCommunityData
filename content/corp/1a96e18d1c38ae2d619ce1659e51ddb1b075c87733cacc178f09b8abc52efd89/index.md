@@ -1,9 +1,9 @@
 ---
 title: ​Vermilion
-description: W:1 L:6 D:2 Bonus ❌ 4%
+description: W:1 L:7 D:2 Bonus ❌ 4%
 image: ./favicon.png
-Summary: ↔️ 0 - 0 **Galactic Emp 2**
-date: 2026-10-22T01:05:53.000Z
+Summary: ❌ 0 - 6 **仙女座星雲**
+date: 2026-12-23T02:54:24.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -20,11 +20,11 @@ gg/i/27LVznwk
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1144 🔺  (1)|
-| ELO Competitive | 1168 🔺  (1)|
-| Total Matches | 9 |
+| ELO Regular | 1143 🔻  (-1)|
+| ELO Competitive | 1168 🔻  (0)|
+| Total Matches | 10 |
 | Wins | 1 |
-| Losses | 6 |
+| Losses | 7 |
 | Draws | 2 |
 | Flagship | 3 |
 
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1792199153,1789879491,1709446939,1709435824,1703553701,1700935494,1700924972,1699752162,1699255360];
+        let timestamps = [1797562464,1792199153,1789879491,1709446939,1709435824,1703553701,1700935494,1700924972,1699752162,1699255360];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/23 | 0-6 | [仙女座星雲](https://ws.tsl.rocks/corp/e8532ebca58cb402f027fdb3db24507799f38a7123ef124fae8ab7591dac77bd/) |
 | ↔️ | 2026/10/22 | 0-0 | [Galactic Emp 2](https://ws.tsl.rocks/corp/af8e11d9f99113249c47a751e04e2b430f99c974c500124ab156026d5e228218/) |
 | ❌ | 2026/09/25 | 0-25 | [Brethren Court](https://ws.tsl.rocks/corp/58ce9bed114bde298d77f20adf5584e22292e24f89dd59298051b01d66212ad4/) |
 | ❌ | 2024/03/08 | 0-9 | [Red Suns](https://ws.tsl.rocks/corp/4723a7ddfdf84d63bb4a6e897d77183874e4abd0d5f04c8c6470cb3141dd8629/) |
@@ -151,5 +152,5 @@ Corporation ID: 1a96e18d1c38ae2d619ce1659e51ddb1b075c87733cacc178f09b8abc52efd89
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1792631153"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797994464"></span>
 </div>

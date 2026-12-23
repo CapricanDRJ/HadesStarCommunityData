@@ -2,7 +2,7 @@
 layout: page
 title: Top Lose
 description: Hades' Star corporations ranked by last 6 months total losses
-date: 2026-12-23T00:55:29.896Z
+date: 2026-12-23T03:55:30.339Z
 permalink: /lose100/
 searchHidden: true
 ---
