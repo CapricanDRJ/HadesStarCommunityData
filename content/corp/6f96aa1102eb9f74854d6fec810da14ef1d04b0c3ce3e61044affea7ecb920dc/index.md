@@ -1,6 +1,6 @@
 ---
 title: ​северный шторм
-description: W:116 L:89 D:1 Bonus ✅ 52%
+description: W:116 L:89 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 3 - 28 **Ark Summit**
 date: 2026-12-16T07:03:41.000Z
@@ -16,7 +16,7 @@ date: 2026-12-16T07:03:41.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

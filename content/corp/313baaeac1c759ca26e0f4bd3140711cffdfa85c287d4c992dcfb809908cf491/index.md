@@ -1,6 +1,6 @@
 ---
 title: ​Legion
-description: W:87 L:115 D:0 Bonus ✅ 56%
+description: W:87 L:115 D:0 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ✅ 23 - 6 **Ender**
 date: 2026-12-16T03:58:29.000Z
@@ -18,7 +18,7 @@ r>• Legion<br>• Unimatrix Zero<br><br><b>RS7+ | DRS/WS | $➡FS2
 <br>
 
 ### [Discord](https://discord.gg/mA6tbqzS55)
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |

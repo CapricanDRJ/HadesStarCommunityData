@@ -1,6 +1,6 @@
 ---
 title: ​TheBasics
-description: W:169 L:168 D:4 Bonus ✅ 54%
+description: W:169 L:168 D:4 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ❌ 3 - 10 **碧霄殿**
 date: 2026-12-23T01:24:18.000Z
@@ -16,7 +16,7 @@ Just log in and play once per day.
 <br>
 
 ### [Discord](https://discord.gg/pTS382n7ZR)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |
