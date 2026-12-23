@@ -1,9 +1,9 @@
 ---
 title: ​白虹贯日
-description: W:32 L:8 D:0 Bonus ✅ 38%
+description: W:32 L:9 D:0 Bonus ✅ 38%
 image: ./favicon.png
-Summary: ✅ 24 - 1 **AFronteiraFinal**
-date: 2026-12-22T23:14:09.000Z
+Summary: ❌ 0 - 5 **无人深空**
+date: 2026-12-23T12:45:08.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,13 +19,12 @@ date: 2026-12-22T23:14:09.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1407 🔺  (15)|
+| ELO Regular | 1387 🔻  (-21)|
 | ELO Competitive | 1492 🔺  (21)|
-| Total Matches | 40 |
+| Total Matches | 41 |
 | Wins | 32 |
-| Losses | 8 |
+| Losses | 9 |
 | Draws | 0 |
-| Streak | 4 |
 | Streak Record | 7 |
 | Flagship | 0 |
 
@@ -45,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797549249,1796957304,1796394160,1796392057,1795606936,1795169282,1794650248,1794184950,1794184950,1793601906,1793601605,1793147427,1792634920,1792136415,1791607712,1790984997,1790984997,1789963603,1789449924,1788920983,1788416989,1787925541,1787282603,1786785648,1786330486,1785838674,1785822454,1785387113,1785372694,1784896801,1784879681,1784365641,1784311257,1783857907,1783845225,1783407273,1783389552,1782915770,1782898345,1782466029];
+        let timestamps = [1797597908,1797549249,1796957304,1796394160,1796392057,1795606936,1795169282,1794650248,1794184950,1794184950,1793601906,1793601605,1793147427,1792634920,1792136415,1791607712,1790984997,1790984997,1789963603,1789449924,1788920983,1788416989,1787925541,1787282603,1786785648,1786330486,1785838674,1785822454,1785387113,1785372694,1784896801,1784879681,1784365641,1784311257,1783857907,1783845225,1783407273,1783389552,1782915770,1782898345,1782466029];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/23 | 0-5 | [无人深空](https://ws.tsl.rocks/corp/932e5b765751f58f44617f33980535a067e92530b0243b0a983daa4f45dc03fc/) |
 | ✅ | 2026/12/22 | 24-1 | [AFronteiraFinal](https://ws.tsl.rocks/corp/f0c64a4babe1fb017902406f1f331c63129409bccfba868cadc10cf1d064b9d4/) |
 | ✅ | 2026/12/16 | 33-0 | [异星旅人（流浪地球第2分盟）](https://ws.tsl.rocks/corp/9dc08f39359c6ef107f59f385544278a55c72ff4689e9a06a4e639197e7dfac1/) |
 | ✅ | 2026/12/09 | 11-6 | [Red Dawn](https://ws.tsl.rocks/corp/fee852a2530bc5e3cbe5b2a5fdb224d249eeceeb3688cfd71479344181831328/) |
@@ -188,5 +188,5 @@ Corporation ID: 099d8a6a1a96f71e6880717b00f60408e602eee4a4c37ddab363966664b099f9
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797981249"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798029908"></span>
 </div>

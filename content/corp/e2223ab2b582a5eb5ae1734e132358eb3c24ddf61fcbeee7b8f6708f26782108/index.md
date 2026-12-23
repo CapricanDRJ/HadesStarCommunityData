@@ -1,6 +1,6 @@
 ---
 title: ​Galactic Empire
-description: W:66 L:70 D:1 Bonus ✅ 46%
+description: W:66 L:70 D:1 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ✅ 2 - 0 **何为真理**
 date: 2026-12-16T11:03:58.000Z
@@ -19,7 +19,7 @@ will be kicked! Founder: Emperor
 <br>
 
 ### [Discord](https://discord.gg/Red4yqWn3F)
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |
