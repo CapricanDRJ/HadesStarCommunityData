@@ -1,6 +1,6 @@
 ---
 title: ​Тихий Омут
-description: W:214 L:170 D:3 Bonus ✅ 56%
+description: W:214 L:170 D:3 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ❌ 3 - 26 **OPA**
 date: 2026-12-22T14:28:20.000Z
@@ -15,7 +15,7 @@ Only for Russian speakers 🇷🇺
 ```
 <br>
 
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​Red Star
-description: W:94 L:128 D:4 Bonus ✅ 48%
+description: W:94 L:128 D:4 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ❌ 3 - 16 **Austria**
 date: 2026-12-19T09:20:13.000Z
@@ -15,7 +15,7 @@ date: 2026-12-19T09:20:13.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
