@@ -1,9 +1,9 @@
 ---
 title: ​CORE INFLICTION
-description: W:11 L:8 D:0 Bonus ✅ 42%
+description: W:12 L:8 D:0 Bonus ✅ 42%
 image: ./favicon.png
-Summary: ✅ 7 - 3 **何为真理**
-date: 2026-12-22T10:07:56.000Z
+Summary: ✅ 2 - 0 **REAPERS**
+date: 2026-12-22T23:15:00.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -24,14 +24,14 @@ Project for Permanent Peace
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1271 🔺  (15)|
-| ELO Competitive | 1300 🔺  (21)|
-| Total Matches | 19 |
-| Wins | 11 |
+| ELO Regular | 1292 🔺  (21)|
+| ELO Competitive | 1304 🔺  (25)|
+| Total Matches | 20 |
+| Wins | 12 |
 | Losses | 8 |
 | Draws | 0 |
-| Streak | 7 |
-| Streak Record | 7 |
+| Streak | 8 |
+| Streak Record | 8 |
 | Flagship | 6 |
 
 ---
@@ -50,7 +50,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797502076,1796939939,1796905332,1796288736,1796288436,1795696438,1795682022,1795085781,1794477238,1793889602,1793230666,1792667425,1792053504,1791437389,1790835086,1790162771,1789715166,1789225498,1701919177];
+        let timestamps = [1797549300,1797502076,1796939939,1796905332,1796288736,1796288436,1795696438,1795682022,1795085781,1794477238,1793889602,1793230666,1792667425,1792053504,1791437389,1790835086,1790162771,1789715166,1789225498,1701919177];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -146,6 +146,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/22 | 2-0 | [REAPERS](https://ws.tsl.rocks/corp/002d1cec93c525f87fb91bba57f25d636bf977c73b34f16b2eedc4cf04d26ebb/) |
 | ✅ | 2026/12/22 | 7-3 | [何为真理](https://ws.tsl.rocks/corp/862e97c5edefda9591478c11e2d99c48c2f37740e56655e0ef0a9c583ade4507/) |
 | ✅ | 2026/12/15 | 6-0 | [红日初升，其道大光](https://ws.tsl.rocks/corp/1be1009eb158cf7402aa36511acaab9c9400d087f4d4ee443f768ccb6b163921/) |
 | ✅ | 2026/12/15 | 12-0 | [维埃星云氮氢钨钽](https://ws.tsl.rocks/corp/4f76f07e3376e9848983a4effbb2deca1f3d4602a1ed8c0346183dc7a589c40a/) |
@@ -172,5 +173,5 @@ Corporation ID: 3f19dc83ca1c752b1580721e286ad8904ba9035827b1efc238a25d7f62179b62
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797934076"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1797981300"></span>
 </div>
