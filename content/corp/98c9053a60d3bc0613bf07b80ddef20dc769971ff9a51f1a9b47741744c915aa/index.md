@@ -1,6 +1,6 @@
 ---
 title: ​Cerulean Galaxy
-description: W:7 L:10 D:1 Bonus ✅ 32%
+description: W:7 L:10 D:1 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ❌ 0 - 5 **碧霄殿**
 date: 2026-12-24T17:26:43.000Z
@@ -15,7 +15,7 @@ date: 2026-12-24T17:26:43.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 32%
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​63SALVADORES36
-description: W:105 L:114 D:7 Bonus ✅ 50%
+description: W:105 L:114 D:7 Bonus ❌ 15%
 image: ./favicon.png
 Summary: ❌ 0 - 7 **ༀᅗBAR ESTELARᅗༀ**
 date: 2026-12-18T00:47:15.000Z
@@ -25,7 +25,7 @@ Discord: https://discord.gg/wnw8sSwy
 ```
 <br>
 
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ❌ 15%
 
 | Statistic | Value |
 | --- | --- |
