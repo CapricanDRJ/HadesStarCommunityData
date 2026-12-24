@@ -1,6 +1,6 @@
 ---
 title: ​111
-description: W:126 L:68 D:0 Bonus ✅ 52%
+description: W:126 L:68 D:0 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 3 - 28 **Blood Hounds**
 date: 2026-12-23T04:34:30.000Z
@@ -17,7 +17,7 @@ date: 2026-12-23T04:34:30.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
