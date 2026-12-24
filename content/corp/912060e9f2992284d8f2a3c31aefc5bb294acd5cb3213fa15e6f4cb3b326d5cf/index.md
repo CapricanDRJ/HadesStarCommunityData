@@ -1,9 +1,9 @@
 ---
 title: ​OntarioDiligent
-description: W:0 L:1 D:1 Bonus ❌ 4%
+description: W:0 L:2 D:1 Bonus ❌ 4%
 image: ./favicon.png
-Summary: ↔️ 0 - 0 **骊珠洞天**
-date: 2025-12-22T06:37:56.000Z
+Summary: ❌ 0 - 2 **遨游星空 kdy分盟**
+date: 2026-12-24T07:10:47.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -26,11 +26,11 @@ od-family.com
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1178 🔻  (-8)|
-| ELO Competitive | 1188 🔺  (1)|
-| Total Matches | 2 |
+| ELO Regular | 1163 🔻  (-15)|
+| ELO Competitive | 1176 🔻  (-12)|
+| Total Matches | 3 |
 | Wins | 0 |
-| Losses | 1 |
+| Losses | 2 |
 | Draws | 1 |
 | Flagship | 3 |
 
@@ -50,7 +50,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1765953476,1707349355];
+        let timestamps = [1797664247,1765953476,1707349355];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/24 | 0-2 | [遨游星空 kdy分盟](https://ws.tsl.rocks/corp/74a42c9e5b716ea7c784243c029ad5dc1871f6b81692170099efdf8d3f94ba8f/) |
 | ↔️ | 2025/12/22 | 0-0 | [骊珠洞天](https://ws.tsl.rocks/corp/b4d7d82bf1a40a19c41bf51fdc6f938a1b111dfa8869d3008ae91d248485253c/) |
 | ❌ | 2024/02/12 | 0-18 | [First Legion](https://ws.tsl.rocks/corp/19925189a09925ee428220f600fcf721d71905103c1af9e2aa8e7e3b171a1a38/) |
 
@@ -150,5 +151,5 @@ Corporation ID: 912060e9f2992284d8f2a3c31aefc5bb294acd5cb3213fa15e6f4cb3b326d5cf
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1766385476"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798096247"></span>
 </div>

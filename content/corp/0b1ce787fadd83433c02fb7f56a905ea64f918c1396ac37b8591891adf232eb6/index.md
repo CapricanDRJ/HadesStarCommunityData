@@ -1,6 +1,6 @@
 ---
 title: ​Kelebra
-description: W:82 L:74 D:2 Bonus ✅ 48%
+description: W:82 L:74 D:2 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 43 - 0 **Ark**
 date: 2026-12-17T07:37:31.000Z
@@ -17,7 +17,7 @@ date: 2026-12-17T07:37:31.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
