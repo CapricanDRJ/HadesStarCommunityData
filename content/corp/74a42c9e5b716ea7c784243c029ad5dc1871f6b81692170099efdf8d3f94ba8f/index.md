@@ -1,9 +1,9 @@
 ---
 title: ​遨游星空 kdy分盟
-description: W:14 L:21 D:1 Bonus ✅ 40%
+description: W:15 L:21 D:1 Bonus ✅ 40%
 image: ./favicon.png
-Summary: ✅ 2 - 0 **\-time\-**
-date: 2026-12-18T18:22:39.000Z
+Summary: ✅ 3 - 0 **使命白星**
+date: 2026-12-24T06:25:38.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -25,12 +25,13 @@ date: 2026-12-18T18:22:39.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1154 🔺  (17)|
-| ELO Competitive | 1232 🔺  (14)|
-| Total Matches | 36 |
-| Wins | 14 |
+| ELO Regular | 1170 🔺  (16)|
+| ELO Competitive | 1251 🔺  (19)|
+| Total Matches | 37 |
+| Wins | 15 |
 | Losses | 21 |
 | Draws | 1 |
+| Streak | 2 |
 | Streak Record | 6 |
 | Flagship | 2 |
 
@@ -50,7 +51,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797186159,1797167299,1769323215,1767290616,1721193973,1718828117,1713994982,1713976240,1713355180,1713355160,1712771839,1712771829,1712167703,1711733729,1711669223,1711210399,1711183052,1710750763,1710721843,1710239284,1710191216,1709714677,1709661781,1709133839,1708689111,1708222230,1708216738,1707605526,1707400132,1706984676,1706966779,1706522094,1706521581,1700242728,1700235814,1699018257];
+        let timestamps = [1797661538,1797186159,1797167299,1769323215,1767290616,1721193973,1718828117,1713994982,1713976240,1713355180,1713355160,1712771839,1712771829,1712167703,1711733729,1711669223,1711210399,1711183052,1710750763,1710721843,1710239284,1710191216,1709714677,1709661781,1709133839,1708689111,1708222230,1708216738,1707605526,1707400132,1706984676,1706966779,1706522094,1706521581,1700242728,1700235814,1699018257];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -148,6 +149,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/24 | 3-0 | [使命白星](https://ws.tsl.rocks/corp/88e828c55c07286950a3296b00ca2a7a9cc2f1a0139e9cf4c6e54229f821e952/) |
 | ✅ | 2026/12/18 | 2-0 | [\-time\-](https://ws.tsl.rocks/corp/d43dc9815bb9001b28ccdc0a3832a90c4851ea73dbaddc8f5afac4f867e97343/) |
 | ❌ | 2026/12/18 | 0-12 | [Солнечные Ветры](https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/) |
 | ❌ | 2026/01/30 | 0-14 | [Empire of Light](https://ws.tsl.rocks/corp/5ca200f11c7f9dedf112be9585982247820f97c82868bacb956c0ef8d19262bc/) |
@@ -191,5 +193,5 @@ Corporation ID: 74a42c9e5b716ea7c784243c029ad5dc1871f6b81692170099efdf8d3f94ba8f
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797618159"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798093538"></span>
 </div>

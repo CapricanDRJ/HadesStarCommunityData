@@ -1,6 +1,6 @@
 ---
 title: ​Слава Украине!
-description: W:232 L:128 D:2 Bonus ✅ 56%
+description: W:232 L:128 D:2 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ❌ 8 - 15 **BlackStar Order**
 date: 2026-12-23T20:14:47.000Z
@@ -18,7 +18,7 @@ date: 2026-12-23T20:14:47.000Z
 <br>
 
 ### [Discord](https://discord.gg/discord.com/invite/fMHDk5sQ)
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |
