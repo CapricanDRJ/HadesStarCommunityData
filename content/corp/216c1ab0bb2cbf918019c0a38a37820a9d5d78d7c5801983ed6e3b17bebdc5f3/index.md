@@ -1,6 +1,6 @@
 ---
 title: ​lonewolf
-description: W:94 L:27 D:3 Bonus ✅ 48%
+description: W:94 L:27 D:3 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 19 - 2 **Слава Украине\!**
 date: 2026-12-17T01:45:13.000Z
@@ -18,7 +18,7 @@ nks
 <br>
 
 ### [Discord](https://discord.gg/bCDnyHe57T)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

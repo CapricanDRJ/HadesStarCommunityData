@@ -1,9 +1,9 @@
 ---
 title: ​老哥最强集团
-description: W:3 L:3 D:1 Bonus ❌ 5%
+description: W:3 L:4 D:1 Bonus ❌ 5%
 image: ./favicon.png
-Summary: ✅ 3 - 1 **甜甜圈**
-date: 2026-10-11T05:21:02.000Z
+Summary: ❌ 0 - 4 **Keltiad**
+date: 2026-12-24T01:15:13.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,13 +19,12 @@ date: 2026-10-11T05:21:02.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1212 🔺  (17)|
-| ELO Competitive | 1221 🔺  (17)|
-| Total Matches | 7 |
+| ELO Regular | 1195 🔻  (-17)|
+| ELO Competitive | 1204 🔻  (-16)|
+| Total Matches | 8 |
 | Wins | 3 |
-| Losses | 3 |
+| Losses | 4 |
 | Draws | 1 |
-| Streak | 2 |
 | Streak Record | 2 |
 | Flagship | 0 |
 
@@ -45,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1791264062,1790805782,1789306006,1788596624,1787986562,1787280200,1786785648];
+        let timestamps = [1797642913,1791264062,1790805782,1789306006,1788596624,1787986562,1787280200,1786785648];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/24 | 0-4 | [Keltiad](https://ws.tsl.rocks/corp/65e85bf371d3816b9fde6543ff13b0911ac57ac916e3a589dbce3b1a95b40618/) |
 | ✅ | 2026/10/11 | 3-1 | [甜甜圈](https://ws.tsl.rocks/corp/b908aab2a29dfae88b897ba94f2fa7e506dd2c754e2fbc8389b8d54e22382557/) |
 | ✅ | 2026/10/05 | 4-0 | [LA SOLEDAD](https://ws.tsl.rocks/corp/86c3fee8ca305211e9ecda79c6d4eb6a3e3cb6849e943b39256c36caea9ffa59/) |
 | ↔️ | 2026/09/18 | 0-0 | [Star Field](https://ws.tsl.rocks/corp/7160932eb85654ce07649c2689bb5b3e5abcbe84175203e4668b2247c11ffb97/) |
@@ -150,5 +150,5 @@ Corporation ID: fe5c86f6244ba283f6eda53890266425eaac76718f542806046dfea045db20e9
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1791696062"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798074913"></span>
 </div>
