@@ -1,6 +1,6 @@
 ---
 title: ​Os Guild
-description: W:19 L:8 D:0 Bonus ❌ 9%
+description: W:19 L:8 D:0 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ❌ 4 - 26 **lonewolf**
 date: 2026-11-30T17:12:41.000Z
@@ -15,7 +15,7 @@ date: 2026-11-30T17:12:41.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 9%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |

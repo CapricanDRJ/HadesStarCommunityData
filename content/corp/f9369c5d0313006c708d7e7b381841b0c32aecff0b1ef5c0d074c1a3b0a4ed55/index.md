@@ -1,6 +1,6 @@
 ---
 title: ​龙的传人
-description: W:48 L:50 D:5 Bonus ❌ 46%
+description: W:48 L:50 D:5 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ✅ 4 - 3 **无人深空**
 date: 2026-12-16T21:52:22.000Z
@@ -15,7 +15,7 @@ date: 2026-12-16T21:52:22.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |
