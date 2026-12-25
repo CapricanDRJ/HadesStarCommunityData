@@ -1,6 +1,6 @@
 ---
 title: ​Spacefleet
-description: W:140 L:124 D:3 Bonus ✅ 58%
+description: W:140 L:124 D:3 Bonus ❌ 19%
 image: ./favicon.png
 Summary: ✅ 16 - 4 **Likapa**
 date: 2026-12-18T12:08:12.000Z
@@ -23,7 +23,7 @@ Discord mandatory. <b>EEpZuWf</b>
 <br>
 
 ### [Discord](https://discord.gg/EEpZuWf)
-### Whitestar Bonus ✅ 58%
+### Whitestar Bonus ❌ 19%
 
 | Statistic | Value |
 | --- | --- |

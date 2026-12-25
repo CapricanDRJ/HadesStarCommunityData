@@ -1,6 +1,6 @@
 ---
 title: ​Z. O. V.
-description: W:135 L:75 D:4 Bonus ✅ 52%
+description: W:135 L:75 D:4 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 15 - 2 **STAR TERROR CZ**
 date: 2026-12-18T12:38:16.000Z
@@ -15,7 +15,7 @@ date: 2026-12-18T12:38:16.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
