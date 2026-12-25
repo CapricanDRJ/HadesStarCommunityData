@@ -1,9 +1,9 @@
 ---
 title: ​萌新集团
-description: W:10 L:8 D:1 Bonus ✅ 32%
+description: W:11 L:8 D:1 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ✅ 11 - 0 **Sunat\.**
-date: 2026-12-20T14:29:12.000Z
+Summary: ✅ 15 - 0 **Red Noobs**
+date: 2026-12-25T14:33:40.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,12 +19,13 @@ date: 2026-12-20T14:29:12.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1221 🔺  (15)|
-| ELO Competitive | 1252 🔺  (16)|
-| Total Matches | 19 |
-| Wins | 10 |
+| ELO Regular | 1233 🔺  (13)|
+| ELO Competitive | 1263 🔺  (11)|
+| Total Matches | 20 |
+| Wins | 11 |
 | Losses | 8 |
 | Draws | 1 |
+| Streak | 2 |
 | Streak Record | 4 |
 | Flagship | 0 |
 
@@ -44,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797344952,1746147794,1745567618,1745054660,1744420001,1743759076,1741936949,1741327355,1740656646,1740145502,1739638230,1737540713,1736604287,1736168519,1735733633,1734550999,1734099978,1733633648,1732994879];
+        let timestamps = [1797777220,1797344952,1746147794,1745567618,1745054660,1744420001,1743759076,1741936949,1741327355,1740656646,1740145502,1739638230,1737540713,1736604287,1736168519,1735733633,1734550999,1734099978,1733633648,1732994879];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/25 | 15-0 | [Red Noobs](https://ws.tsl.rocks/corp/77a15a2a5ecb3dbd333ea491275d2d41c23e39c1744dd9f1c092c5e3306a2e14/) |
 | ✅ | 2026/12/20 | 11-0 | [Sunat\.](https://ws.tsl.rocks/corp/b5e4c85c4fa82637c82ad54be6551a9383eaeb40c8df386d51de2b7fafd6a562/) |
 | ❌ | 2025/05/07 | 0-8 | [QVX](https://ws.tsl.rocks/corp/7332e0f84974c827954677fdba873fd8eaf407e07c4322f503b904a9456b2665/) |
 | ↔️ | 2025/04/30 | 0-0 | [红日初升，其道大光](https://ws.tsl.rocks/corp/1be1009eb158cf7402aa36511acaab9c9400d087f4d4ee443f768ccb6b163921/) |
@@ -166,5 +168,5 @@ Corporation ID: cda6bb5c1bf595967bd6f4a2e94f7c7fcc50df3774ccee7939822c252b9cd224
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797776952"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798209220"></span>
 </div>

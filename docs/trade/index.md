@@ -62,17 +62,6 @@ searchHidden: true
         </tr>
     
         <tr>
-            <td colspan="4">🏷️ Offering</td>
-        </tr>
-        
-                <tr>
-                    <td>10</td>
-                    <td><img src="trade.png" alt="trade"></td>
-                    <td>RS10</td>
-                    <td>230%</td>
-                </tr>
-            
-        <tr>
             <td colspan="4">💰 Wanting</td>
         </tr>
         

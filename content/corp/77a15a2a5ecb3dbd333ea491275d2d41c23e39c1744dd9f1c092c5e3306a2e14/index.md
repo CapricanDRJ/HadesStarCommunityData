@@ -1,9 +1,9 @@
 ---
 title: ​Red Noobs
-description: W:0 L:3 D:0 Bonus ❌ 3%
+description: W:0 L:4 D:0 Bonus ❌ 3%
 image: ./favicon.png
-Summary: ❌ 0 - 5 **Солнечные Ветры**
-date: 2026-12-18T13:08:19.000Z
+Summary: ❌ 0 - 15 **萌新集团**
+date: 2026-12-25T14:33:40.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -26,11 +26,11 @@ Discord:<color=#3c78d8>pECD6CY</color>
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1162 🔻  (-12)|
-| ELO Competitive | 1167 🔻  (-10)|
-| Total Matches | 3 |
+| ELO Regular | 1150 🔻  (-13)|
+| ELO Competitive | 1155 🔻  (-11)|
+| Total Matches | 4 |
 | Wins | 0 |
-| Losses | 3 |
+| Losses | 4 |
 | Draws | 0 |
 | Flagship | 2 |
 
@@ -50,7 +50,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797167299,1788593920,1701746062];
+        let timestamps = [1797777220,1797167299,1788593920,1701746062];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/25 | 0-15 | [萌新集团](https://ws.tsl.rocks/corp/cda6bb5c1bf595967bd6f4a2e94f7c7fcc50df3774ccee7939822c252b9cd224/) |
 | ❌ | 2026/12/18 | 0-5 | [Солнечные Ветры](https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/) |
 | ❌ | 2026/09/10 | 0-4 | [ༀᅗBAR ESTELARᅗༀ](https://ws.tsl.rocks/corp/874716e0cba92e65a541f6751246b0fa1d503d7ee2b00dcde1ab424af30190be/) |
 | ❌ | 2023/12/10 | 0-13 | [TeddisaurusWrex](https://ws.tsl.rocks/corp/88f37fd0ab1f14c7e06af4173800167f8d1f5db4022c1cd42637da431140ef7a/) |
@@ -151,5 +152,5 @@ Corporation ID: 77a15a2a5ecb3dbd333ea491275d2d41c23e39c1744dd9f1c092c5e3306a2e14
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797599299"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798209220"></span>
 </div>

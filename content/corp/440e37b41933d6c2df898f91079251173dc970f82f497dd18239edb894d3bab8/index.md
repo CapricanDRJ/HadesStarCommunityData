@@ -1,6 +1,6 @@
 ---
 title: ​真·理
-description: W:2 L:3 D:0 Bonus ❌ 
+description: W:2 L:3 D:0 Bonus ❌ 5%
 image: ./favicon.png
 Summary: ❌ 0 - 24 **Critical Mass**
 date: 2025-11-08T15:54:44.000Z
@@ -15,7 +15,7 @@ date: 2025-11-08T15:54:44.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 5%
 
 | Statistic | Value |
 | --- | --- |
