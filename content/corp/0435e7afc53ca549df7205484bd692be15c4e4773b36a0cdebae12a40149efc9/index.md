@@ -1,9 +1,9 @@
 ---
 title: ​+SATELLITE•卫星联+
-description: W:12 L:19 D:4 Bonus ❌ 7%
+description: W:12 L:19 D:5 Bonus ❌ 7%
 image: ./favicon.png
-Summary: ❌ 0 - 7 **仙女座星雲**
-date: 2026-12-16T03:15:55.000Z
+Summary: ↔️ 0 - 0 **Suicidal gamerz**
+date: 2026-12-25T00:32:13.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,12 +19,12 @@ date: 2026-12-16T03:15:55.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1167 🔻  (-1)|
-| ELO Competitive | 1220 🔻  (0)|
-| Total Matches | 35 |
+| ELO Regular | 1169 🔺  (1)|
+| ELO Competitive | 1220 🔻  (-1)|
+| Total Matches | 36 |
 | Wins | 12 |
 | Losses | 19 |
-| Draws | 4 |
+| Draws | 5 |
 | Streak Record | 5 |
 | Flagship | 0 |
 
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796958955,1794270888,1793123055,1792379662,1791614476,1791174714,1790141233,1788867363,1787997644,1787541275,1786098992,1785346758,1784811790,1784700036,1784012025,1783579116,1783144392,1781083657,1780034293,1754295598,1753767354,1753321132,1752852033,1752378227,1751822622,1751382119,1750887536,1750366641,1749931631,1749490790,1749048768,1748590814,1748143386,1747594083,1747147243];
+        let timestamps = [1797726733,1796958955,1794270888,1793123055,1792379662,1791614476,1791174714,1790141233,1788867363,1787997644,1787541275,1786098992,1785346758,1784811790,1784700036,1784012025,1783579116,1783144392,1781083657,1780034293,1754295598,1753767354,1753321132,1752852033,1752378227,1751822622,1751382119,1750887536,1750366641,1749931631,1749490790,1749048768,1748590814,1748143386,1747594083,1747147243];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -142,6 +142,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ↔️ | 2026/12/25 | 0-0 | [Suicidal gamerz](https://ws.tsl.rocks/corp/1bd719e8317d6a85b3ab58779e8ef8499748e931f6acd56950f7d411ed4f9843/) |
 | ❌ | 2026/12/16 | 0-7 | [仙女座星雲](https://ws.tsl.rocks/corp/e8532ebca58cb402f027fdb3db24507799f38a7123ef124fae8ab7591dac77bd/) |
 | ❌ | 2026/11/15 | 0-4 | [ParalleL](https://ws.tsl.rocks/corp/b0d15e4f5192e204134729b5923bfc506025455da73f5f107bddc44e5d673b22/) |
 | ↔️ | 2026/11/01 | 0-0 | [Grater U](https://ws.tsl.rocks/corp/0e4162ae372602616761a4d3d17986722b9cc8c4371f9ddeadb3d0d37aace4fa/) |
@@ -184,5 +185,5 @@ Corporation ID: 0435e7afc53ca549df7205484bd692be15c4e4773b36a0cdebae12a40149efc9
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797390955"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798158733"></span>
 </div>
