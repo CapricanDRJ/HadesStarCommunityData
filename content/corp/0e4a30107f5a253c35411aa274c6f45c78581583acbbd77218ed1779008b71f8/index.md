@@ -1,6 +1,6 @@
 ---
 title: ​The Bois
-description: W:7 L:8 D:1 Bonus ✅ 32%
+description: W:7 L:8 D:1 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ✅ 2 - 0 **超新星联盟**
 date: 2026-12-18T02:12:01.000Z
@@ -15,7 +15,7 @@ date: 2026-12-18T02:12:01.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 32%
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |
