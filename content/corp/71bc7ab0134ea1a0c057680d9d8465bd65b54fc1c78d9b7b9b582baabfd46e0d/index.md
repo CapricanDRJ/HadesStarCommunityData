@@ -1,6 +1,6 @@
 ---
 title: ​Ender
-description: W:144 L:123 D:1 Bonus ✅ 58%
+description: W:144 L:123 D:1 Bonus ❌ 19%
 image: ./favicon.png
 Summary: ✅ 28 - 5 **Karanth Corp\.**
 date: 2026-12-18T21:29:15.000Z
@@ -28,7 +28,7 @@ Discord mandatory. <b>EEpZuWf</b>
 <br>
 
 ### [Discord](https://discord.gg/EEpZuWf)
-### Whitestar Bonus ✅ 58%
+### Whitestar Bonus ❌ 19%
 
 | Statistic | Value |
 | --- | --- |
