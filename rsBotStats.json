@@ -209567,4 +209567,10 @@
 {"serverId":"ff3b36757ea8b5e6","user1":"47f2a3d283f41061","user2":"","user3":"","user4":"","rsType":12.5,"timeStamp":1798148002,"queue":1},
 {"serverId":"b9100218a46059b0","user1":"2f7233771c2be5c5","user2":"","user3":"","user4":"","rsType":11.5,"timeStamp":1798153528,"queue":1},
 {"serverId":"0d6ee0808e8d2470","user1":"2a80a3c09587a9b1","user2":"","user3":"","user4":"","rsType":7.5,"timeStamp":1798154539,"queue":1},
-{"serverId":"ff3b36757ea8b5e6","user1":"f7e3215dbba57edb","user2":"","user3":"","user4":"","rsType":12.5,"timeStamp":1798162852,"queue":1}]
+{"serverId":"ff3b36757ea8b5e6","user1":"f7e3215dbba57edb","user2":"","user3":"","user4":"","rsType":12.5,"timeStamp":1798162852,"queue":1},
+{"serverId":"c47e34593bd9e7f0","user1":"7972e161a12ad05d","user2":"","user3":"","user4":"","rsType":10.5,"timeStamp":1798177125,"queue":1},
+{"serverId":"c47e34593bd9e7f0","user1":"7972e161a12ad05d","user2":"","user3":"","user4":"","rsType":11.5,"timeStamp":1798177127,"queue":1},
+{"serverId":"c47e34593bd9e7f0","user1":"d31bfca468e3d7ff","user2":"","user3":"","user4":"","rsType":11.5,"timeStamp":1798177420,"queue":1},
+{"serverId":"c47e34593bd9e7f0","user1":"abb0a1cd4ad37243","user2":"","user3":"","user4":"","rsType":11.5,"timeStamp":1798177429,"queue":1},
+{"serverId":"c47e34593bd9e7f0","user1":"7972e161a12ad05d","user2":"d31bfca468e3d7ff","user3":"abb0a1cd4ad37243","user4":"","rsType":11.5,"timeStamp":1798177429,"queue":0},
+{"serverId":"9701b435ddb9843b","user1":"24560e5802ceb2b4","user2":"","user3":"","user4":"","rsType":11.5,"timeStamp":1798180571,"queue":1}]
