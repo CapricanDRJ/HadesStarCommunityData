@@ -1,6 +1,6 @@
 ---
 title: ​No Orbit©
-description: W:38 L:26 D:0 Bonus ❌ 48%
+description: W:38 L:26 D:0 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 32 - 3 **世外桃源**
 date: 2026-12-18T15:48:38.000Z
@@ -18,7 +18,7 @@ ot prepared to use Discord you will not be joining No Orbit as we now
 <br>
 
 ### [Discord](https://discord.gg/CNh7tUG)
-### Whitestar Bonus ❌ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

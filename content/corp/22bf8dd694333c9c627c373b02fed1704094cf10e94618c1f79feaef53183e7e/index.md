@@ -1,6 +1,6 @@
 ---
 title: ​新?的星际集团?
-description: W:86 L:71 D:10 Bonus ✅ 46%
+description: W:86 L:71 D:10 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ✅ 26 - 4 **ParalleL**
 date: 2026-12-18T17:28:48.000Z
@@ -23,7 +23,7 @@ date: 2026-12-18T17:28:48.000Z
 <br>
 
 ### [Discord](https://discord.gg/新星团总部)
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |
