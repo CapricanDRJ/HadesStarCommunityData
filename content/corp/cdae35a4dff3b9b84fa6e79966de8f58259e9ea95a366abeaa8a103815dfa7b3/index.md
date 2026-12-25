@@ -1,9 +1,9 @@
 ---
 title: ​Grand Mechanism
-description: W:13 L:15 D:1 Bonus ❌ 9%
+description: W:13 L:16 D:1 Bonus ❌ 9%
 image: ./favicon.png
-Summary: ❌ 0 - 33 **Nebulae Traders**
-date: 2026-09-05T15:20:23.000Z
+Summary: ❌ 0 - 26 **HIGH COMMAND**
+date: 2026-12-25T07:27:56.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -24,11 +24,11 @@ Discord:DUbkgw9uMT
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1181 🔻  (-10)|
-| ELO Competitive | 1275 🔻  (-6)|
-| Total Matches | 29 |
+| ELO Regular | 1173 🔻  (-8)|
+| ELO Competitive | 1274 🔻  (-1)|
+| Total Matches | 30 |
 | Wins | 13 |
-| Losses | 15 |
+| Losses | 16 |
 | Draws | 1 |
 | Streak Record | 5 |
 | Flagship | 5 |
@@ -49,7 +49,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1788189623,1787577626,1786889324,1778738124,1773578061,1772800546,1771194145,1770492011,1769849934,1769203626,1769192203,1768520385,1768051664,1766752540,1766747733,1766220722,1765748132,1765266796,1764201893,1761583174,1760623677,1704581769,1704102743,1703306669,1702868600,1702237160,1701598792,1701067439,1700078332];
+        let timestamps = [1797751676,1788189623,1787577626,1786889324,1778738124,1773578061,1772800546,1771194145,1770492011,1769849934,1769203626,1769192203,1768520385,1768051664,1766752540,1766747733,1766220722,1765748132,1765266796,1764201893,1761583174,1760623677,1704581769,1704102743,1703306669,1702868600,1702237160,1701598792,1701067439,1700078332];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -138,6 +138,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 | Opponent | Wins | Losses | Draws | Total Matches |
 | --- | --- | --- | --- | --- |
+| [HIGH COMMAND](https://ws.tsl.rocks/corp/c301e344c877e869eedde9888fe0c1444bdf2c7c7750699fdf80745b983795a2/) | 0 | 2 | 0 | 2 |
 | [imperio galacti](https://ws.tsl.rocks/corp/53a1ca8088f875a7b4ba2199b1059595e3034594188eb4717bc045a64e1dcdd2/) | 1 | 1 | 0 | 2 |
 
 ---
@@ -145,6 +146,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/25 | 0-26 | [HIGH COMMAND](https://ws.tsl.rocks/corp/c301e344c877e869eedde9888fe0c1444bdf2c7c7750699fdf80745b983795a2/) |
 | ❌ | 2026/09/05 | 0-33 | [Nebulae Traders](https://ws.tsl.rocks/corp/bf2f9c50afbe2077dd734f484504f5167ee53a4c7f5315b9ab1cb0ee5620a39f/) |
 | ❌ | 2026/08/29 | 0-28 | [Mosaic](https://ws.tsl.rocks/corp/d250101b49e076429c32c0592d9e908708353313c2a00ad7d540a9fe533418d7/) |
 | ❌ | 2026/08/21 | 0-27 | [Stellaris](https://ws.tsl.rocks/corp/957f987a0920391d39769d5b2540f55eb7102778a12d395599ed7a4a7985e342/) |
@@ -181,5 +183,5 @@ Corporation ID: cdae35a4dff3b9b84fa6e79966de8f58259e9ea95a366abeaa8a103815dfa7b3
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1788621623"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798183676"></span>
 </div>

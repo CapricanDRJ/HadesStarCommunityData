@@ -1,6 +1,6 @@
 ---
 title: ​Polish Pirates
-description: W:75 L:33 D:1 Bonus ✅ 52%
+description: W:75 L:33 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 2 - 25 **STAR TERROR CZ**
 date: 2026-12-18T16:43:43.000Z
@@ -22,7 +22,7 @@ vGfaYFN
 <br>
 
 ### [Discord](https://discord.gg/vGfaYFN)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

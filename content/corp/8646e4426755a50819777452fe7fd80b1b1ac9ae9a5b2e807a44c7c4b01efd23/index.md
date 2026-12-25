@@ -1,6 +1,6 @@
 ---
 title: ​第一序列
-description: W:84 L:79 D:1 Bonus ✅ 54%
+description: W:84 L:79 D:1 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ✅ 8 - 5 **White Dwarf**
 date: 2026-12-18T07:52:49.000Z
@@ -18,7 +18,7 @@ date: 2026-12-18T07:52:49.000Z
 <br>
 
 ### [Discord](https://discord.gg/U7S2BaueGU)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

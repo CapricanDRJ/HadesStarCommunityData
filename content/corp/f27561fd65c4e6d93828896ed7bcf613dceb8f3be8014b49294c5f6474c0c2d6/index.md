@@ -1,6 +1,6 @@
 ---
 title: ​LightsOnTheVoid
-description: W:4 L:0 D:0 Bonus ✅ 30%
+description: W:4 L:0 D:0 Bonus ❌ 5%
 image: ./favicon.png
 Summary: ✅ 6 - 2 **Best UA West**
 date: 2026-12-18T07:52:49.000Z
@@ -15,7 +15,7 @@ date: 2026-12-18T07:52:49.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 30%
+### Whitestar Bonus ❌ 5%
 
 | Statistic | Value |
 | --- | --- |
