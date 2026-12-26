@@ -1,6 +1,6 @@
 ---
 title: ​元素联邦
-description: W:62 L:34 D:1 Bonus ✅ 42%
+description: W:62 L:34 D:1 Bonus ❌ 42%
 image: ./favicon.png
 Summary: ❌ 0 - 37 **中国星际联盟**
 date: 2026-12-20T15:04:15.000Z
@@ -17,7 +17,7 @@ date: 2026-12-20T15:04:15.000Z
 <br>
 
 ### [Discord](https://discord.gg/Q群250502867)
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 42%
 
 | Statistic | Value |
 | --- | --- |
