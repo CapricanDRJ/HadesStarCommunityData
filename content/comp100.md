@@ -2,7 +2,7 @@
 layout: page
 title: Comp ELO
 description: Hades' Star top competitive Elo ranks
-date: 2026-12-26T18:55:30.823Z
+date: 2026-12-26T21:55:30.385Z
 permalink: /comp100/
 searchHidden: true
 ---
