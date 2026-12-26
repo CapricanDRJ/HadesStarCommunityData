@@ -1,6 +1,6 @@
 ---
 title: ​imperio galacti
-description: W:133 L:52 D:2 Bonus ❌ 52%
+description: W:133 L:52 D:2 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 31 - 7 **Halcon español**
 date: 2026-12-19T12:45:34.000Z
@@ -17,7 +17,7 @@ telar, Alfa Omega GuistonRA
 ```
 <br>
 
-### Whitestar Bonus ❌ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​RELAX CZ/SK
-description: W:159 L:158 D:2 Bonus ✅ 54%
+description: W:159 L:158 D:2 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ✅ 5 - 2 **RUS**
 date: 2026-12-19T13:50:42.000Z
@@ -17,7 +17,7 @@ CZ/SK klan,<br>pro vsechny, kteri chteji pohodovou hru<br><br>WS,  RS
 <br>
 
 ### [Discord](https://discord.gg/d3bTgrEYmr)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,9 +1,9 @@
 ---
 title: ​Quantum Mass
-description: W:28 L:13 D:0 Bonus ✅ 36%
+description: W:29 L:13 D:0 Bonus ✅ 38%
 image: ./favicon.png
-Summary: ❌ 4 - 5 **Void Blade**
-date: 2026-12-22T04:47:20.000Z
+Summary: ✅ 20 - 0 **共联·世界**
+date: 2026-12-26T13:10:41.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-12-22T04:47:20.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 36%
+### Whitestar Bonus ✅ 38%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1297 🔻  (-20)|
-| ELO Competitive | 1464 🔺  (9)|
-| Total Matches | 41 |
-| Wins | 28 |
+| ELO Regular | 1310 🔺  (13)|
+| ELO Competitive | 1482 🔺  (18)|
+| Total Matches | 42 |
+| Wins | 29 |
 | Losses | 13 |
 | Draws | 0 |
 | Streak Record | 6 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797482840,1797260149,1796806202,1796661112,1796219352,1796055367,1795562791,1795441441,1794937102,1794917572,1794362383,1794241113,1793712738,1793667990,1793095133,1793092429,1792319354,1792271606,1791732691,1791722173,1791151420,1791149018,1790635622,1790634121,1790051324,1790044716,1789546649,1789532546,1788955999,1788940678,1788365614,1788344883,1787840759,1787832704,1787339682,1787296184,1786798268,1786795564,1786270992,1786265585,1785781596];
+        let timestamps = [1797858641,1797482840,1797260149,1796806202,1796661112,1796219352,1796055367,1795562791,1795441441,1794937102,1794917572,1794362383,1794241113,1793712738,1793667990,1793095133,1793092429,1792319354,1792271606,1791732691,1791722173,1791151420,1791149018,1790635622,1790634121,1790051324,1790044716,1789546649,1789532546,1788955999,1788940678,1788365614,1788344883,1787840759,1787832704,1787339682,1787296184,1786798268,1786795564,1786270992,1786265585,1785781596];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/26 | 20-0 | [共联·世界](https://ws.tsl.rocks/corp/27b93d92a4266844042e082f8205dd0007064f762a2559db1d45c09dde41d0bf/) |
 | ❌ | 2026/12/22 | 4-5 | [Void Blade](https://ws.tsl.rocks/corp/c5fe94d2b0619190543803f19aea2f70714f32e99c3461b55728522afb0090cc/) |
 | ✅ | 2026/12/19 | 28-0 | [\(\_\(\_Vossk\_\)\_\)](https://ws.tsl.rocks/corp/6db23201f00670abe532f02a8fc28e109f95d673ef31ca1df7362c0a6c45dd2f/) |
 | ✅ | 2026/12/14 | 8-3 | [Sunat\.](https://ws.tsl.rocks/corp/b5e4c85c4fa82637c82ad54be6551a9383eaeb40c8df386d51de2b7fafd6a562/) |
@@ -189,5 +190,5 @@ Corporation ID: 44d9c6eeca8ee3bf778e4151cd31aa5ac12fb892236081fc3d7d09271a821f2b
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797914840"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798290641"></span>
 </div>

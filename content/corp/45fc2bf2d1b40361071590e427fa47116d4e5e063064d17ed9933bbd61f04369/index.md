@@ -1,6 +1,6 @@
 ---
 title: ​Deadspace
-description: W:93 L:97 D:0 Bonus ✅ 54%
+description: W:93 L:97 D:0 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ✅ 24 - 3 **Nearland Ind**
 date: 2026-12-19T14:40:48.000Z
@@ -25,7 +25,7 @@ Discord mandatory.  <b>EEpZuWf</b>
 <br>
 
 ### [Discord](https://discord.gg/EEpZuWf)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

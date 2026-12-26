@@ -1,6 +1,6 @@
 ---
 title: ​Omega Alpha
-description: W:138 L:28 D:0 Bonus ✅ 56%
+description: W:138 L:28 D:0 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ✅ 18 - 15 **Deadspace**
 date: 2026-12-19T14:35:47.000Z
@@ -21,7 +21,7 @@ date: 2026-12-19T14:35:47.000Z
 <br>
 
 ### [Discord](https://discord.gg/qx6HrYM223)
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |

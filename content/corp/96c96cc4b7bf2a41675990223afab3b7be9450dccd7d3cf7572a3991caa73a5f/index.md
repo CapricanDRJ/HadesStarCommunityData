@@ -1,6 +1,6 @@
 ---
 title: ​Austria
-description: W:44 L:33 D:1 Bonus ✅ 54%
+description: W:44 L:33 D:1 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ✅ 32 - 1 **\-=FCA=\-**
 date: 2026-12-19T13:45:41.000Z
@@ -22,7 +22,7 @@ UmWZYtn9Hh
 ```
 <br>
 
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |

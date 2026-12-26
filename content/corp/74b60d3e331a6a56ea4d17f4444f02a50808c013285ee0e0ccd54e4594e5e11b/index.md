@@ -1,6 +1,6 @@
 ---
 title: ​русь
-description: W:175 L:88 D:2 Bonus ✅ 60%
+description: W:175 L:88 D:2 Bonus ❌ 20%
 image: ./favicon.png
 Summary: ✅ 15 - 5 **On en a Gros \!**
 date: 2026-12-19T14:25:46.000Z
@@ -17,7 +17,7 @@ date: 2026-12-19T14:25:46.000Z
 <br>
 
 ### [Discord](https://discord.gg/bjmmfFx)
-### Whitestar Bonus ✅ 60%
+### Whitestar Bonus ❌ 20%
 
 | Statistic | Value |
 | --- | --- |

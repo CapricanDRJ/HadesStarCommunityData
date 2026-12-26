@@ -1,9 +1,9 @@
 ---
 title: ​Ainz ooal gown
-description: W:49 L:6 D:0 Bonus ✅ 40%
+description: W:50 L:6 D:0 Bonus ✅ 40%
 image: ./favicon.png
-Summary: ✅ 36 - 0 **General**
-date: 2026-12-19T22:12:47.000Z
+Summary: ✅ 16 - 3 **Sunat\.**
+date: 2026-12-26T13:25:42.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,13 +19,13 @@ date: 2026-12-19T22:12:47.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1530 🔺  (1)|
-| ELO Competitive | 1652 🔺  (3)|
-| Total Matches | 55 |
-| Wins | 49 |
+| ELO Regular | 1534 🔺  (4)|
+| ELO Competitive | 1654 🔺  (2)|
+| Total Matches | 56 |
+| Wins | 50 |
 | Losses | 6 |
 | Draws | 0 |
-| Streak | 15 |
+| Streak | 16 |
 | Streak Record | 21 |
 | Flagship | 0 |
 
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797286367,1796835645,1796306157,1795780532,1795289145,1795027756,1794713627,1794267884,1793664687,1793195200,1792735342,1792283919,1791819202,1791375843,1790890066,1790389576,1789923820,1789405766,1788958102,1788439218,1787940070,1787430155,1786986669,1786553577,1786049833,1785598911,1785155768,1784695230,1784252075,1783801130,1782931721,1782481351,1782040156,1781571268,1781125120,1780660063,1780223221,1779762432,1779314682,1778799116,1778354788,1777918533,1777485913,1777052655,1776609510,1776166973,1775716616,1775273756,1774815606,1774376942,1773941292,1773492434,1773049699,1766905160,1765149245];
+        let timestamps = [1797859542,1797286367,1796835645,1796306157,1795780532,1795289145,1795027756,1794713627,1794267884,1793664687,1793195200,1792735342,1792283919,1791819202,1791375843,1790890066,1790389576,1789923820,1789405766,1788958102,1788439218,1787940070,1787430155,1786986669,1786553577,1786049833,1785598911,1785155768,1784695230,1784252075,1783801130,1782931721,1782481351,1782040156,1781571268,1781125120,1780660063,1780223221,1779762432,1779314682,1778799116,1778354788,1777918533,1777485913,1777052655,1776609510,1776166973,1775716616,1775273756,1774815606,1774376942,1773941292,1773492434,1773049699,1766905160,1765149245];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -143,6 +143,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/26 | 16-3 | [Sunat\.](https://ws.tsl.rocks/corp/b5e4c85c4fa82637c82ad54be6551a9383eaeb40c8df386d51de2b7fafd6a562/) |
 | ✅ | 2026/12/19 | 36-0 | [General](https://ws.tsl.rocks/corp/82f142db6c5d19268a598fa5dc5b7ccf0554422791925a821cd5b839718cf0e6/) |
 | ✅ | 2026/12/14 | 25-4 | [阿尔特拉集团](https://ws.tsl.rocks/corp/b44d9d872fc500197dc86de9d5038463acd771333da46a48b5b55cd33baea1cf/) |
 | ✅ | 2026/12/08 | 24-3 | [龙族之家](https://ws.tsl.rocks/corp/4951f6e13d787e8798ea15bd6893c755a561a89e7946c6b35edcc00353af5e60/) |
@@ -205,5 +206,5 @@ Corporation ID: 9ddbd46282a5ceb0dad9e05cf8434a9afe6398c4d2f3a4d54113fa6298ae6f2d
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797718367"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798291542"></span>
 </div>
