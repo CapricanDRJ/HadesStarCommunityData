@@ -1,6 +1,6 @@
 ---
 title: ​Empire of Hades
-description: W:105 L:46 D:4 Bonus ✅ 48%
+description: W:105 L:46 D:4 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 16 - 5 **BrinySeal**
 date: 2026-12-18T22:09:19.000Z
@@ -15,7 +15,7 @@ date: 2026-12-18T22:09:19.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
