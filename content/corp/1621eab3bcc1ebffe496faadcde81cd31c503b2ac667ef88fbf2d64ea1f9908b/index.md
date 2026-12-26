@@ -1,6 +1,6 @@
 ---
 title: ​IX Легион
-description: W:260 L:58 D:0 Bonus ✅ 60%
+description: W:260 L:58 D:0 Bonus ❌ 20%
 image: ./favicon.png
 Summary: ✅ 19 - 5 **Continuum**
 date: 2026-12-19T08:15:08.000Z
@@ -20,7 +20,7 @@ gy
 <br>
 
 ### [Discord](https://discord.gg/fc2eg8hNJm)
-### Whitestar Bonus ✅ 60%
+### Whitestar Bonus ❌ 20%
 
 | Statistic | Value |
 | --- | --- |
