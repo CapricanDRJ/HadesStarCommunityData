@@ -1,6 +1,6 @@
 ---
 title: ​碧海听潮阁
-description: W:17 L:25 D:6 Bonus ❌ 
+description: W:17 L:25 D:6 Bonus ❌ 7%
 image: ./favicon.png
 Summary: ❌ 0 - 9 **共联·世界**
 date: 2026-03-01T08:04:45.000Z
@@ -15,7 +15,7 @@ date: 2026-03-01T08:04:45.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 7%
 
 | Statistic | Value |
 | --- | --- |
