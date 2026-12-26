@@ -1,6 +1,6 @@
 ---
 title: ​Akatsuki
-description: W:10 L:3 D:0 Bonus ✅ 34%
+description: W:10 L:3 D:0 Bonus ❌ 7%
 image: ./favicon.png
 Summary: ✅ 13 - 0 **拼好团**
 date: 2026-12-19T16:02:08.000Z
@@ -15,7 +15,7 @@ date: 2026-12-19T16:02:08.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 34%
+### Whitestar Bonus ❌ 7%
 
 | Statistic | Value |
 | --- | --- |
