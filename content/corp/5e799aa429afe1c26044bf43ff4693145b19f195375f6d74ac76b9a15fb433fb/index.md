@@ -1,6 +1,6 @@
 ---
 title: ​宇宙聯盟分團
-description: W:0 L:4 D:0 Bonus ❌ 
+description: W:0 L:4 D:0 Bonus ❌ 3%
 image: ./favicon.png
 Summary: ❌ 2 - 3 **Void Blade**
 date: 2026-12-11T13:41:16.000Z
@@ -15,7 +15,7 @@ date: 2026-12-11T13:41:16.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 3%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,9 +1,9 @@
 ---
 title: ​Battlestar Fr
-description: W:15 L:16 D:0 Bonus ❌ 12%
+description: W:16 L:16 D:0 Bonus ✅ 44%
 image: ./favicon.png
-Summary: ✅ 31 - 10 **United Stars**
-date: 2026-11-30T14:17:27.000Z
+Summary: ✅ 10 - 6 **pirates spatial**
+date: 2026-12-27T11:42:38.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -20,18 +20,18 @@ Discord : x9QTsuZ3mg
 <br>
 
 ### [Discord](https://discord.gg/x9QTsuZ3mg)
-### Whitestar Bonus ❌ 12%
+### Whitestar Bonus ✅ 44%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1281 🔺  (19)|
-| ELO Competitive | 1415 🔺  (25)|
-| Total Matches | 31 |
-| Wins | 15 |
+| ELO Regular | 1305 🔺  (24)|
+| ELO Competitive | 1444 🔺  (29)|
+| Total Matches | 32 |
+| Wins | 16 |
 | Losses | 16 |
 | Draws | 0 |
-| Streak | 4 |
-| Streak Record | 4 |
+| Streak | 5 |
+| Streak Record | 5 |
 | Flagship | 7 |
 
 ---
@@ -50,7 +50,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795616247,1793376105,1790750967,1788256313,1786110855,1783463156,1778595725,1776174183,1774814705,1773940991,1771919083,1771387624,1770581846,1768374960,1767808598,1767357612,1766792505,1766093339,1765645672,1759112940,1758454043,1757924587,1757272906,1716565651,1705756168,1704639467,1702727041,1701518848,1701001615,1700409537,1699912974];
+        let timestamps = [1797939758,1795616247,1793376105,1790750967,1788256313,1786110855,1783463156,1778595725,1776174183,1774814705,1773940991,1771919083,1771387624,1770581846,1768374960,1767808598,1767357612,1766792505,1766093339,1765645672,1759112940,1758454043,1757924587,1757272906,1716565651,1705756168,1704639467,1702727041,1701518848,1701001615,1700409537,1699912974];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -139,6 +139,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 | Opponent | Wins | Losses | Draws | Total Matches |
 | --- | --- | --- | --- | --- |
+| [pirates spatial](https://ws.tsl.rocks/corp/3ff4602678e19275d9891fa0d9d34ecd5b9bfaf88bb39e35b30372cac2981a40/) | 1 | 1 | 0 | 2 |
 | [Lost Legion](https://ws.tsl.rocks/corp/451b249473bf36e9f688ffd82a5955f04fc586b1dc545ff81277a4d73af47623/) | 1 | 1 | 0 | 2 |
 | [alienigenas](https://ws.tsl.rocks/corp/1c092f1b0e9645193eac68e27b29b2b9fef39474fd8924495abec6754857a8f9/) | 1 | 1 | 0 | 2 |
 | [Tormenta](https://ws.tsl.rocks/corp/537807f41149f54b040d4f2bc983c7f1fbfa2242ec5566371330e4996e33a195/) | 2 | 0 | 0 | 2 |
@@ -150,6 +151,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/27 | 10-6 | [pirates spatial](https://ws.tsl.rocks/corp/3ff4602678e19275d9891fa0d9d34ecd5b9bfaf88bb39e35b30372cac2981a40/) |
 | ✅ | 2026/11/30 | 31-10 | [United Stars](https://ws.tsl.rocks/corp/312c90cac9a249b2179da8891f78c1a90bd16d0bf3391509d6a3d8e9a35a3d36/) |
 | ✅ | 2026/11/04 | 33-15 | [The Allegiant](https://ws.tsl.rocks/corp/1c4cfbcf7902769aff100297d9174153f4c0528ed07918ba494f763a1315ffc6/) |
 | ✅ | 2026/10/05 | 32-11 | [Lost Legion](https://ws.tsl.rocks/corp/451b249473bf36e9f688ffd82a5955f04fc586b1dc545ff81277a4d73af47623/) |
@@ -188,5 +190,5 @@ Corporation ID: fa82ca5593a431614d1bf5f7c170fee2eeebb55354a86d2d7cd6dd48c4e05edc
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796048247"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798371758"></span>
 </div>

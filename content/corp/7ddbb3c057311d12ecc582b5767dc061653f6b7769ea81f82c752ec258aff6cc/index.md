@@ -1,6 +1,6 @@
 ---
 title: ​Internationals
-description: W:123 L:86 D:0 Bonus ✅ 58%
+description: W:123 L:86 D:0 Bonus ❌ 19%
 image: ./favicon.png
 Summary: ❌ 6 - 18 **Ƭιтαηѕ Ф тєʀʀσƦ**
 date: 2026-12-20T13:29:04.000Z
@@ -18,7 +18,7 @@ S2 donations welcome.
 <br>
 
 ### [Discord](https://discord.gg/gBPEdZt)
-### Whitestar Bonus ✅ 58%
+### Whitestar Bonus ❌ 19%
 
 | Statistic | Value |
 | --- | --- |
