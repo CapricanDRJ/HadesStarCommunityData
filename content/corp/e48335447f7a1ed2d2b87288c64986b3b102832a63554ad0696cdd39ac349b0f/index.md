@@ -1,9 +1,9 @@
 ---
 title: ​Milliways
-description: W:29 L:0 D:0 Bonus ✅ 38%
+description: W:30 L:0 D:0 Bonus ✅ 38%
 image: ./favicon.png
-Summary: ✅ 22 - 6 **Elysium**
-date: 2026-12-27T05:57:12.000Z
+Summary: ✅ 22 - 0 **九州·白星**
+date: 2026-12-27T07:17:17.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,14 +19,14 @@ date: 2026-12-27T05:57:12.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1528 🔺  (13)|
+| ELO Regular | 1534 🔺  (6)|
 | ELO Competitive | 1575 🔺  (22)|
-| Total Matches | 29 |
-| Wins | 29 |
+| Total Matches | 30 |
+| Wins | 30 |
 | Losses | 0 |
 | Draws | 0 |
-| Streak | 29 |
-| Streak Record | 29 |
+| Streak | 30 |
+| Streak Record | 30 |
 | Flagship | 0 |
 
 ---
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797919032,1797319712,1797314004,1796742519,1796715182,1796117236,1796109728,1795500615,1795500315,1794897750,1794897450,1794302720,1794290407,1793689912,1793687810,1793082516,1793081014,1792483082,1792476475,1791889186,1791868763,1791264663,1791264663,1790663253,1790663253,1790068444,1789934769,1789456531,1789237218];
+        let timestamps = [1797923837,1797919032,1797319712,1797314004,1796742519,1796715182,1796117236,1796109728,1795500615,1795500315,1794897750,1794897450,1794302720,1794290407,1793689912,1793687810,1793082516,1793081014,1792483082,1792476475,1791889186,1791868763,1791264663,1791264663,1790663253,1790663253,1790068444,1789934769,1789456531,1789237218];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -143,6 +143,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/27 | 22-0 | [九州·白星](https://ws.tsl.rocks/corp/1ece3c742f5a63f10019098583abc17ef0a392394933e56e5c657f4f0b920820/) |
 | ✅ | 2026/12/27 | 22-6 | [Elysium](https://ws.tsl.rocks/corp/d29949a00f7b1588ef5b9c7b7ca61c20fad0439b4d887721f32fbe9f018e11f1/) |
 | ✅ | 2026/12/20 | 8-7 | [СОЮЗ](https://ws.tsl.rocks/corp/068cec010bfee0723895562d4bf580b93628758a762b6918d384fef632d281ab/) |
 | ✅ | 2026/12/20 | 17-3 | [Star Blazers](https://ws.tsl.rocks/corp/f179acb7b919d9d3185f1fcd66bb17d5e257feab5039bcbf6efb5c8cd6f5c057/) |
@@ -179,5 +180,5 @@ Corporation ID: e48335447f7a1ed2d2b87288c64986b3b102832a63554ad0696cdd39ac349b0f
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1798351032"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798355837"></span>
 </div>

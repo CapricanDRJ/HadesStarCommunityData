@@ -1,6 +1,6 @@
 ---
 title: ​Star Wars
-description: W:45 L:26 D:1 Bonus ✅ 54%
+description: W:45 L:26 D:1 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ✅ 25 - 12 **Imperium XIII**
 date: 2026-12-20T08:53:38.000Z
@@ -18,7 +18,7 @@ WhatsApp: <color=#00FFFF>034 99879-2012</color>
 ```
 <br>
 
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |
