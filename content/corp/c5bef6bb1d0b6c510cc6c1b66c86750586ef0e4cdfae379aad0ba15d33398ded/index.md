@@ -1,9 +1,9 @@
 ---
 title: ​sound round
-description: W:1 L:8 D:0 Bonus ❌ 5%
+description: W:1 L:9 D:0 Bonus ❌ 5%
 image: ./favicon.png
-Summary: ✅ 5 - 0 **Highlife**
-date: 2026-12-12T04:17:23.000Z
+Summary: ❌ 3 - 36 **lonewolf**
+date: 2026-12-27T03:52:03.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-12-12T04:17:23.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1127 🔺  (6)|
-| ELO Competitive | 1191 🔺  (22)|
-| Total Matches | 9 |
+| ELO Regular | 1124 🔻  (-3)|
+| ELO Competitive | 1191 🔻  (-1)|
+| Total Matches | 10 |
 | Wins | 1 |
-| Losses | 8 |
+| Losses | 9 |
 | Draws | 0 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796617043,1791143310,1788835823,1783024530,1782565168,1782121693,1779454988,1776404312,1773172478];
+        let timestamps = [1797911523,1796617043,1791143310,1788835823,1783024530,1782565168,1782121693,1779454988,1776404312,1773172478];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/27 | 3-36 | [lonewolf](https://ws.tsl.rocks/corp/216c1ab0bb2cbf918019c0a38a37820a9d5d78d7c5801983ed6e3b17bebdc5f3/) |
 | ✅ | 2026/12/12 | 5-0 | [Highlife](https://ws.tsl.rocks/corp/e667e116808de19118853c1729815a3431a83531f951514ab8aa77a345cc8e40/) |
 | ❌ | 2026/10/09 | 3-35 | [红色太阳](https://ws.tsl.rocks/corp/8090de72c41a6255b4ffbcbfc8d591d6972c059836eabe4f57ce55a28dfb41fb/) |
 | ❌ | 2026/09/13 | 2-15 | [BRASIL ACADEMY](https://ws.tsl.rocks/corp/cabc8229ee9053cfa3496208bd29c60cd71cda89c5e723fc236fff61a95c2b83/) |
@@ -150,5 +151,5 @@ Corporation ID: c5bef6bb1d0b6c510cc6c1b66c86750586ef0e4cdfae379aad0ba15d33398ded
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797049043"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798343523"></span>
 </div>

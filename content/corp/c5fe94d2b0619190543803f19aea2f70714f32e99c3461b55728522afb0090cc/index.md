@@ -1,9 +1,9 @@
 ---
 title: ​Void Blade
-description: W:3 L:2 D:0 Bonus ✅ 28%
+description: W:3 L:2 D:1 Bonus ✅ 28%
 image: ./favicon.png
-Summary: ✅ 5 - 4 **Quantum Mass**
-date: 2026-12-22T04:47:20.000Z
+Summary: ↔️ 3 - 3 **拼好团**
+date: 2026-12-27T05:22:09.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,12 +19,12 @@ date: 2026-12-22T04:47:20.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1217 🔺  (20)|
-| ELO Competitive | 1228 🔺  (25)|
-| Total Matches | 5 |
+| ELO Regular | 1217 🔺  (1)|
+| ELO Competitive | 1230 🔺  (2)|
+| Total Matches | 6 |
 | Wins | 3 |
 | Losses | 2 |
-| Draws | 0 |
+| Draws | 1 |
 | Streak Record | 2 |
 | Flagship | 0 |
 
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797482840,1797005065,1796564476,1796128648,1795673914];
+        let timestamps = [1797916929,1797482840,1797005065,1796564476,1796128648,1795673914];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ↔️ | 2026/12/27 | 3-3 | [拼好团](https://ws.tsl.rocks/corp/a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a/) |
 | ✅ | 2026/12/22 | 5-4 | [Quantum Mass](https://ws.tsl.rocks/corp/44d9c6eeca8ee3bf778e4151cd31aa5ac12fb892236081fc3d7d09271a821f2b/) |
 | ❌ | 2026/12/16 | 2-5 | [Cosmic Astrolog](https://ws.tsl.rocks/corp/c238c03530574fba94433f9889c7dee830e49de41c0174ae36beeacd7c6b1fd2/) |
 | ✅ | 2026/12/11 | 3-2 | [宇宙聯盟分團](https://ws.tsl.rocks/corp/5e799aa429afe1c26044bf43ff4693145b19f195375f6d74ac76b9a15fb433fb/) |
@@ -147,5 +148,5 @@ Corporation ID: c5fe94d2b0619190543803f19aea2f70714f32e99c3461b55728522afb0090cc
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797914840"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798348929"></span>
 </div>

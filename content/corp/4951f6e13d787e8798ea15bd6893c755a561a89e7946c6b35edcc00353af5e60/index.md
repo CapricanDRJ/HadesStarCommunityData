@@ -1,9 +1,9 @@
 ---
 title: ​龙族之家
-description: W:15 L:41 D:1 Bonus ❌ 9%
+description: W:16 L:41 D:1 Bonus ✅ 38%
 image: ./favicon.png
-Summary: ❌ 3 - 24 **Ainz ooal gown**
-date: 2026-12-08T13:55:57.000Z
+Summary: ✅ 3 - 0 **Alpha Galaxy**
+date: 2026-12-27T06:25:57.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-12-08T13:55:57.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 9%
+### Whitestar Bonus ✅ 38%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1089 🔻  (-2)|
-| ELO Competitive | 1144 🔻  (-2)|
-| Total Matches | 57 |
-| Wins | 15 |
+| ELO Regular | 1108 🔺  (19)|
+| ELO Competitive | 1161 🔺  (17)|
+| Total Matches | 58 |
+| Wins | 16 |
 | Losses | 41 |
 | Draws | 1 |
 | Streak Record | 4 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796306157,1789579395,1788308841,1787714797,1786137013,1785598936,1784769435,1781224224,1776181095,1773918139,1772360734,1771920285,1771428179,1770985328,1770538573,1770050363,1769577458,1769137515,1768657388,1768216716,1767754222,1767026799,1766552735,1765923589,1765444664,1764946756,1764505791,1764050472,1763999461,1763572762,1763125087,1762646792,1762186486,1761749268,1761283928,1760765797,1759247455,1757037036,1754651077,1753081488,1752496248,1751977373,1750474641,1750021095,1749566284,1749123585,1747361990,1746902036,1746347597,1745903907,1745422781,1744900802,1744468461,1744026630,1743592067,1743094073,1742646582];
+        let timestamps = [1797920757,1796306157,1789579395,1788308841,1787714797,1786137013,1785598936,1784769435,1781224224,1776181095,1773918139,1772360734,1771920285,1771428179,1770985328,1770538573,1770050363,1769577458,1769137515,1768657388,1768216716,1767754222,1767026799,1766552735,1765923589,1765444664,1764946756,1764505791,1764050472,1763999461,1763572762,1763125087,1762646792,1762186486,1761749268,1761283928,1760765797,1759247455,1757037036,1754651077,1753081488,1752496248,1751977373,1750474641,1750021095,1749566284,1749123585,1747361990,1746902036,1746347597,1745903907,1745422781,1744900802,1744468461,1744026630,1743592067,1743094073,1742646582];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -141,6 +141,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/27 | 3-0 | [Alpha Galaxy](https://ws.tsl.rocks/corp/9abcb558e094026cc6bd9a73f98a9d957a5fa21d3c43ea80848419c844a83775/) |
 | ❌ | 2026/12/08 | 3-24 | [Ainz ooal gown](https://ws.tsl.rocks/corp/9ddbd46282a5ceb0dad9e05cf8434a9afe6398c4d2f3a4d54113fa6298ae6f2d/) |
 | ✅ | 2026/09/21 | 3-0 | [GN星际联合](https://ws.tsl.rocks/corp/5c5e3fb05b422a65fb5ccf8f812dfe45d596f644d8a79d01a5889c9d476f20a7/) |
 | ❌ | 2026/09/07 | 0-19 | [Corvus Ind\.](https://ws.tsl.rocks/corp/f99305aca0eca2f37971c97916647c8edd0258de0d30a3de61941700e7fb2c94/) |
@@ -205,5 +206,5 @@ Corporation ID: 4951f6e13d787e8798ea15bd6893c755a561a89e7946c6b35edcc00353af5e60
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796738157"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798352757"></span>
 </div>

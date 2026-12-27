@@ -1,9 +1,9 @@
 ---
 title: ​USSR
-description: W:3 L:4 D:0 Bonus ❌ 11%
+description: W:3 L:5 D:0 Bonus ❌ 11%
 image: ./favicon.png
-Summary: ❌ 0 - 39 **Critical Mass**
-date: 2026-01-27T16:54:21.000Z
+Summary: ❌ 3 - 34 **地球联合**
+date: 2026-12-27T05:31:34.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -22,11 +22,11 @@ date: 2026-01-27T16:54:21.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1195 🔻  (-11)|
-| ELO Competitive | 1208 🔻  (-7)|
-| Total Matches | 7 |
+| ELO Regular | 1188 🔻  (-7)|
+| ELO Competitive | 1205 🔻  (-3)|
+| Total Matches | 8 |
 | Wins | 3 |
-| Losses | 4 |
+| Losses | 5 |
 | Draws | 0 |
 | Flagship | 8 |
 
@@ -46,7 +46,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1769100861,1745294469,1701541393,1701042800,1699830922,1699250854,1698685261];
+        let timestamps = [1797917494,1769100861,1745294469,1701541393,1701042800,1699830922,1699250854,1698685261];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -137,6 +137,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/27 | 3-34 | [地球联合](https://ws.tsl.rocks/corp/600f9edf51df1f1afe62db4c64e95b969ac6824a6a08d1a483beaec015ba2e25/) |
 | ❌ | 2026/01/27 | 0-39 | [Critical Mass](https://ws.tsl.rocks/corp/97748c176e12f022cd0dc7253a1c70aac71ef0e421870edf4555e20d70aa9716/) |
 | ✅ | 2025/04/27 | 33-22 | [Ƭιтαηѕ Ф тєʀʀσƦ](https://ws.tsl.rocks/corp/61696db57416971a365d3034c85eb5815c9ff04c0fbe5fa4be99689883df54af/) |
 | ❌ | 2023/12/07 | 17-34 | [ItBurnsWhenIEMP](https://ws.tsl.rocks/corp/1549586a8e69d1a5b1245b5cf33b7beb241b2343c07d1d800e5a2c4026c06438/) |
@@ -151,5 +152,5 @@ Corporation ID: 775ec12999c2bb5396801268de447d30104b470d9f093ec4afea9c9db71d7690
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1769532861"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798349494"></span>
 </div>

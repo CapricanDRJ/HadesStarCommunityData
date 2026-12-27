@@ -1,6 +1,6 @@
 ---
 title: ​Extinct Honor
-description: W:11 L:0 D:0 Bonus ✅ 32%
+description: W:11 L:0 D:0 Bonus ✅ 34%
 image: ./favicon.png
 Summary: ✅ 23 - 3 **新?的星际集团?**
 date: 2026-12-27T00:46:50.000Z
@@ -15,7 +15,7 @@ date: 2026-12-27T00:46:50.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 32%
+### Whitestar Bonus ✅ 34%
 
 | Statistic | Value |
 | --- | --- |

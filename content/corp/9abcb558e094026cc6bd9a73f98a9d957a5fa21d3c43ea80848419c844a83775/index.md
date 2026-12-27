@@ -1,9 +1,9 @@
 ---
 title: ​Alpha Galaxy
-description: W:0 L:1 D:2 Bonus ❌ 3%
+description: W:0 L:2 D:2 Bonus ❌ 3%
 image: ./favicon.png
-Summary: ↔️ 0 - 0 **清霄阁（防御协会）**
-date: 2026-02-04T11:27:51.000Z
+Summary: ❌ 0 - 3 **龙族之家**
+date: 2026-12-27T06:25:57.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -22,11 +22,11 @@ n always friendly
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1185 🔻  (-1)|
-| ELO Competitive | 1188 🔺  (2)|
-| Total Matches | 3 |
+| ELO Regular | 1166 🔻  (-19)|
+| ELO Competitive | 1172 🔻  (-17)|
+| Total Matches | 4 |
 | Wins | 0 |
-| Losses | 1 |
+| Losses | 2 |
 | Draws | 2 |
 | Flagship | 1 |
 
@@ -46,7 +46,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1769772471,1736063327,1713282237];
+        let timestamps = [1797920757,1769772471,1736063327,1713282237];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -137,6 +137,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/27 | 0-3 | [龙族之家](https://ws.tsl.rocks/corp/4951f6e13d787e8798ea15bd6893c755a561a89e7946c6b35edcc00353af5e60/) |
 | ↔️ | 2026/02/04 | 0-0 | [清霄阁（防御协会）](https://ws.tsl.rocks/corp/a263c037c5b59f1816ad75738a21141c689baee193b386b2ddbbcf79e959612d/) |
 | ❌ | 2025/01/10 | 0-4 | [WhiteSTarfighte](https://ws.tsl.rocks/corp/5693bea442e36f5dbd2e36ed7b4a569f007579198d7ae00bae412c312d311dae/) |
 | ↔️ | 2024/04/21 | 0-0 | [vosk empire 2](https://ws.tsl.rocks/corp/53f71a919dc236f377371961c475a6df846550d5c1a72199b52ecf72d1494701/) |
@@ -147,5 +148,5 @@ Corporation ID: 9abcb558e094026cc6bd9a73f98a9d957a5fa21d3c43ea80848419c844a83775
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1770204471"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798352757"></span>
 </div>
