@@ -1,6 +1,6 @@
 ---
 title: ​繁星一夢
-description: W:24 L:71 D:0 Bonus ✅ 40%
+description: W:24 L:71 D:0 Bonus ✅ 42%
 image: ./favicon.png
 Summary: ✅ 14 - 3 **Bastille FR**
 date: 2026-12-27T09:58:48.000Z
@@ -15,7 +15,7 @@ date: 2026-12-27T09:58:48.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ✅ 42%
 
 | Statistic | Value |
 | --- | --- |
