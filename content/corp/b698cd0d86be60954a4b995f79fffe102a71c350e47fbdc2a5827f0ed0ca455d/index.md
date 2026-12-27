@@ -1,6 +1,6 @@
 ---
 title: ​Stargate Corp
-description: W:208 L:79 D:1 Bonus ✅ 60%
+description: W:208 L:79 D:1 Bonus ❌ 20%
 image: ./favicon.png
 Summary: ✅ 26 - 8 **UAGC**
 date: 2026-12-20T02:18:07.000Z
@@ -18,7 +18,7 @@ ter guesting RS runs<br><br>Discord mandatory to join!
 <br>
 
 ### [Discord](https://discord.gg/sXxSq4KUmm)
-### Whitestar Bonus ✅ 60%
+### Whitestar Bonus ❌ 20%
 
 | Statistic | Value |
 | --- | --- |
