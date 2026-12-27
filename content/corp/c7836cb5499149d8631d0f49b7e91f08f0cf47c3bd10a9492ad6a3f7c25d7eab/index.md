@@ -1,6 +1,6 @@
 ---
 title: ​Hellfire Club
-description: W:131 L:124 D:2 Bonus ✅ 54%
+description: W:131 L:124 D:2 Bonus ✅ 56%
 image: ./favicon.png
 Summary: ✅ 13 - 5 **Hinterm Mond**
 date: 2026-12-27T11:32:38.000Z
@@ -18,7 +18,7 @@ rver. Anfänger willkommen, wir helfen dir gerne! Okt/24
 <br>
 
 ### [Discord](https://discord.gg/https://discord.com/invite/a5t3JQP2hM)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ✅ 56%
 
 | Statistic | Value |
 | --- | --- |

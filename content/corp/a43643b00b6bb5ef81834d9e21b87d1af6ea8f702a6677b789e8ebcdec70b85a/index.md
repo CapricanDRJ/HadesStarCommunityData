@@ -1,6 +1,6 @@
 ---
 title: ​拼好团
-description: W:6 L:4 D:4 Bonus ✅ 32%
+description: W:6 L:4 D:4 Bonus ❌ 6%
 image: ./favicon.png
 Summary: ↔️ 3 - 3 **Void Blade**
 date: 2026-12-27T05:22:09.000Z
@@ -15,7 +15,7 @@ date: 2026-12-27T05:22:09.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 32%
+### Whitestar Bonus ❌ 6%
 
 | Statistic | Value |
 | --- | --- |

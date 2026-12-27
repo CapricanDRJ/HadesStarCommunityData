@@ -1,6 +1,6 @@
 ---
 title: ​Red_Coat_Mafia
-description: W:75 L:72 D:4 Bonus ❌ 16%
+description: W:75 L:72 D:4 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ❌ 24 - 25 **Black Pearl FR**
 date: 2026-12-27T12:27:43.000Z
@@ -18,7 +18,7 @@ ccount inGame to be a member. InGame space is prioritized for running
 <br>
 
 ### [Discord](https://discord.gg/MgcvvsKa8q)
-### Whitestar Bonus ❌ 16%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |
