@@ -1,6 +1,6 @@
 ---
 title: ​Interestelar
-description: W:34 L:3 D:0 Bonus ✅ 36%
+description: W:34 L:3 D:0 Bonus ❌ 8%
 image: ./favicon.png
 Summary: ✅ 28 - 0 **Dark Monarchs**
 date: 2026-12-20T16:54:28.000Z
@@ -17,7 +17,7 @@ enas", nuestra corporación principal
 <br>
 
 ### [Discord](https://discord.gg/B4d7wfghZ4)
-### Whitestar Bonus ✅ 36%
+### Whitestar Bonus ❌ 8%
 
 | Statistic | Value |
 | --- | --- |
