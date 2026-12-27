@@ -1,6 +1,6 @@
 ---
 title: ​Fleet Corp Ares
-description: W:76 L:46 D:3 Bonus ✅ 46%
+description: W:76 L:46 D:3 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ✅ 13 - 2 **On en a Gros \!**
 date: 2026-12-19T22:42:50.000Z
@@ -15,7 +15,7 @@ We don't care. You should try it.
 ```
 <br>
 
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |

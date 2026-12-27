@@ -1,9 +1,9 @@
 ---
 title: ​Errantes
-description: W:3 L:0 D:0 Bonus ❌ 4%
+description: W:4 L:0 D:0 Bonus ✅ 28%
 image: ./favicon.png
-Summary: ✅ 34 - 6 **红日初升，其道大光**
-date: 2026-11-28T10:43:47.000Z
+Summary: ✅ 36 - 0 **Kratos**
+date: 2026-12-26T23:01:41.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,18 +15,18 @@ date: 2026-11-28T10:43:47.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 4%
+### Whitestar Bonus ✅ 28%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1244 🔺  (8)|
-| ELO Competitive | 1275 🔺  (24)|
-| Total Matches | 3 |
-| Wins | 3 |
+| ELO Regular | 1254 🔺  (10)|
+| ELO Competitive | 1292 🔺  (18)|
+| Total Matches | 4 |
+| Wins | 4 |
 | Losses | 0 |
 | Draws | 0 |
-| Streak | 3 |
-| Streak Record | 3 |
+| Streak | 4 |
+| Streak Record | 4 |
 | Flagship | 0 |
 
 ---
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795430627,1791284787,1789359508];
+        let timestamps = [1797894101,1795430627,1791284787,1789359508];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/26 | 36-0 | [Kratos](https://ws.tsl.rocks/corp/1a0c5412c9e225a31e3addcb263114f49a6f2ac58041ffda3795db9bba72f23b/) |
 | ✅ | 2026/11/28 | 34-6 | [红日初升，其道大光](https://ws.tsl.rocks/corp/1be1009eb158cf7402aa36511acaab9c9400d087f4d4ee443f768ccb6b163921/) |
 | ✅ | 2026/10/11 | 24-4 | [Bastille FR](https://ws.tsl.rocks/corp/910f3de039463150a8be5828e846a65c435f5ee4a5ae8ec2d27ab040614e5aa8/) |
 | ✅ | 2026/09/19 | 30-6 | [Red Alliance](https://ws.tsl.rocks/corp/72789009cc9ae3283afaad2d17fcfbd83e52175a6d6e4ec1a7161ef38645b0d8/) |
@@ -146,5 +147,5 @@ Corporation ID: 6b51de32baef9ed6424d36eb6bb0b71275b8b4633a2953c4eefe23ee379f6b17
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795862627"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798326101"></span>
 </div>

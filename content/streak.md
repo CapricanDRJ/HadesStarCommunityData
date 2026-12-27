@@ -2,7 +2,7 @@
 layout: page
 title: Win Streak
 description: Hades' Star corporations longest win streak leaderboard
-date: 2026-12-26T21:55:30.385Z
+date: 2026-12-27T00:55:30.333Z
 permalink: /streak/
 searchHidden: true
 ---

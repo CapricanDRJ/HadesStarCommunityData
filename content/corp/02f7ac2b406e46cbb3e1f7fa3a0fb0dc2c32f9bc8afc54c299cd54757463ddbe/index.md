@@ -1,6 +1,6 @@
 ---
 title: ​ItaFederalFleet
-description: W:32 L:29 D:3 Bonus ❌ 8%
+description: W:32 L:29 D:3 Bonus ❌ 9%
 image: ./favicon.png
 Summary: ❌ 25 - 31 **Black Pearl FR**
 date: 2026-11-01T20:30:04.000Z
@@ -18,7 +18,7 @@ uto settimanale di 10000 crediti per l'ammiraglia.
 <br>
 
 ### [Discord](https://discord.gg/https://discord.com/invite/fgaX8sDM)
-### Whitestar Bonus ❌ 8%
+### Whitestar Bonus ❌ 9%
 
 | Statistic | Value |
 | --- | --- |
