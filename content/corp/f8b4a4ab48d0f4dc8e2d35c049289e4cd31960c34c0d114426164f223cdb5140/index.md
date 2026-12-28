@@ -1,9 +1,9 @@
 ---
 title: ​The Star League
-description: W:23 L:33 D:0 Bonus ❌ 15%
+description: W:23 L:34 D:0 Bonus ❌ 15%
 image: ./favicon.png
-Summary: ❌ 8 - 20 **Austria**
-date: 2026-08-22T09:20:27.000Z
+Summary: ❌ 2 - 6 **第一序列**
+date: 2026-12-28T17:45:29.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -22,11 +22,11 @@ color> focus.
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1235 🔻  (-14)|
-| ELO Competitive | 1446 🔻  (-14)|
-| Total Matches | 56 |
+| ELO Regular | 1228 🔻  (-7)|
+| ELO Competitive | 1443 🔻  (-4)|
+| Total Matches | 57 |
 | Wins | 23 |
-| Losses | 33 |
+| Losses | 34 |
 | Draws | 0 |
 | Streak Record | 3 |
 | Flagship | 12 |
@@ -47,7 +47,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1786958427,1781226663,1779798129,1778763659,1778248705,1777394279,1776359251,1775654424,1772714031,1771503891,1770402476,1769879390,1769203623,1768758648,1768159237,1767638565,1767030142,1766510673,1765499650,1764056780,1761620133,1759257157,1756771740,1756064302,1754456658,1748900942,1748287339,1747143936,1746566693,1745342851,1743086558,1740757916,1739803506,1737444256,1732503796,1726517801,1725906569,1725207318,1724608410,1722893384,1721310564,1720523745,1719204786,1716870969,1711357036,1709071947,1708262411,1707236611,1706762597,1706552239,1705960229,1705318324,1704733830,1704137911,1703262794,1699010444];
+        let timestamps = [1798047929,1786958427,1781226663,1779798129,1778763659,1778248705,1777394279,1776359251,1775654424,1772714031,1771503891,1770402476,1769879390,1769203623,1768758648,1768159237,1767638565,1767030142,1766510673,1765499650,1764056780,1761620133,1759257157,1756771740,1756064302,1754456658,1748900942,1748287339,1747143936,1746566693,1745342851,1743086558,1740757916,1739803506,1737444256,1732503796,1726517801,1725906569,1725207318,1724608410,1722893384,1721310564,1720523745,1719204786,1716870969,1711357036,1709071947,1708262411,1707236611,1706762597,1706552239,1705960229,1705318324,1704733830,1704137911,1703262794,1699010444];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 | Opponent | Wins | Losses | Draws | Total Matches |
 | --- | --- | --- | --- | --- |
+| [第一序列](https://ws.tsl.rocks/corp/8646e4426755a50819777452fe7fd80b1b1ac9ae9a5b2e807a44c7c4b01efd23/) | 1 | 1 | 0 | 2 |
 | [Stellar Exports](https://ws.tsl.rocks/corp/44e91582df527f0e9d3977b4c713db38b9c73a98e95ba353eccdcc601e64d027/) | 0 | 2 | 0 | 2 |
 | [Quilliance](https://ws.tsl.rocks/corp/6a4f8febc4066842f85c0373a0d33b6501860f2cc4f61b64761d31ff472c28fe/) | 0 | 2 | 0 | 2 |
 | [柯伊伯带](https://ws.tsl.rocks/corp/fc3e5142b08821a025c19f7e687a2ba97cc1e728d81555f077feb04f3839c4a0/) | 2 | 0 | 0 | 2 |
@@ -151,6 +152,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/28 | 2-6 | [第一序列](https://ws.tsl.rocks/corp/8646e4426755a50819777452fe7fd80b1b1ac9ae9a5b2e807a44c7c4b01efd23/) |
 | ❌ | 2026/08/22 | 8-20 | [Austria](https://ws.tsl.rocks/corp/96c96cc4b7bf2a41675990223afab3b7be9450dccd7d3cf7572a3991caa73a5f/) |
 | ❌ | 2026/06/17 | 0-37 | [E\.T\.A](https://ws.tsl.rocks/corp/33dd13a30f1fb86a48aa1e97053cb0d1d12985b0fc5f258edb5f36632dd42082/) |
 | ❌ | 2026/05/31 | 3-33 | [Stellar Exports](https://ws.tsl.rocks/corp/44e91582df527f0e9d3977b4c713db38b9c73a98e95ba353eccdcc601e64d027/) |
@@ -214,5 +216,5 @@ Corporation ID: f8b4a4ab48d0f4dc8e2d35c049289e4cd31960c34c0d114426164f223cdb5140
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1787390427"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798479929"></span>
 </div>

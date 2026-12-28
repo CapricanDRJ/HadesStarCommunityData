@@ -1,6 +1,6 @@
 ---
 title: ​Stella☆Glow
-description: W:108 L:45 D:1 Bonus ✅ 52%
+description: W:108 L:45 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 0 - 14 **Deathwatch**
 date: 2026-12-21T18:36:44.000Z
@@ -29,7 +29,7 @@ Discord required for WS.
 <br>
 
 ### [Discord](https://discord.gg/uhka53GbmX)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

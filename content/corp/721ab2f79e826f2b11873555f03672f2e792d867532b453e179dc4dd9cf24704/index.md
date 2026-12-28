@@ -1,6 +1,6 @@
 ---
 title: ​Deathwatch
-description: W:41 L:21 D:1 Bonus ✅ 42%
+description: W:41 L:21 D:1 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ✅ 14 - 0 **Stella☆Glow**
 date: 2026-12-21T18:36:44.000Z
@@ -15,7 +15,7 @@ date: 2026-12-21T18:36:44.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |
