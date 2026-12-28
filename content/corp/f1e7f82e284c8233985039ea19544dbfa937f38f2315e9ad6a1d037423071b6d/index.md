@@ -1,6 +1,6 @@
 ---
 title: ​RUFORS
-description: W:68 L:23 D:1 Bonus ✅ 44%
+description: W:68 L:23 D:1 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ✅ 18 - 0 **Rogue One**
 date: 2026-12-21T11:56:03.000Z
@@ -16,7 +16,7 @@ date: 2026-12-21T11:56:03.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |
