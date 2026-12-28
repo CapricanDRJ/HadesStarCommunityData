@@ -1,9 +1,9 @@
 ---
 title: ​Void_Cosmic_BR☄
-description: W:0 L:2 D:0 Bonus ❌ 2%
+description: W:1 L:2 D:0 Bonus ✅ 26%
 image: ./favicon.png
-Summary: ❌ 6 - 14 **何为真理**
-date: 2026-12-23T10:19:56.000Z
+Summary: ✅ 1 - 0 **W\.A\.L\.R\.U\.S\.**
+date: 2026-12-28T19:12:28.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-12-23T10:19:56.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 2%
+### Whitestar Bonus ✅ 26%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1173 🔻  (-12)|
-| ELO Competitive | 1180 🔻  (-7)|
-| Total Matches | 2 |
-| Wins | 0 |
+| ELO Regular | 1182 🔺  (9)|
+| ELO Competitive | 1191 🔺  (12)|
+| Total Matches | 3 |
+| Wins | 1 |
 | Losses | 2 |
 | Draws | 0 |
 | Flagship | 0 |
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797589196,1796406478];
+        let timestamps = [1798053148,1797589196,1796406478];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/28 | 1-0 | [W\.A\.L\.R\.U\.S\.](https://ws.tsl.rocks/corp/3360cfbc27ced65ef69f7de87380357cd8d4a316d8701e67b93a624d481bf313/) |
 | ❌ | 2026/12/23 | 6-14 | [何为真理](https://ws.tsl.rocks/corp/862e97c5edefda9591478c11e2d99c48c2f37740e56655e0ef0a9c583ade4507/) |
 | ❌ | 2026/12/09 | 5-6 | [拼好团](https://ws.tsl.rocks/corp/a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a/) |
 
@@ -143,5 +144,5 @@ Corporation ID: 82b8be4237a8efb72dbeb579e3d7e44a7006286de3e3ccf9c597d8a0131fdb79
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1798021196"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798485148"></span>
 </div>

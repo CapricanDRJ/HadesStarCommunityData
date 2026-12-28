@@ -1,6 +1,6 @@
 ---
 title: ​💮問鼎無垠💮
-description: W:79 L:44 D:0 Bonus ✅ 46%
+description: W:79 L:44 D:0 Bonus ✅ 48%
 image: ./favicon.png
 Summary: ✅ 5 - 3 **Space Dragons**
 date: 2026-12-28T11:44:48.000Z
@@ -15,7 +15,7 @@ date: 2026-12-28T11:44:48.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ✅ 48%
 
 | Statistic | Value |
 | --- | --- |
