@@ -1,9 +1,9 @@
 ---
 title: ​Space Catz
-description: W:26 L:8 D:2 Bonus ❌ 8%
+description: W:27 L:8 D:2 Bonus ✅ 36%
 image: ./favicon.png
-Summary: ✅ 20 - 0 **九州·白星**
-date: 2026-12-20T23:20:07.000Z
+Summary: ✅ 16 - 0 **红日初升，其道大光**
+date: 2026-12-28T00:48:55.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,17 +15,17 @@ date: 2026-12-20T23:20:07.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 8%
+### Whitestar Bonus ✅ 36%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1375 🔺  (12)|
-| ELO Competitive | 1481 🔺  (22)|
-| Total Matches | 36 |
-| Wins | 26 |
+| ELO Regular | 1378 🔺  (4)|
+| ELO Competitive | 1495 🔺  (14)|
+| Total Matches | 37 |
+| Wins | 27 |
 | Losses | 8 |
 | Draws | 2 |
-| Streak | 2 |
+| Streak | 3 |
 | Streak Record | 7 |
 | Flagship | 0 |
 
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797376807,1796692056,1796183913,1794943711,1794393774,1793796841,1793268818,1791936957,1791297707,1790707712,1790222856,1790152560,1789418988,1788949839,1788467769,1787661754,1787103245,1786452164,1785857302,1784855051,1784021337,1783422592,1782866807,1781599503,1781588690,1780995327,1780970397,1780367769,1780367769,1779788514,1779780103,1779247675,1779200202,1778539250,1778463842,1778009260];
+        let timestamps = [1797986935,1797376807,1796692056,1796183913,1794943711,1794393774,1793796841,1793268818,1791936957,1791297707,1790707712,1790222856,1790152560,1789418988,1788949839,1788467769,1787661754,1787103245,1786452164,1785857302,1784855051,1784021337,1783422592,1782866807,1781599503,1781588690,1780995327,1780970397,1780367769,1780367769,1779788514,1779780103,1779247675,1779200202,1778539250,1778463842,1778009260];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/28 | 16-0 | [红日初升，其道大光](https://ws.tsl.rocks/corp/1be1009eb158cf7402aa36511acaab9c9400d087f4d4ee443f768ccb6b163921/) |
 | ✅ | 2026/12/20 | 20-0 | [九州·白星](https://ws.tsl.rocks/corp/1ece3c742f5a63f10019098583abc17ef0a392394933e56e5c657f4f0b920820/) |
 | ✅ | 2026/12/13 | 24-0 | [General](https://ws.tsl.rocks/corp/82f142db6c5d19268a598fa5dc5b7ccf0554422791925a821cd5b839718cf0e6/) |
 | ❌ | 2026/12/07 | 3-18 | [碧霄殿](https://ws.tsl.rocks/corp/7e12fd0fd0a01af1c797f73316b305a21078e46bd75758850438f20357276ebf/) |
@@ -179,5 +180,5 @@ Corporation ID: 41f8b97252e726479ff8185f5f3be080a7d6b63477dd248727e2a7355c9f3807
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797808807"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798418935"></span>
 </div>

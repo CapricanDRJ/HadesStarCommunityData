@@ -1,6 +1,6 @@
 ---
 title: ​Space Pirates
-description: W:30 L:141 D:0 Bonus ✅ 44%
+description: W:30 L:141 D:0 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ✅ 25 - 2 **Dumpster Fire**
 date: 2026-12-21T02:40:20.000Z
@@ -17,7 +17,7 @@ Discord invite code is https://discord.gg/44nD9yX
 ```
 <br>
 
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |

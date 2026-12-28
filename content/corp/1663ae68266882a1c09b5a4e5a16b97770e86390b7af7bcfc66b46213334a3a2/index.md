@@ -1,6 +1,6 @@
 ---
 title: ​Hexacropians
-description: W:131 L:110 D:3 Bonus ✅ 52%
+description: W:131 L:110 D:3 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 9 - 23 **Regulus**
 date: 2026-12-21T03:35:24.000Z
@@ -18,7 +18,7 @@ Ngā mihi nui, from NZ (and Aus!)
 <br>
 
 ### [Discord](https://discord.gg/Y7EZe2eQk9)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
