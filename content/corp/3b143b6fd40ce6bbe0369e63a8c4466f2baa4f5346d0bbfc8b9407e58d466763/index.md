@@ -1,6 +1,6 @@
 ---
 title: ​九州·养老
-description: W:43 L:40 D:2 Bonus ✅ 42%
+description: W:43 L:40 D:2 Bonus ✅ 44%
 image: ./favicon.png
 Summary: ❌ 2 - 15 **Lupus Regnum**
 date: 2026-12-27T07:27:18.000Z
@@ -15,7 +15,7 @@ date: 2026-12-27T07:27:18.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ✅ 44%
 
 | Statistic | Value |
 | --- | --- |
