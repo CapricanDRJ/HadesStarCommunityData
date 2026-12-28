@@ -1,9 +1,9 @@
 ---
 title: ​Team Rainbow
-description: W:11 L:8 D:0 Bonus ❌ 8%
+description: W:12 L:8 D:0 Bonus ✅ 36%
 image: ./favicon.png
-Summary: ❌ 4 - 12 **северный шторм**
-date: 2026-07-15T06:40:41.000Z
+Summary: ✅ 26 - 13 **imperio galacti**
+date: 2026-12-28T15:00:10.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -18,14 +18,14 @@ ap fyah, so get cooked.**
 <br>
 
 ### [Discord](https://discord.gg/eghZesnPZn)
-### Whitestar Bonus ❌ 8%
+### Whitestar Bonus ✅ 36%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1241 🔻  (-5)|
-| ELO Competitive | 1314 🔻  (-1)|
-| Total Matches | 19 |
-| Wins | 11 |
+| ELO Regular | 1267 🔺  (25)|
+| ELO Competitive | 1343 🔺  (29)|
+| Total Matches | 20 |
+| Wins | 12 |
 | Losses | 8 |
 | Draws | 0 |
 | Streak Record | 8 |
@@ -47,7 +47,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1783665641,1777566729,1768151423,1766339111,1765548618,1754595189,1752181409,1749751620,1747363298,1744978930,1743873663,1734629418,1731702974,1731102564,1730421345,1722524650,1720730825,1710579407,1709226385];
+        let timestamps = [1798038010,1783665641,1777566729,1768151423,1766339111,1765548618,1754595189,1752181409,1749751620,1747363298,1744978930,1743873663,1734629418,1731702974,1731102564,1730421345,1722524650,1720730825,1710579407,1709226385];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -144,6 +144,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/28 | 26-13 | [imperio galacti](https://ws.tsl.rocks/corp/53a1ca8088f875a7b4ba2199b1059595e3034594188eb4717bc045a64e1dcdd2/) |
 | ❌ | 2026/07/15 | 4-12 | [северный шторм](https://ws.tsl.rocks/corp/6f96aa1102eb9f74854d6fec810da14ef1d04b0c3ce3e61044affea7ecb920dc/) |
 | ❌ | 2026/05/05 | 11-30 | [Stella☆Grow](https://ws.tsl.rocks/corp/8767272985b99b3dffd4c8482b4e7faa1c462406acd8bf16ecffb552b91422ca/) |
 | ✅ | 2026/01/16 | 14-7 | [Любители Пива](https://ws.tsl.rocks/corp/3926c7dd9f82737737ee85bc4f013285cb75f1ef90f5bf4822bf624616570764/) |
@@ -170,5 +171,5 @@ Corporation ID: 4dc7206b37101dba1bc2ec67ed48b3793706cddd737c19033c6498d485c6ab84
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1784097641"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798470010"></span>
 </div>
