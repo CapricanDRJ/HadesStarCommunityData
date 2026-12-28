@@ -1,6 +1,6 @@
 ---
 title: ​three kitties
-description: W:136 L:108 D:7 Bonus ✅ 52%
+description: W:136 L:108 D:7 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ❌ 0 - 10 **Fleet Corp Ares**
 date: 2026-12-27T04:27:05.000Z
@@ -17,7 +17,7 @@ e Infos on Discord or at: hadestitans.com
 <br>
 
 ### [Discord](https://discord.gg/YPC7XenfdY)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​Elysium
-description: W:119 L:32 D:1 Bonus ❌ 48%
+description: W:119 L:32 D:1 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ❌ 6 - 22 **Milliways**
 date: 2026-12-27T05:57:12.000Z
@@ -18,7 +18,7 @@ in and play. Join today!
 <br>
 
 ### [Discord](https://discord.gg/cxxcsKHz4N)
-### Whitestar Bonus ❌ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

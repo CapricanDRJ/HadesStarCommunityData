@@ -1,9 +1,9 @@
 ---
 title: ​ITA
-description: W:15 L:25 D:0 Bonus ❌ 13%
+description: W:16 L:25 D:0 Bonus ✅ 46%
 image: ./favicon.png
-Summary: ❌ 1 - 25 **Order of Hades**
-date: 2026-06-14T15:01:01.000Z
+Summary: ✅ 11 - 6 **Mass Effect**
+date: 2026-12-27T23:48:51.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -18,14 +18,14 @@ Benvenuti in ITA! Main coorp RS7+
 <br>
 
 ### [Discord](https://discord.gg/TRXN76sqYC)
-### Whitestar Bonus ❌ 13%
+### Whitestar Bonus ✅ 46%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1092 🔻  (-7)|
-| ELO Competitive | 1249 🔻  (-4)|
-| Total Matches | 40 |
-| Wins | 15 |
+| ELO Regular | 1115 🔺  (23)|
+| ELO Competitive | 1275 🔺  (26)|
+| Total Matches | 41 |
+| Wins | 16 |
 | Losses | 25 |
 | Draws | 0 |
 | Streak Record | 6 |
@@ -47,7 +47,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1781017261,1780189616,1779417136,1775928434,1774994659,1750283831,1741520888,1741050920,1708940322,1708331826,1707725714,1707140035,1707131019,1706515572,1706514069,1706015216,1705999590,1705503438,1705308409,1705006698,1704704978,1704494920,1704109357,1703984049,1703543485,1703501407,1703111031,1702724036,1702657619,1702286144,1702206197,1701769198,1701670924,1701292850,1701165713,1700659882,1700210567,1699692335,1699258364,1698819027];
+        let timestamps = [1797983331,1781017261,1780189616,1779417136,1775928434,1774994659,1750283831,1741520888,1741050920,1708940322,1708331826,1707725714,1707140035,1707131019,1706515572,1706514069,1706015216,1705999590,1705503438,1705308409,1705006698,1704704978,1704494920,1704109357,1703984049,1703543485,1703501407,1703111031,1702724036,1702657619,1702286144,1702206197,1701769198,1701670924,1701292850,1701165713,1700659882,1700210567,1699692335,1699258364,1698819027];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -146,6 +146,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/27 | 11-6 | [Mass Effect](https://ws.tsl.rocks/corp/6f715653bec3925d9c3acd7c2388fe8e1c79332146894ed424f57bd2636de8c7/) |
 | ❌ | 2026/06/14 | 1-25 | [Order of Hades](https://ws.tsl.rocks/corp/2aeceaa4796794f014cd422b48bad9f5627e35a758de0255216a519db709ce81/) |
 | ❌ | 2026/06/05 | 0-29 | [IMPERIAL ARMADA](https://ws.tsl.rocks/corp/0c33734edc95a1bac88a9df7e0853a3bd835ea682673f097db1c75d6bb14c8da/) |
 | ❌ | 2026/05/27 | 9-27 | [柯伊伯带](https://ws.tsl.rocks/corp/fc3e5142b08821a025c19f7e687a2ba97cc1e728d81555f077feb04f3839c4a0/) |
@@ -193,5 +194,5 @@ Corporation ID: 4b7ed90565c5e7d463f7a7dcecab17ae3f6c93cd6b75b77bece4bfad9cfe9626
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1781449261"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798415331"></span>
 </div>

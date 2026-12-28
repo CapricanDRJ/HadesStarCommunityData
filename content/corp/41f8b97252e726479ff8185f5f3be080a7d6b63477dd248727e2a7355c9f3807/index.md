@@ -1,6 +1,6 @@
 ---
 title: ​Space Catz
-description: W:26 L:8 D:2 Bonus ✅ 36%
+description: W:26 L:8 D:2 Bonus ❌ 8%
 image: ./favicon.png
 Summary: ✅ 20 - 0 **九州·白星**
 date: 2026-12-20T23:20:07.000Z
@@ -15,7 +15,7 @@ date: 2026-12-20T23:20:07.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 36%
+### Whitestar Bonus ❌ 8%
 
 | Statistic | Value |
 | --- | --- |
