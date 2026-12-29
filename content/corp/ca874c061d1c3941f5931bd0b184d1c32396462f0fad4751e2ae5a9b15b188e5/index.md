@@ -1,6 +1,6 @@
 ---
 title: ​Knights of Solo
-description: W:11 L:11 D:3 Bonus ✅ 34%
+description: W:11 L:11 D:3 Bonus ❌ 34%
 image: ./favicon.png
 Summary: ✅ 5 - 0 **Swarm\-Tech Corp**
 date: 2026-12-22T09:47:55.000Z
@@ -15,7 +15,7 @@ date: 2026-12-22T09:47:55.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 34%
+### Whitestar Bonus ❌ 34%
 
 | Statistic | Value |
 | --- | --- |

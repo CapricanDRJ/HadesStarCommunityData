@@ -1,6 +1,6 @@
 ---
 title: ​Солнечные Ветры
-description: W:12 L:2 D:2 Bonus ✅ 32%
+description: W:12 L:2 D:2 Bonus ✅ 34%
 image: ./favicon.png
 Summary: ✅ 10 - 0 **Akatsuki**
 date: 2026-12-29T02:16:14.000Z
@@ -15,7 +15,7 @@ date: 2026-12-29T02:16:14.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 32%
+### Whitestar Bonus ✅ 34%
 
 | Statistic | Value |
 | --- | --- |
