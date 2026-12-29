@@ -1,6 +1,6 @@
 ---
 title: ​Void Blade
-description: W:3 L:2 D:1 Bonus ✅ 30%
+description: W:3 L:2 D:1 Bonus ❌ 5%
 image: ./favicon.png
 Summary: ↔️ 3 - 3 **拼好团**
 date: 2026-12-27T05:22:09.000Z
@@ -15,7 +15,7 @@ date: 2026-12-27T05:22:09.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 30%
+### Whitestar Bonus ❌ 5%
 
 | Statistic | Value |
 | --- | --- |
