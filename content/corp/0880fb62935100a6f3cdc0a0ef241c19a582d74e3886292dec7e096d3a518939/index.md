@@ -1,9 +1,9 @@
 ---
 title: ​Akatsuki
-description: W:10 L:3 D:0 Bonus ❌ 7%
+description: W:10 L:5 D:0 Bonus ❌ 7%
 image: ./favicon.png
-Summary: ✅ 13 - 0 **拼好团**
-date: 2026-12-19T16:02:08.000Z
+Summary: ❌ 8 - 9 **Quantum Mass**
+date: 2026-12-29T02:51:17.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-12-19T16:02:08.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1290 🔺  (13)|
-| ELO Competitive | 1345 🔺  (12)|
-| Total Matches | 13 |
+| ELO Regular | 1262 🔻  (-14)|
+| ELO Competitive | 1335 🔻  (-9)|
+| Total Matches | 15 |
 | Wins | 10 |
-| Losses | 3 |
+| Losses | 5 |
 | Draws | 0 |
 | Streak Record | 7 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797264128,1796389053,1796388453,1795779030,1795770020,1795267210,1795255794,1794724739,1794032033,1793364079,1792801372,1792121691,1791320201];
+        let timestamps = [1798080677,1798078574,1797264128,1796389053,1796388453,1795779030,1795770020,1795267210,1795255794,1794724739,1794032033,1793364079,1792801372,1792121691,1791320201];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,8 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/29 | 8-9 | [Quantum Mass](https://ws.tsl.rocks/corp/44d9c6eeca8ee3bf778e4151cd31aa5ac12fb892236081fc3d7d09271a821f2b/) |
+| ❌ | 2026/12/29 | 0-10 | [Солнечные Ветры](https://ws.tsl.rocks/corp/53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1/) |
 | ✅ | 2026/12/19 | 13-0 | [拼好团](https://ws.tsl.rocks/corp/a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a/) |
 | ❌ | 2026/12/09 | 2-14 | [Company W](https://ws.tsl.rocks/corp/d9a6677260fdbebe20058df78d864c339b82cdb9b77806de44c122df274e8101/) |
 | ✅ | 2026/12/09 | 17-2 | [烽烟与黎明](https://ws.tsl.rocks/corp/6c9c6f392ebe58339d364f656c36d113a16af9d5d3e8fab0341a998605458e96/) |
@@ -160,5 +162,5 @@ Corporation ID: 0880fb62935100a6f3cdc0a0ef241c19a582d74e3886292dec7e096d3a518939
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797696128"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798512677"></span>
 </div>

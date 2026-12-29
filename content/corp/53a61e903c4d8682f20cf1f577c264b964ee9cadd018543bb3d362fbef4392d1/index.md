@@ -1,9 +1,9 @@
 ---
 title: ​Солнечные Ветры
-description: W:11 L:2 D:2 Bonus ✅ 32%
+description: W:12 L:2 D:2 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ✅ 8 - 0 **Zodiac arche**
-date: 2026-12-28T16:25:20.000Z
+Summary: ✅ 10 - 0 **Akatsuki**
+date: 2026-12-29T02:16:14.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,14 +19,14 @@ date: 2026-12-28T16:25:20.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1302 🔺  (11)|
-| ELO Competitive | 1337 🔺  (10)|
-| Total Matches | 15 |
-| Wins | 11 |
+| ELO Regular | 1317 🔺  (14)|
+| ELO Competitive | 1343 🔺  (16)|
+| Total Matches | 16 |
+| Wins | 12 |
 | Losses | 2 |
 | Draws | 2 |
-| Streak | 5 |
-| Streak Record | 5 |
+| Streak | 6 |
+| Streak Record | 6 |
 | Flagship | 0 |
 
 ---
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1798043120,1797617676,1797605422,1797167299,1797167299,1796730201,1796706172,1796219352,1795754404,1795722872,1795280432,1795110415,1794673079,1794240813,1793807657];
+        let timestamps = [1798078574,1798043120,1797617676,1797605422,1797167299,1797167299,1796730201,1796706172,1796219352,1795754404,1795722872,1795280432,1795110415,1794673079,1794240813,1793807657];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/29 | 10-0 | [Akatsuki](https://ws.tsl.rocks/corp/0880fb62935100a6f3cdc0a0ef241c19a582d74e3886292dec7e096d3a518939/) |
 | ✅ | 2026/12/28 | 8-0 | [Zodiac arche](https://ws.tsl.rocks/corp/af0fac7fa9b12bda4e817045f3b1ce445dd75ec97ee5ba02f288648b15444871/) |
 | ✅ | 2026/12/23 | 10-2 | [Cosmic Astrolog](https://ws.tsl.rocks/corp/c238c03530574fba94433f9889c7dee830e49de41c0174ae36beeacd7c6b1fd2/) |
 | ✅ | 2026/12/23 | 4-0 | [КОРПОРАЦИЯ ЗЛА](https://ws.tsl.rocks/corp/a62e0c19a9f2c6c172eaf34ce61be29e3e248e7cf2c0cbfe93bcb2f03a7501da/) |
@@ -158,5 +159,5 @@ Corporation ID: 53a61e903c4d8682f20cf1f577c264b964ee9cadd018543bb3d362fbef4392d1
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1798475120"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798510574"></span>
 </div>
