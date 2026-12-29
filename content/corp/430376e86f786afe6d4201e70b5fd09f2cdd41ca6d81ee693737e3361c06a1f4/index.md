@@ -1,6 +1,6 @@
 ---
 title: ​Likapa
-description: W:287 L:21 D:0 Bonus ✅ 58%
+description: W:287 L:21 D:0 Bonus ❌ 19%
 image: ./favicon.png
 Summary: ❌ 20 - 30 **UAGC**
 date: 2026-12-28T12:59:56.000Z
@@ -18,7 +18,7 @@ or></size></b>
 <br>
 
 ### [Discord](https://discord.gg/3CE2zAs)
-### Whitestar Bonus ✅ 58%
+### Whitestar Bonus ❌ 19%
 
 | Statistic | Value |
 | --- | --- |
