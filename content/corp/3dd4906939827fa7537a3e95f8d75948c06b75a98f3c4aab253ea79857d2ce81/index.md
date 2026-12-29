@@ -1,6 +1,6 @@
 ---
 title: ​Death Star llc.
-description: W:112 L:66 D:2 Bonus ✅ 48%
+description: W:112 L:66 D:2 Bonus ✅ 50%
 image: ./favicon.png
 Summary: ✅ 42 - 3 **Black Mirror Co**
 date: 2026-12-28T19:35:40.000Z
@@ -19,7 +19,7 @@ Discord required | Part of Astral Alliance
 <br>
 
 ### [Discord](https://discord.gg/https://discord.gg/naqEGjHA3B)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ✅ 50%
 
 | Statistic | Value |
 | --- | --- |
