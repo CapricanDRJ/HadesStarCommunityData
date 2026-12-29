@@ -1,6 +1,6 @@
 ---
 title: ​ༀᅗBAR ESTELARᅗༀ
-description: W:39 L:24 D:2 Bonus ✅ 40%
+description: W:39 L:24 D:2 Bonus ✅ 42%
 image: ./favicon.png
 Summary: ✅ 18 - 3 **Z\. O\. V\.**
 date: 2026-12-28T20:35:46.000Z
@@ -18,7 +18,7 @@ Disfruta Nuestro De Humilde Bar  😎🤙🍻🍻
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ✅ 42%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,9 +1,9 @@
 ---
 title: ​Os Guild
-description: W:19 L:8 D:0 Bonus ❌ 10%
+description: W:20 L:8 D:0 Bonus ✅ 40%
 image: ./favicon.png
-Summary: ❌ 4 - 26 **lonewolf**
-date: 2026-11-30T17:12:41.000Z
+Summary: ✅ 34 - 1 **Ark**
+date: 2026-12-28T22:00:54.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-11-30T17:12:41.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 10%
+### Whitestar Bonus ✅ 40%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1341 🔻  (-8)|
-| ELO Competitive | 1407 🔻  (-3)|
-| Total Matches | 27 |
-| Wins | 19 |
+| ELO Regular | 1345 🔺  (4)|
+| ELO Competitive | 1422 🔺  (15)|
+| Total Matches | 28 |
+| Wins | 20 |
 | Losses | 8 |
 | Draws | 0 |
 | Streak Record | 14 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795626761,1793215940,1790787319,1788355998,1785930603,1783546677,1781088761,1778755847,1776259204,1773916068,1771473548,1768977072,1767844949,1766552735,1766550332,1765952124,1765855386,1765518875,1761711767,1761631547,1761105091,1760617066,1760584021,1759287500,1759199471,1758498819,1739266265];
+        let timestamps = [1798063254,1795626761,1793215940,1790787319,1788355998,1785930603,1783546677,1781088761,1778755847,1776259204,1773916068,1771473548,1768977072,1767844949,1766552735,1766550332,1765952124,1765855386,1765518875,1761711767,1761631547,1761105091,1760617066,1760584021,1759287500,1759199471,1758498819,1739266265];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/28 | 34-1 | [Ark](https://ws.tsl.rocks/corp/febd79d038ed9af667e201309060d9662ba825ba9be2b5b95418ac20a8e70c80/) |
 | ❌ | 2026/11/30 | 4-26 | [lonewolf](https://ws.tsl.rocks/corp/216c1ab0bb2cbf918019c0a38a37820a9d5d78d7c5801983ed6e3b17bebdc5f3/) |
 | ✅ | 2026/11/02 | 31-11 | [Слава Украине\!](https://ws.tsl.rocks/corp/15bb6468a62584f5281a81614dde743b4bbf2196289e4c346da53f96e2e140c1/) |
 | ❌ | 2026/10/05 | 9-14 | [HIGH COMMAND](https://ws.tsl.rocks/corp/c301e344c877e869eedde9888fe0c1444bdf2c7c7750699fdf80745b983795a2/) |
@@ -169,5 +170,5 @@ Corporation ID: 95419ee3d00a8d81d84d6fdba1cc4478098c152940903bb6a203af8f646d4e13
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796058761"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798495254"></span>
 </div>

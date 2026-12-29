@@ -1,6 +1,6 @@
 ---
 title: ​Void_Cosmic_BR☄
-description: W:1 L:2 D:0 Bonus ✅ 26%
+description: W:1 L:2 D:0 Bonus ✅ 30%
 image: ./favicon.png
 Summary: ✅ 1 - 0 **W\.A\.L\.R\.U\.S\.**
 date: 2026-12-28T19:12:28.000Z
@@ -15,7 +15,7 @@ date: 2026-12-28T19:12:28.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 26%
+### Whitestar Bonus ✅ 30%
 
 | Statistic | Value |
 | --- | --- |
