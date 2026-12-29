@@ -1,6 +1,6 @@
 ---
 title: ​遨游星空 kdy分盟
-description: W:17 L:22 D:1 Bonus ✅ 40%
+description: W:17 L:22 D:1 Bonus ✅ 42%
 image: ./favicon.png
 Summary: ❌ 0 - 20 **Deathwatch**
 date: 2026-12-29T11:57:04.000Z
@@ -21,7 +21,7 @@ date: 2026-12-29T11:57:04.000Z
 <br>
 
 ### [Discord](https://discord.gg/BQkbAHaGj4)
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ✅ 42%
 
 | Statistic | Value |
 | --- | --- |

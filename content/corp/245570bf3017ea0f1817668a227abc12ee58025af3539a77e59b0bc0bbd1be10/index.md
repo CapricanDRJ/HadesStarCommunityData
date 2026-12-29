@@ -1,6 +1,6 @@
 ---
 title: ​RED STAR
-description: W:52 L:43 D:4 Bonus ✅ 42%
+description: W:52 L:43 D:4 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ❌ 0 - 21 **Space Dragons**
 date: 2026-12-28T09:54:38.000Z
@@ -15,7 +15,7 @@ date: 2026-12-28T09:54:38.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |

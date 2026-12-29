@@ -1,6 +1,6 @@
 ---
 title: ​宇宙联盟（中国）
-description: W:69 L:91 D:11 Bonus ✅ 46%
+description: W:69 L:91 D:11 Bonus ❌ 13%
 image: ./favicon.png
 Summary: ✅ 5 - 0 **Anarchy G13**
 date: 2026-12-22T13:53:16.000Z
@@ -17,7 +17,7 @@ date: 2026-12-22T13:53:16.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 13%
 
 | Statistic | Value |
 | --- | --- |
