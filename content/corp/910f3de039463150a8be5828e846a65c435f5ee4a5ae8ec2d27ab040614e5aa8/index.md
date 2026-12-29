@@ -1,6 +1,6 @@
 ---
 title: ​Bastille FR
-description: W:32 L:39 D:1 Bonus ✅ 40%
+description: W:32 L:39 D:1 Bonus ✅ 42%
 image: ./favicon.png
 Summary: ✅ 22 - 3 **Germania**
 date: 2026-12-27T12:02:41.000Z
@@ -15,7 +15,7 @@ date: 2026-12-27T12:02:41.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ✅ 42%
 
 | Statistic | Value |
 | --- | --- |

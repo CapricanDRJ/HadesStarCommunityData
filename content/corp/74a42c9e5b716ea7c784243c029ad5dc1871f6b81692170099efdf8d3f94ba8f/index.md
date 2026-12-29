@@ -1,9 +1,9 @@
 ---
 title: ​遨游星空 kdy分盟
-description: W:16 L:21 D:1 Bonus ✅ 40%
+description: W:17 L:22 D:1 Bonus ✅ 40%
 image: ./favicon.png
-Summary: ✅ 2 - 0 **OntarioDiligent**
-date: 2026-12-24T07:10:47.000Z
+Summary: ❌ 0 - 20 **Deathwatch**
+date: 2026-12-29T11:57:04.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -25,13 +25,12 @@ date: 2026-12-24T07:10:47.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1185 🔺  (15)|
-| ELO Competitive | 1251 🔺  (19)|
-| Total Matches | 38 |
-| Wins | 16 |
-| Losses | 21 |
+| ELO Regular | 1192 🔻  (-8)|
+| ELO Competitive | 1264 🔺  (13)|
+| Total Matches | 40 |
+| Wins | 17 |
+| Losses | 22 |
 | Draws | 1 |
-| Streak | 3 |
 | Streak Record | 6 |
 | Flagship | 2 |
 
@@ -51,7 +50,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797664247,1797661538,1797186159,1797167299,1769323215,1767290616,1721193973,1718828117,1713994982,1713976240,1713355180,1713355160,1712771839,1712771829,1712167703,1711733729,1711669223,1711210399,1711183052,1710750763,1710721843,1710239284,1710191216,1709714677,1709661781,1709133839,1708689111,1708222230,1708216738,1707605526,1707400132,1706984676,1706966779,1706522094,1706521581,1700242728,1700235814,1699018257];
+        let timestamps = [1798113424,1798111021,1797664247,1797661538,1797186159,1797167299,1769323215,1767290616,1721193973,1718828117,1713994982,1713976240,1713355180,1713355160,1712771839,1712771829,1712167703,1711733729,1711669223,1711210399,1711183052,1710750763,1710721843,1710239284,1710191216,1709714677,1709661781,1709133839,1708689111,1708222230,1708216738,1707605526,1707400132,1706984676,1706966779,1706522094,1706521581,1700242728,1700235814,1699018257];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -149,6 +148,8 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/29 | 0-20 | [Deathwatch](https://ws.tsl.rocks/corp/721ab2f79e826f2b11873555f03672f2e792d867532b453e179dc4dd9cf24704/) |
+| ✅ | 2026/12/29 | 3-2 | [Keltiad](https://ws.tsl.rocks/corp/65e85bf371d3816b9fde6543ff13b0911ac57ac916e3a589dbce3b1a95b40618/) |
 | ✅ | 2026/12/24 | 2-0 | [OntarioDiligent](https://ws.tsl.rocks/corp/912060e9f2992284d8f2a3c31aefc5bb294acd5cb3213fa15e6f4cb3b326d5cf/) |
 | ✅ | 2026/12/24 | 3-0 | [使命白星](https://ws.tsl.rocks/corp/88e828c55c07286950a3296b00ca2a7a9cc2f1a0139e9cf4c6e54229f821e952/) |
 | ✅ | 2026/12/18 | 2-0 | [\-time\-](https://ws.tsl.rocks/corp/d43dc9815bb9001b28ccdc0a3832a90c4851ea73dbaddc8f5afac4f867e97343/) |
@@ -194,5 +195,5 @@ Corporation ID: 74a42c9e5b716ea7c784243c029ad5dc1871f6b81692170099efdf8d3f94ba8f
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1798096247"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798545424"></span>
 </div>

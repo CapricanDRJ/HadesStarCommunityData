@@ -1,6 +1,6 @@
 ---
 title: ​烽烟与黎明
-description: W:9 L:9 D:1 Bonus ✅ 34%
+description: W:9 L:9 D:1 Bonus ❌ 7%
 image: ./favicon.png
 Summary: ✅ 3 - 0 **长安三万里**
 date: 2026-12-22T10:38:18.000Z
@@ -15,7 +15,7 @@ date: 2026-12-22T10:38:18.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 34%
+### Whitestar Bonus ❌ 7%
 
 | Statistic | Value |
 | --- | --- |

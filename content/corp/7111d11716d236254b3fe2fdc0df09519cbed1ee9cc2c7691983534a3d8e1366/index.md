@@ -1,6 +1,6 @@
 ---
 title: ​Gummibärenbande
-description: W:47 L:107 D:1 Bonus ✅ 52%
+description: W:47 L:107 D:1 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 38 - 0 **SNSS**
 date: 2026-12-22T11:03:01.000Z
@@ -24,7 +24,7 @@ Mitglied der Tartaros Armada
 ```
 <br>
 
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​AlSounT
-description: W:71 L:99 D:1 Bonus ✅ 48%
+description: W:71 L:99 D:1 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 6 - 1 **Тихий Омут**
 date: 2026-12-22T12:13:07.000Z
@@ -17,7 +17,7 @@ date: 2026-12-22T12:13:07.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

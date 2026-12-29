@@ -1,9 +1,9 @@
 ---
 title: ​Keltiad
-description: W:3 L:4 D:1 Bonus ✅ 30%
+description: W:3 L:5 D:1 Bonus ✅ 30%
 image: ./favicon.png
-Summary: ✅ 4 - 0 **老哥最强集团**
-date: 2026-12-24T01:15:13.000Z
+Summary: ❌ 2 - 3 **遨游星空 kdy分盟**
+date: 2026-12-29T11:17:01.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-12-24T01:15:13.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1182 🔺  (17)|
-| ELO Competitive | 1204 🔺  (16)|
-| Total Matches | 8 |
+| ELO Regular | 1167 🔻  (-15)|
+| ELO Competitive | 1191 🔻  (-13)|
+| Total Matches | 9 |
 | Wins | 3 |
-| Losses | 4 |
+| Losses | 5 |
 | Draws | 1 |
 | Streak Record | 2 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797642913,1797182026,1796369531,1795331797,1793517797,1793013780,1792140593,1791646168];
+        let timestamps = [1798111021,1797642913,1797182026,1796369531,1795331797,1793517797,1793013780,1792140593,1791646168];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/29 | 2-3 | [遨游星空 kdy分盟](https://ws.tsl.rocks/corp/74a42c9e5b716ea7c784243c029ad5dc1871f6b81692170099efdf8d3f94ba8f/) |
 | ✅ | 2026/12/24 | 4-0 | [老哥最强集团](https://ws.tsl.rocks/corp/fe5c86f6244ba283f6eda53890266425eaac76718f542806046dfea045db20e9/) |
 | ❌ | 2026/12/18 | 0-6 | [ParalleL](https://ws.tsl.rocks/corp/b0d15e4f5192e204134729b5923bfc506025455da73f5f107bddc44e5d673b22/) |
 | ❌ | 2026/12/09 | 3-5 | [太阳系星盟·白星观测站](https://ws.tsl.rocks/corp/956fd97c2d6b7d9dc5c9859f2ca6e43bfdff0036065408f26bdd4bb179173499/) |
@@ -155,5 +156,5 @@ Corporation ID: 65e85bf371d3816b9fde6543ff13b0911ac57ac916e3a589dbce3b1a95b40618
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1798074913"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798543021"></span>
 </div>
