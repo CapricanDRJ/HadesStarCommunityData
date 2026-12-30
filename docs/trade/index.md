@@ -167,32 +167,6 @@ searchHidden: true
             <td colspan="4">Guild: <a href="https://discord.com/channels/1427930801944662018">Station InterCorpos</a></td>
         </tr>
     </table>
-    <table>
-        <tr>
-            <th colspan="4" class="username-header">ᒍoᥱ⳽ᥴᖾꙆɩ🗽</th>
-        </tr>
-        <tr>
-            <th>Amount</th>
-            <th>Artifact</th>
-            <th>RS Level</th>
-            <th>%</th>
-        </tr>
-    
-        <tr>
-            <td colspan="4">💰 Wanting</td>
-        </tr>
-        
-                <tr>
-                    <td>3</td>
-                    <td><img src="default.png" alt="default"></td>
-                    <td>RS11</td>
-                    <td>260%</td>
-                </tr>
-            
-        <tr>
-            <td colspan="4">Guild: <a href="https://discord.com/channels/1447280335162441728">KOBOL</a></td>
-        </tr>
-    </table>
     </div>
 </body>
 </html>

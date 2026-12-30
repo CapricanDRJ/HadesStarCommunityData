@@ -1,9 +1,9 @@
 ---
 title: ​真·理
-description: W:2 L:3 D:0 Bonus ❌ 5%
+description: W:2 L:4 D:0 Bonus ❌ 5%
 image: ./favicon.png
-Summary: ❌ 0 - 24 **Critical Mass**
-date: 2025-11-08T15:54:44.000Z
+Summary: ❌ 0 - 15 **何为真理**
+date: 2026-12-30T12:09:17.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2025-11-08T15:54:44.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1183 🔻  (-10)|
-| ELO Competitive | 1205 🔻  (-11)|
-| Total Matches | 5 |
+| ELO Regular | 1172 🔻  (-12)|
+| ELO Competitive | 1199 🔻  (-6)|
+| Total Matches | 6 |
 | Wins | 2 |
-| Losses | 3 |
+| Losses | 4 |
 | Draws | 0 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1762185284,1761233375,1760008920,1759608102,1759529357];
+        let timestamps = [1798200557,1762185284,1761233375,1760008920,1759608102,1759529357];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/30 | 0-15 | [何为真理](https://ws.tsl.rocks/corp/862e97c5edefda9591478c11e2d99c48c2f37740e56655e0ef0a9c583ade4507/) |
 | ❌ | 2025/11/08 | 0-24 | [Critical Mass](https://ws.tsl.rocks/corp/97748c176e12f022cd0dc7253a1c70aac71ef0e421870edf4555e20d70aa9716/) |
 | ✅ | 2025/10/28 | 6-0 | [КОРПОРАЦИЯ ЗЛА](https://ws.tsl.rocks/corp/a62e0c19a9f2c6c172eaf34ce61be29e3e248e7cf2c0cbfe93bcb2f03a7501da/) |
 | ❌ | 2025/10/14 | 0-11 | [深域](https://ws.tsl.rocks/corp/eecda71374dad3401a154cda170518bbf578f7124c194849a529405246335626/) |
@@ -146,5 +147,5 @@ Corporation ID: 440e37b41933d6c2df898f91079251173dc970f82f497dd18239edb894d3bab8
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1762617284"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798632557"></span>
 </div>

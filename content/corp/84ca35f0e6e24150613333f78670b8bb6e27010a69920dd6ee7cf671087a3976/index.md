@@ -1,6 +1,6 @@
 ---
 title: ​CERBERUS SYSTEM
-description: W:49 L:22 D:1 Bonus ✅ 42%
+description: W:49 L:22 D:1 Bonus ❌ 11%
 image: ./favicon.png
 Summary: ↔️ 6 - 6 **ༀᅗBAR ESTELARᅗༀ**
 date: 2026-12-28T12:49:55.000Z
@@ -15,7 +15,7 @@ date: 2026-12-28T12:49:55.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 42%
+### Whitestar Bonus ❌ 11%
 
 | Statistic | Value |
 | --- | --- |

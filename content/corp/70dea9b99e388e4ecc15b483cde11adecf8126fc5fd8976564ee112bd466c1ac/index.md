@@ -1,6 +1,6 @@
 ---
 title: ​U.N.S.C
-description: W:5 L:8 D:2 Bonus ✅ 30%
+description: W:5 L:8 D:2 Bonus ✅ 32%
 image: ./favicon.png
 Summary: ✅ 3 - 0 **tournesol**
 date: 2026-12-29T22:40:35.000Z
@@ -15,7 +15,7 @@ date: 2026-12-29T22:40:35.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 30%
+### Whitestar Bonus ✅ 32%
 
 | Statistic | Value |
 | --- | --- |
