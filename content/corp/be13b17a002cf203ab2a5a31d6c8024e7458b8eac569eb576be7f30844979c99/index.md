@@ -1,9 +1,9 @@
 ---
 title: ​Planet Express
-description: W:35 L:12 D:1 Bonus ❌ 10%
+description: W:35 L:13 D:1 Bonus ❌ 10%
 image: ./favicon.png
-Summary: ✅ 19 - 3 **日月星辰**
-date: 2026-10-26T08:40:04.000Z
+Summary: ❌ 2 - 17 **Critical Mass**
+date: 2026-12-30T17:59:55.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -22,13 +22,12 @@ rzlich willkommen! Wir fliegen täglich RR und regelmäßig WZ.
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1377 🔺  (4)|
-| ELO Competitive | 1566 🔺  (4)|
-| Total Matches | 48 |
+| ELO Regular | 1366 🔻  (-11)|
+| ELO Competitive | 1560 🔻  (-6)|
+| Total Matches | 49 |
 | Wins | 35 |
-| Losses | 12 |
+| Losses | 13 |
 | Draws | 1 |
-| Streak | 3 |
 | Streak Record | 10 |
 | Flagship | 6 |
 
@@ -48,7 +47,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1792572004,1787682486,1783420189,1779965794,1776435555,1775977701,1775545360,1775110617,1774676158,1772985310,1769768498,1769017034,1767857566,1765389383,1762334600,1759288101,1757024720,1755986483,1755554374,1754656787,1753154660,1751469257,1749828568,1747391841,1747306201,1744731625,1742468663,1740412046,1739953154,1738862640,1737669327,1734785659,1733749335,1732016393,1729609397,1728131987,1724794724,1722301977,1719767932,1717622319,1716687350,1714506261,1714072389,1713639744,1712416222,1709576749,1705273257,1701644483];
+        let timestamps = [1798221595,1792572004,1787682486,1783420189,1779965794,1776435555,1775977701,1775545360,1775110617,1774676158,1772985310,1769768498,1769017034,1767857566,1765389383,1762334600,1759288101,1757024720,1755986483,1755554374,1754656787,1753154660,1751469257,1749828568,1747391841,1747306201,1744731625,1742468663,1740412046,1739953154,1738862640,1737669327,1734785659,1733749335,1732016393,1729609397,1728131987,1724794724,1722301977,1719767932,1717622319,1716687350,1714506261,1714072389,1713639744,1712416222,1709576749,1705273257,1701644483];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -145,6 +144,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/30 | 2-17 | [Critical Mass](https://ws.tsl.rocks/corp/97748c176e12f022cd0dc7253a1c70aac71ef0e421870edf4555e20d70aa9716/) |
 | ✅ | 2026/10/26 | 19-3 | [日月星辰](https://ws.tsl.rocks/corp/d4f02aae2e03f6d0af99e1291b59b8bc7ea9c5baae99fc2eff5afe1e4baedc30/) |
 | ✅ | 2026/08/30 | 7-0 | [three kitties](https://ws.tsl.rocks/corp/04ae72b5736fbdc80a2fe9e4c2baaad3258a1e0ef0acc8122295fb64d6b3d292/) |
 | ✅ | 2026/07/12 | 20-9 | [Hinterm Mars](https://ws.tsl.rocks/corp/a49fb97adf99c630611e791c8da7d8d9a198689fda80881a5e00e4b69b564bf7/) |
@@ -200,5 +200,5 @@ Corporation ID: be13b17a002cf203ab2a5a31d6c8024e7458b8eac569eb576be7f30844979c99
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1793004004"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798653595"></span>
 </div>

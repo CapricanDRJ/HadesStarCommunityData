@@ -1,6 +1,6 @@
 ---
 title: ​Space Potatoes
-description: W:35 L:3 D:0 Bonus ✅ 40%
+description: W:35 L:3 D:0 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ✅ 23 - 0 **ALPHA**
 date: 2026-12-23T18:09:35.000Z
@@ -15,7 +15,7 @@ date: 2026-12-23T18:09:35.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |
