@@ -1,6 +1,6 @@
 ---
 title: ​Crux Cadre
-description: W:86 L:80 D:4 Bonus ✅ 52%
+description: W:86 L:80 D:4 Bonus ✅ 54%
 image: ./favicon.png
 Summary: ✅ 32 - 4 **Yishun CC**
 date: 2026-12-30T16:24:45.000Z
@@ -18,7 +18,7 @@ e run with us! Say hi on Discord!
 <br>
 
 ### [Discord](https://discord.gg/8ZxKUEuxvy)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ✅ 54%
 
 | Statistic | Value |
 | --- | --- |

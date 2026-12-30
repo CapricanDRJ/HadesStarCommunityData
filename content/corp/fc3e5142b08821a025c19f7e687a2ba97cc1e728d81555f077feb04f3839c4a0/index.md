@@ -1,6 +1,6 @@
 ---
 title: ​柯伊伯带
-description: W:186 L:112 D:1 Bonus ✅ 54%
+description: W:186 L:112 D:1 Bonus ✅ 56%
 image: ./favicon.png
 Summary: ✅ 20 - 6 **SILVER TERRA**
 date: 2026-12-30T03:33:33.000Z
@@ -18,7 +18,7 @@ date: 2026-12-30T03:33:33.000Z
 <br>
 
 ### [Discord](https://discord.gg/xa5t5sD3Hx)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ✅ 56%
 
 | Statistic | Value |
 | --- | --- |

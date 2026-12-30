@@ -1,6 +1,6 @@
 ---
 title: ​HIGH COMMAND
-description: W:125 L:60 D:1 Bonus ✅ 50%
+description: W:125 L:60 D:1 Bonus ✅ 52%
 image: ./favicon.png
 Summary: ✅ 23 - 8 **VoidRunners**
 date: 2026-12-30T14:24:31.000Z
@@ -15,7 +15,7 @@ date: 2026-12-30T14:24:31.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 50%
+### Whitestar Bonus ✅ 52%
 
 | Statistic | Value |
 | --- | --- |
