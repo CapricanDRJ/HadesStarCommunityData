@@ -1,6 +1,6 @@
 ---
 title: ​Blood Hounds
-description: W:233 L:71 D:3 Bonus ✅ 56%
+description: W:233 L:71 D:3 Bonus ❌ 56%
 image: ./favicon.png
 Summary: ✅ 25 - 3 **северный шторм**
 date: 2026-12-23T06:49:40.000Z
@@ -16,7 +16,7 @@ No camping. Discord mandatory for ws
 <br>
 
 ### [Discord](https://discord.gg/https://discord.com/invite/jMqZD8XskE)
-### Whitestar Bonus ✅ 56%
+### Whitestar Bonus ❌ 56%
 
 | Statistic | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: ​ParalleL
-description: W:21 L:34 D:3 Bonus ✅ 36%
+description: W:21 L:34 D:3 Bonus ✅ 38%
 image: ./favicon.png
 Summary: ❌ 0 - 13 **Z\. O\. V\.**
 date: 2026-12-29T22:03:08.000Z
@@ -15,7 +15,7 @@ date: 2026-12-29T22:03:08.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 36%
+### Whitestar Bonus ✅ 38%
 
 | Statistic | Value |
 | --- | --- |
