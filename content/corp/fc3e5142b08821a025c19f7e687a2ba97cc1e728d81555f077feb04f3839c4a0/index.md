@@ -1,6 +1,6 @@
 ---
 title: ​柯伊伯带
-description: W:184 L:112 D:1 Bonus ✅ 54%
+description: W:184 L:112 D:1 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ✅ 19 - 9 **TheBasics**
 date: 2026-12-22T22:29:05.000Z
@@ -18,7 +18,7 @@ date: 2026-12-22T22:29:05.000Z
 <br>
 
 ### [Discord](https://discord.gg/xa5t5sD3Hx)
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |
