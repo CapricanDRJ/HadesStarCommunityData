@@ -1,6 +1,6 @@
 ---
 title: ​Red Dawn
-description: W:85 L:61 D:2 Bonus ✅ 48%
+description: W:85 L:61 D:2 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 14 - 11 **ༀᅗBAR ESTELARᅗༀ**
 date: 2026-12-23T14:10:17.000Z
@@ -19,7 +19,7 @@ date: 2026-12-23T14:10:17.000Z
 <br>
 
 ### [Discord](https://discord.gg/HAUXPBta)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

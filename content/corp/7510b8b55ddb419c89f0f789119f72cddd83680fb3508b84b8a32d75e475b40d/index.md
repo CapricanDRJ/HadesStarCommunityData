@@ -1,9 +1,9 @@
 ---
 title: ​莱恩星际
-description: W:4 L:8 D:1 Bonus ❌ 5%
+description: W:4 L:9 D:1 Bonus ❌ 5%
 image: ./favicon.png
-Summary: ✅ 7 - 2 **新手村**
-date: 2026-09-03T15:46:17.000Z
+Summary: ❌ 0 - 13 **萌新集团**
+date: 2026-12-30T14:44:34.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-09-03T15:46:17.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1156 🔺  (16)|
-| ELO Competitive | 1173 🔺  (16)|
-| Total Matches | 13 |
+| ELO Regular | 1144 🔻  (-12)|
+| ELO Competitive | 1162 🔻  (-11)|
+| Total Matches | 14 |
 | Wins | 4 |
-| Losses | 8 |
+| Losses | 9 |
 | Draws | 1 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1788018377,1787568612,1787114961,1786673736,1785501274,1784811790,1784152033,1783414182,1779937783,1779449206,1778686151,1778246000,1777794753];
+        let timestamps = [1798209874,1788018377,1787568612,1787114961,1786673736,1785501274,1784811790,1784152033,1783414182,1779937783,1779449206,1778686151,1778246000,1777794753];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -139,6 +139,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/30 | 0-13 | [萌新集团](https://ws.tsl.rocks/corp/cda6bb5c1bf595967bd6f4a2e94f7c7fcc50df3774ccee7939822c252b9cd224/) |
 | ✅ | 2026/09/03 | 7-2 | [新手村](https://ws.tsl.rocks/corp/cbf6b36fe961a15bd7b120461660f584478561ffc203bc4735bbbc4e2fec5b89/) |
 | ❌ | 2026/08/29 | 0-7 | [龙的传人分团](https://ws.tsl.rocks/corp/fece9fd0a3d132703f79a07d06b758e02f808f5ca3c915b0874253d307021adc/) |
 | ❌ | 2026/08/24 | 0-5 | [甜甜圈](https://ws.tsl.rocks/corp/b908aab2a29dfae88b897ba94f2fa7e506dd2c754e2fbc8389b8d54e22382557/) |
@@ -159,5 +160,5 @@ Corporation ID: 7510b8b55ddb419c89f0f789119f72cddd83680fb3508b84b8a32d75e475b40d
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1788450377"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798641874"></span>
 </div>
