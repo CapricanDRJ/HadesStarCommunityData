@@ -1,9 +1,9 @@
 ---
 title: ​-time-
-description: W:0 L:3 D:0 Bonus ❌ 2%
+description: W:0 L:4 D:0 Bonus ❌ 3%
 image: ./favicon.png
-Summary: ❌ 0 - 6 **ParalleL**
-date: 2026-12-24T13:31:18.000Z
+Summary: ❌ 0 - 7 **太阳系星盟·白星观测站**
+date: 2026-12-30T09:29:02.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,15 +15,15 @@ date: 2026-12-24T13:31:18.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 2%
+### Whitestar Bonus ❌ 3%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1156 🔻  (-15)|
-| ELO Competitive | 1176 🔻  (-7)|
-| Total Matches | 3 |
+| ELO Regular | 1145 🔻  (-11)|
+| ELO Competitive | 1165 🔻  (-11)|
+| Total Matches | 4 |
 | Wins | 0 |
-| Losses | 3 |
+| Losses | 4 |
 | Draws | 0 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797687078,1797186159,1785245712];
+        let timestamps = [1798190942,1797687078,1797186159,1785245712];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2026/12/30 | 0-7 | [太阳系星盟·白星观测站](https://ws.tsl.rocks/corp/956fd97c2d6b7d9dc5c9859f2ca6e43bfdff0036065408f26bdd4bb179173499/) |
 | ❌ | 2026/12/24 | 0-6 | [ParalleL](https://ws.tsl.rocks/corp/b0d15e4f5192e204134729b5923bfc506025455da73f5f107bddc44e5d673b22/) |
 | ❌ | 2026/12/18 | 0-2 | [遨游星空 kdy分盟](https://ws.tsl.rocks/corp/74a42c9e5b716ea7c784243c029ad5dc1871f6b81692170099efdf8d3f94ba8f/) |
 | ❌ | 2026/08/02 | 0-4 | [九州·白星](https://ws.tsl.rocks/corp/1ece3c742f5a63f10019098583abc17ef0a392394933e56e5c657f4f0b920820/) |
@@ -144,5 +145,5 @@ Corporation ID: d43dc9815bb9001b28ccdc0a3832a90c4851ea73dbaddc8f5afac4f867e97343
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1798119078"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798622942"></span>
 </div>

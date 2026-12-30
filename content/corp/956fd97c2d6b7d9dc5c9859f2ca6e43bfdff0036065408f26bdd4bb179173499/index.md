@@ -1,9 +1,9 @@
 ---
 title: ​太阳系星盟·白星观测站
-description: W:13 L:7 D:0 Bonus ❌ 7%
+description: W:14 L:7 D:0 Bonus ✅ 34%
 image: ./favicon.png
-Summary: ❌ 2 - 7 **无人深空**
-date: 2026-12-16T11:54:04.000Z
+Summary: ✅ 7 - 0 **\-time\-**
+date: 2026-12-30T09:29:02.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-12-16T11:54:04.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 7%
+### Whitestar Bonus ✅ 34%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1252 🔻  (-15)|
-| ELO Competitive | 1279 🔻  (-8)|
-| Total Matches | 20 |
-| Wins | 13 |
+| ELO Regular | 1263 🔺  (11)|
+| ELO Competitive | 1289 🔺  (11)|
+| Total Matches | 21 |
+| Wins | 14 |
 | Losses | 7 |
 | Draws | 0 |
 | Streak Record | 9 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796990044,1796369531,1795674714,1794567344,1790647035,1790080159,1789869580,1789647882,1789166042,1788525147,1787401866,1786111155,1785673723,1770164230,1757827833,1755128862,1754696754,1754110498,1753671196,1753103273];
+        let timestamps = [1798190942,1796990044,1796369531,1795674714,1794567344,1790647035,1790080159,1789869580,1789647882,1789166042,1788525147,1787401866,1786111155,1785673723,1770164230,1757827833,1755128862,1754696754,1754110498,1753671196,1753103273];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/30 | 7-0 | [\-time\-](https://ws.tsl.rocks/corp/d43dc9815bb9001b28ccdc0a3832a90c4851ea73dbaddc8f5afac4f867e97343/) |
 | ❌ | 2026/12/16 | 2-7 | [无人深空](https://ws.tsl.rocks/corp/932e5b765751f58f44617f33980535a067e92530b0243b0a983daa4f45dc03fc/) |
 | ✅ | 2026/12/09 | 5-3 | [Keltiad](https://ws.tsl.rocks/corp/65e85bf371d3816b9fde6543ff13b0911ac57ac916e3a589dbce3b1a95b40618/) |
 | ❌ | 2026/12/01 | 0-21 | [Deathwatch](https://ws.tsl.rocks/corp/721ab2f79e826f2b11873555f03672f2e792d867532b453e179dc4dd9cf24704/) |
@@ -167,5 +168,5 @@ Corporation ID: 956fd97c2d6b7d9dc5c9859f2ca6e43bfdff0036065408f26bdd4bb179173499
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797422044"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798622942"></span>
 </div>
