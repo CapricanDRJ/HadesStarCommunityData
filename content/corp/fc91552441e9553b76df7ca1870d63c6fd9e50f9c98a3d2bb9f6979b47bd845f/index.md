@@ -1,9 +1,9 @@
 ---
 title: ​the heavy
-description: W:30 L:23 D:0 Bonus ❌ 12%
+description: W:31 L:23 D:0 Bonus ✅ 44%
 image: ./favicon.png
-Summary: ❌ 15 - 18 **Polish Pirates**
-date: 2026-12-18T07:27:47.000Z
+Summary: ✅ 35 - 7 **Highlife**
+date: 2026-12-30T23:25:26.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,14 +19,14 @@ Discord mandatory to stay: <b><color=#FFFF00>6vgrePN</color></b>
 <br>
 
 ### [Discord](https://discord.gg/6vgrePN)
-### Whitestar Bonus ❌ 12%
+### Whitestar Bonus ✅ 44%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1282 🔻  (-6)|
-| ELO Competitive | 1492 🔻  (-2)|
-| Total Matches | 53 |
-| Wins | 30 |
+| ELO Regular | 1285 🔺  (3)|
+| ELO Competitive | 1501 🔺  (9)|
+| Total Matches | 54 |
+| Wins | 31 |
 | Losses | 23 |
 | Draws | 0 |
 | Streak Record | 6 |
@@ -48,7 +48,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797146867,1795535154,1790717630,1785938714,1783896969,1778441614,1776035391,1768890546,1767020826,1765743024,1762112579,1747611513,1744938628,1744906813,1744003493,1740990821,1740302062,1739135209,1737885379,1736695659,1734252324,1733048909,1732443391,1731220373,1730028292,1728849992,1727441400,1726984959,1726426743,1725830245,1725213931,1724579855,1723355256,1722201012,1719733669,1719190667,1717923226,1716730324,1715520399,1714331387,1713676996,1711927950,1711312574,1710707726,1710094765,1709493520,1708854984,1708265717,1705245905,1703435900,1702210706,1700385790,1699168823];
+        let timestamps = [1798241126,1797146867,1795535154,1790717630,1785938714,1783896969,1778441614,1776035391,1768890546,1767020826,1765743024,1762112579,1747611513,1744938628,1744906813,1744003493,1740990821,1740302062,1739135209,1737885379,1736695659,1734252324,1733048909,1732443391,1731220373,1730028292,1728849992,1727441400,1726984959,1726426743,1725830245,1725213931,1724579855,1723355256,1722201012,1719733669,1719190667,1717923226,1716730324,1715520399,1714331387,1713676996,1711927950,1711312574,1710707726,1710094765,1709493520,1708854984,1708265717,1705245905,1703435900,1702210706,1700385790,1699168823];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -156,6 +156,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/30 | 35-7 | [Highlife](https://ws.tsl.rocks/corp/e667e116808de19118853c1729815a3431a83531f951514ab8aa77a345cc8e40/) |
 | ❌ | 2026/12/18 | 15-18 | [Polish Pirates](https://ws.tsl.rocks/corp/e73d410a73bca6a1161056891e484b32cac940c0d94d20c92ed085683524652b/) |
 | ❌ | 2026/11/29 | 18-32 | [Stellar Exports](https://ws.tsl.rocks/corp/44e91582df527f0e9d3977b4c713db38b9c73a98e95ba353eccdcc601e64d027/) |
 | ✅ | 2026/10/04 | 26-4 | [UAGC](https://ws.tsl.rocks/corp/1be720217ab52db12c48c73fc6d02f0cd66130efe05373dd97926fac3992557d/) |
@@ -216,5 +217,5 @@ Corporation ID: fc91552441e9553b76df7ca1870d63c6fd9e50f9c98a3d2bb9f6979b47bd845f
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1797578867"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798673126"></span>
 </div>

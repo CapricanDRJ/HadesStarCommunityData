@@ -1,9 +1,9 @@
 ---
 title: ​Kobol
-description: W:24 L:30 D:2 Bonus ❌ 13%
+description: W:26 L:30 D:2 Bonus ✅ 46%
 image: ./favicon.png
-Summary: ❌ 1 - 29 **地球联合**
-date: 2026-11-29T06:20:16.000Z
+Summary: ✅ 35 - 0 **VoidRunners**
+date: 2026-12-30T22:21:01.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,16 +15,17 @@ date: 2026-11-29T06:20:16.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 13%
+### Whitestar Bonus ✅ 46%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1249 🔻  (-10)|
-| ELO Competitive | 1501 🔻  (-11)|
-| Total Matches | 56 |
-| Wins | 24 |
+| ELO Regular | 1260 🔺  (6)|
+| ELO Competitive | 1515 🔺  (14)|
+| Total Matches | 58 |
+| Wins | 26 |
 | Losses | 30 |
 | Draws | 2 |
+| Streak | 2 |
 | Streak Record | 7 |
 | Flagship | 0 |
 
@@ -44,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795501216,1793335514,1790877747,1790835386,1788242196,1788238291,1785823956,1785820351,1783541267,1783535556,1781212846,1780993825,1778564221,1778561799,1776147748,1776142341,1773771848,1773727080,1771928095,1771312815,1771308611,1770584302,1769981866,1768887843,1768887843,1767594398,1766471011,1766469509,1765777532,1765777269,1765219029,1764610872,1764055878,1761632448,1759220197,1756851360,1754375527,1749555090,1747115993,1745180582,1744740041,1740993525,1740990821,1740309574,1740301761,1739729590,1739721774,1739041143,1738574668,1738569647,1737911230,1737910930,1737324967,1734702427,1734270105,1734264946];
+        let timestamps = [1798237261,1798236318,1795501216,1793335514,1790877747,1790835386,1788242196,1788238291,1785823956,1785820351,1783541267,1783535556,1781212846,1780993825,1778564221,1778561799,1776147748,1776142341,1773771848,1773727080,1771928095,1771312815,1771308611,1770584302,1769981866,1768887843,1768887843,1767594398,1766471011,1766469509,1765777532,1765777269,1765219029,1764610872,1764055878,1761632448,1759220197,1756851360,1754375527,1749555090,1747115993,1745180582,1744740041,1740993525,1740990821,1740309574,1740301761,1739729590,1739721774,1739041143,1738574668,1738569647,1737911230,1737910930,1737324967,1734702427,1734270105,1734264946];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -145,6 +146,8 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/30 | 35-0 | [VoidRunners](https://ws.tsl.rocks/corp/5d195a83bdec92e83e1f97ed8b05b35254ade000cd6ca979b81921c702b34a23/) |
+| ✅ | 2026/12/30 | 33-0 | [UFO](https://ws.tsl.rocks/corp/920537bbdadc8e0f3ba0a5bf70b777bf8ca14cde8723f0364eb0a6c3a93eb685/) |
 | ❌ | 2026/11/29 | 1-29 | [地球联合](https://ws.tsl.rocks/corp/600f9edf51df1f1afe62db4c64e95b969ac6824a6a08d1a483beaec015ba2e25/) |
 | ❌ | 2026/11/04 | 14-29 | [万星联盟](https://ws.tsl.rocks/corp/d026d8709834bc63f871c9bad372f834210c3efaa3826f53984199523d2ed9ed/) |
 | ❌ | 2026/10/06 | 2-21 | [CERBERUS SYSTEM](https://ws.tsl.rocks/corp/84ca35f0e6e24150613333f78670b8bb6e27010a69920dd6ee7cf671087a3976/) |
@@ -208,5 +211,5 @@ Corporation ID: cddf348d817603361afcf0dff01448937863b586e921963a8085f059a14b945a
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1795933216"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798669261"></span>
 </div>
