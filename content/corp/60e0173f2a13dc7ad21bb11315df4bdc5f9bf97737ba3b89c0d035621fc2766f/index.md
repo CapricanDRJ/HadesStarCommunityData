@@ -1,6 +1,6 @@
 ---
 title: ​SILVER TERRA
-description: W:102 L:72 D:2 Bonus ✅ 48%
+description: W:102 L:72 D:2 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ❌ 6 - 20 **柯伊伯带**
 date: 2026-12-30T03:33:33.000Z
@@ -18,7 +18,7 @@ date: 2026-12-30T03:33:33.000Z
 <br>
 
 ### [Discord](https://discord.gg/https://discord.com/invite/VmBbr8sy)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |

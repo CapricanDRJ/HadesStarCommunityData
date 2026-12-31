@@ -1,9 +1,9 @@
 ---
 title: ​Cerulean Galaxy
-description: W:7 L:10 D:1 Bonus ❌ 6%
+description: W:8 L:10 D:1 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ❌ 0 - 5 **碧霄殿**
-date: 2026-12-24T17:26:43.000Z
+Summary: ✅ 10 - 0 **General**
+date: 2026-12-31T21:42:49.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-12-24T17:26:43.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 6%
+### Whitestar Bonus ✅ 32%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1185 🔻  (-12)|
-| ELO Competitive | 1263 🔻  (-4)|
-| Total Matches | 18 |
-| Wins | 7 |
+| ELO Regular | 1189 🔺  (5)|
+| ELO Competitive | 1276 🔺  (14)|
+| Total Matches | 19 |
+| Wins | 8 |
 | Losses | 10 |
 | Draws | 1 |
 | Streak Record | 2 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797701203,1797110820,1796007310,1795448352,1794184049,1792950163,1792263193,1791648272,1790718531,1789861880,1789374825,1788809687,1788311544,1787878377,1787439728,1786920878,1786294730,1785781596];
+        let timestamps = [1798321369,1797701203,1797110820,1796007310,1795448352,1794184049,1792950163,1792263193,1791648272,1790718531,1789861880,1789374825,1788809687,1788311544,1787878377,1787439728,1786920878,1786294730,1785781596];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -135,6 +135,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/31 | 10-0 | [General](https://ws.tsl.rocks/corp/82f142db6c5d19268a598fa5dc5b7ccf0554422791925a821cd5b839718cf0e6/) |
 | ❌ | 2026/12/24 | 0-5 | [碧霄殿](https://ws.tsl.rocks/corp/7e12fd0fd0a01af1c797f73316b305a21078e46bd75758850438f20357276ebf/) |
 | ✅ | 2026/12/17 | 7-3 | [SPACING GUILD](https://ws.tsl.rocks/corp/e81af8fe50f976167d2ea644004ff2e4c9ce0e7b399b754c06c4c831934842fd/) |
 | ✅ | 2026/12/05 | 11-3 | [Вселенские 40%](https://ws.tsl.rocks/corp/963d73346ebb929607f54404f481ac2273b4f483915b93144d0757b066a1fd99/) |
@@ -160,5 +161,5 @@ Corporation ID: 98c9053a60d3bc0613bf07b80ddef20dc769971ff9a51f1a9b47741744c915aa
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1798133203"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798753369"></span>
 </div>

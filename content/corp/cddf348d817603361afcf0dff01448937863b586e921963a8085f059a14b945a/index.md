@@ -1,6 +1,6 @@
 ---
 title: ​Kobol
-description: W:26 L:30 D:2 Bonus ✅ 46%
+description: W:26 L:30 D:2 Bonus ✅ 48%
 image: ./favicon.png
 Summary: ✅ 35 - 0 **VoidRunners**
 date: 2026-12-30T22:21:01.000Z
@@ -15,7 +15,7 @@ date: 2026-12-30T22:21:01.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ✅ 48%
 
 | Statistic | Value |
 | --- | --- |
