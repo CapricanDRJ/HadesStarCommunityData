@@ -1,6 +1,6 @@
 ---
 title: ​Industrial W.O
-description: W:110 L:70 D:3 Bonus ✅ 48%
+description: W:110 L:70 D:3 Bonus ❌ 14%
 image: ./favicon.png
 Summary: ✅ 36 - 0 **VoidRunners**
 date: 2026-12-24T08:40:49.000Z
@@ -18,7 +18,7 @@ emoved after x time . Sec corps: Zeta Divison, Dirty Minds INC
 <br>
 
 ### [Discord](https://discord.gg/QJASDtk4j7)
-### Whitestar Bonus ✅ 48%
+### Whitestar Bonus ❌ 14%
 
 | Statistic | Value |
 | --- | --- |
