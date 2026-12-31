@@ -1,6 +1,6 @@
 ---
 title: ​Новый Мир
-description: W:51 L:35 D:1 Bonus ✅ 44%
+description: W:51 L:35 D:1 Bonus ✅ 46%
 image: ./favicon.png
 Summary: ✅ 17 - 0 **BRASIL ACADEMY**
 date: 2026-12-29T14:12:21.000Z
@@ -15,7 +15,7 @@ date: 2026-12-29T14:12:21.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ✅ 46%
 
 | Statistic | Value |
 | --- | --- |

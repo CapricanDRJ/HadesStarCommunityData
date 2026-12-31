@@ -1,6 +1,6 @@
 ---
 title: ​自由之地
-description: W:26 L:14 D:2 Bonus ✅ 36%
+description: W:26 L:14 D:2 Bonus ✅ 38%
 image: ./favicon.png
 Summary: ✅ 26 - 0 **异星旅人（流浪地球第2分盟）**
 date: 2026-12-30T01:03:22.000Z
@@ -15,7 +15,7 @@ date: 2026-12-30T01:03:22.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 36%
+### Whitestar Bonus ✅ 38%
 
 | Statistic | Value |
 | --- | --- |

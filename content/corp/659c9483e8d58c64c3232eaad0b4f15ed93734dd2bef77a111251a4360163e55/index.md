@@ -1,9 +1,9 @@
 ---
 title: ​Ereboros
-description: W:17 L:9 D:0 Bonus ❌ 8%
+description: W:18 L:9 D:0 Bonus ✅ 36%
 image: ./favicon.png
-Summary: ❌ 3 - 7 **太阳系星盟**
-date: 2026-12-25T06:07:49.000Z
+Summary: ✅ 14 - 3 **GermanSpaceDuo**
+date: 2026-12-31T14:06:54.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,14 +15,14 @@ date: 2026-12-25T06:07:49.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 8%
+### Whitestar Bonus ✅ 36%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1246 🔻  (-17)|
-| ELO Competitive | 1332 🔻  (-17)|
-| Total Matches | 26 |
-| Wins | 17 |
+| ELO Regular | 1253 🔺  (7)|
+| ELO Competitive | 1340 🔺  (8)|
+| Total Matches | 27 |
+| Wins | 18 |
 | Losses | 9 |
 | Draws | 0 |
 | Streak Record | 8 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797746869,1796954601,1796288736,1795730381,1795058453,1794511482,1793919399,1793291360,1792672690,1792107148,1791472838,1790774098,1790248687,1789633765,1789043128,1788490602,1787831502,1787237236,1786702719,1786043265,1785421660,1784823508,1784201293,1783599243,1783013711,1782127402];
+        let timestamps = [1798294014,1797746869,1796954601,1796288736,1795730381,1795058453,1794511482,1793919399,1793291360,1792672690,1792107148,1791472838,1790774098,1790248687,1789633765,1789043128,1788490602,1787831502,1787237236,1786702719,1786043265,1785421660,1784823508,1784201293,1783599243,1783013711,1782127402];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -142,6 +142,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/31 | 14-3 | [GermanSpaceDuo](https://ws.tsl.rocks/corp/4845b9c456dec1856ed2c9bdcf6e1cf6d0d18460e78de1d40daf20df8ff99933/) |
 | ❌ | 2026/12/25 | 3-7 | [太阳系星盟](https://ws.tsl.rocks/corp/95985d5638e8398d249c8e1660b53ccf4b8c3227e16e61b8e0ee78a867db650d/) |
 | ❌ | 2026/12/16 | 3-6 | [共联·世界](https://ws.tsl.rocks/corp/27b93d92a4266844042e082f8205dd0007064f762a2559db1d45c09dde41d0bf/) |
 | ❌ | 2026/12/08 | 3-7 | [CORE INFLICTION](https://ws.tsl.rocks/corp/3f19dc83ca1c752b1580721e286ad8904ba9035827b1efc238a25d7f62179b62/) |
@@ -175,5 +176,5 @@ Corporation ID: 659c9483e8d58c64c3232eaad0b4f15ed93734dd2bef77a111251a4360163e55
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1798178869"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798726014"></span>
 </div>
