@@ -1,6 +1,6 @@
 ---
 title: ​中华五千年
-description: W:35 L:22 D:3 Bonus ✅ 40%
+description: W:35 L:22 D:3 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ✅ 20 - 0 **使命白星**
 date: 2026-12-24T04:58:40.000Z
@@ -15,7 +15,7 @@ date: 2026-12-24T04:58:40.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |

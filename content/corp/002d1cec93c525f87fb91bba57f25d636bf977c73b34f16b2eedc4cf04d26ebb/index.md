@@ -1,6 +1,6 @@
 ---
 title: ​REAPERS
-description: W:62 L:16 D:2 Bonus ✅ 40%
+description: W:62 L:16 D:2 Bonus ✅ 42%
 image: ./favicon.png
 Summary: ✅ 14 - 0 **Anarchy G13**
 date: 2026-12-30T02:16:25.000Z
@@ -15,7 +15,7 @@ date: 2026-12-30T02:16:25.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ✅ 42%
 
 | Statistic | Value |
 | --- | --- |

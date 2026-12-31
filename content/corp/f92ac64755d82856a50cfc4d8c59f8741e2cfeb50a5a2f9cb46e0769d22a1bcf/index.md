@@ -1,9 +1,9 @@
 ---
 title: ​秉元握枢斡化坎离玄墟旌部
-description: W:3 L:3 D:0 Bonus ❌ 6%
+description: W:4 L:3 D:0 Bonus ✅ 32%
 image: ./favicon.png
-Summary: ✅ 10 - 9 **New YuGiOh**
-date: 2026-12-01T09:43:05.000Z
+Summary: ✅ 12 - 3 **The Allegiant**
+date: 2026-12-31T04:45:54.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -15,18 +15,18 @@ date: 2026-12-01T09:43:05.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 6%
+### Whitestar Bonus ✅ 32%
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1214 🔺  (27)|
-| ELO Competitive | 1244 🔺  (28)|
-| Total Matches | 6 |
-| Wins | 3 |
+| ELO Regular | 1228 🔺  (14)|
+| ELO Competitive | 1269 🔺  (25)|
+| Total Matches | 7 |
+| Wins | 4 |
 | Losses | 3 |
 | Draws | 0 |
-| Streak | 2 |
-| Streak Record | 2 |
+| Streak | 3 |
+| Streak Record | 3 |
 | Flagship | 0 |
 
 ---
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795686185,1795673914,1793889602,1793848209,1793352476,1793336316];
+        let timestamps = [1798260354,1795686185,1795673914,1793889602,1793848209,1793352476,1793336316];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2026/12/31 | 12-3 | [The Allegiant](https://ws.tsl.rocks/corp/1c4cfbcf7902769aff100297d9174153f4c0528ed07918ba494f763a1315ffc6/) |
 | ✅ | 2026/12/01 | 10-9 | [New YuGiOh](https://ws.tsl.rocks/corp/14dfb83015e3c431e3b62aa4d0a6966657e5a34996e34d185efb92f703eda337/) |
 | ✅ | 2026/12/01 | 11-3 | [Void Blade](https://ws.tsl.rocks/corp/c5fe94d2b0619190543803f19aea2f70714f32e99c3461b55728522afb0090cc/) |
 | ❌ | 2026/11/10 | 0-8 | [CORE INFLICTION](https://ws.tsl.rocks/corp/3f19dc83ca1c752b1580721e286ad8904ba9035827b1efc238a25d7f62179b62/) |
@@ -149,5 +150,5 @@ Corporation ID: f92ac64755d82856a50cfc4d8c59f8741e2cfeb50a5a2f9cb46e0769d22a1bcf
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796118185"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798692354"></span>
 </div>
