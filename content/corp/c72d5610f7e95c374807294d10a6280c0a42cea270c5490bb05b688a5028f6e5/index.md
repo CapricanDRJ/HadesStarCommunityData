@@ -1,6 +1,6 @@
 ---
 title: ​Sol
-description: W:0 L:2 D:0 Bonus ❌ 
+description: W:0 L:2 D:0 Bonus ❌ 8%
 image: ./favicon.png
 Summary: ❌ 0 - 29 **DOMOVINA**
 date: 2026-01-17T23:08:11.000Z
@@ -15,7 +15,7 @@ date: 2026-01-17T23:08:11.000Z
 ```
 <br>
 
-### Whitestar Bonus ❌ 
+### Whitestar Bonus ❌ 8%
 
 | Statistic | Value |
 | --- | --- |

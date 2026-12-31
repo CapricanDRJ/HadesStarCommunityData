@@ -1,6 +1,6 @@
 ---
 title: ​Hinterm Mars
-description: W:124 L:122 D:3 Bonus ✅ 52%
+description: W:124 L:122 D:3 Bonus ❌ 16%
 image: ./favicon.png
 Summary: ✅ 10 - 6 **Kelebra**
 date: 2026-12-24T16:11:36.000Z
@@ -18,7 +18,7 @@ besten deutschen Konzerns. Konzernübergreifende RR7+ und wöchentliche
 <br>
 
 ### [Discord](https://discord.gg/SK46885)
-### Whitestar Bonus ✅ 52%
+### Whitestar Bonus ❌ 16%
 
 | Statistic | Value |
 | --- | --- |
