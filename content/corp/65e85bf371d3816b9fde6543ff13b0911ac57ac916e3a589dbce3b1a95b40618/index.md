@@ -1,6 +1,6 @@
 ---
 title: ​Keltiad
-description: W:3 L:5 D:1 Bonus ✅ 30%
+description: W:3 L:5 D:1 Bonus ❌ 5%
 image: ./favicon.png
 Summary: ❌ 2 - 3 **遨游星空 kdy分盟**
 date: 2026-12-29T11:17:01.000Z
@@ -15,7 +15,7 @@ date: 2026-12-29T11:17:01.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 30%
+### Whitestar Bonus ❌ 5%
 
 | Statistic | Value |
 | --- | --- |
