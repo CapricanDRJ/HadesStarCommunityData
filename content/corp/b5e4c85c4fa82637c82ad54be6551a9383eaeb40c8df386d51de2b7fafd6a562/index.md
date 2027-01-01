@@ -1,9 +1,9 @@
 ---
 title: ​Sunat.
-description: W:8 L:10 D:3 Bonus ❌ 6%
+description: W:8 L:11 D:3 Bonus ❌ 6%
 image: ./favicon.png
-Summary: ❌ 3 - 16 **Ainz ooal gown**
-date: 2026-12-26T13:25:42.000Z
+Summary: ❌ 3 - 6 **Void Blade**
+date: 2027-01-01T05:18:30.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-12-26T13:25:42.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1190 🔻  (-4)|
-| ELO Competitive | 1232 🔻  (-2)|
-| Total Matches | 21 |
+| ELO Regular | 1176 🔻  (-14)|
+| ELO Competitive | 1217 🔻  (-15)|
+| Total Matches | 22 |
 | Wins | 8 |
-| Losses | 10 |
+| Losses | 11 |
 | Draws | 3 |
 | Streak Record | 2 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797859542,1797344952,1796806202,1795618050,1795096295,1794606582,1793986078,1793369791,1792909010,1792440732,1791936957,1791500480,1790950145,1789664106,1789199819,1788508720,1788067046,1787624204,1787181799,1783939023,1781876811];
+        let timestamps = [1798348710,1797859542,1797344952,1796806202,1795618050,1795096295,1794606582,1793986078,1793369791,1792909010,1792440732,1791936957,1791500480,1790950145,1789664106,1789199819,1788508720,1788067046,1787624204,1787181799,1783939023,1781876811];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -140,6 +140,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2027/01/01 | 3-6 | [Void Blade](https://ws.tsl.rocks/corp/c5fe94d2b0619190543803f19aea2f70714f32e99c3461b55728522afb0090cc/) |
 | ❌ | 2026/12/26 | 3-16 | [Ainz ooal gown](https://ws.tsl.rocks/corp/9ddbd46282a5ceb0dad9e05cf8434a9afe6398c4d2f3a4d54113fa6298ae6f2d/) |
 | ❌ | 2026/12/20 | 0-11 | [萌新集团](https://ws.tsl.rocks/corp/cda6bb5c1bf595967bd6f4a2e94f7c7fcc50df3774ccee7939822c252b9cd224/) |
 | ❌ | 2026/12/14 | 3-8 | [Quantum Mass](https://ws.tsl.rocks/corp/44d9c6eeca8ee3bf778e4151cd31aa5ac12fb892236081fc3d7d09271a821f2b/) |
@@ -168,5 +169,5 @@ Corporation ID: b5e4c85c4fa82637c82ad54be6551a9383eaeb40c8df386d51de2b7fafd6a562
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1798291542"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798780710"></span>
 </div>

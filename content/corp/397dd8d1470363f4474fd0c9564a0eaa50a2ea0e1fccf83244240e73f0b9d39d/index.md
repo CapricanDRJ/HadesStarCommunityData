@@ -1,9 +1,9 @@
 ---
 title: ​Extinct Honor
-description: W:11 L:0 D:0 Bonus ✅ 34%
+description: W:12 L:0 D:0 Bonus ✅ 34%
 image: ./favicon.png
-Summary: ✅ 23 - 3 **新?的星际集团?**
-date: 2026-12-27T00:46:50.000Z
+Summary: ✅ 15 - 0 **63SALVADORES36**
+date: 2027-01-01T04:43:27.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,14 +19,14 @@ date: 2026-12-27T00:46:50.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1337 🔺  (12)|
-| ELO Competitive | 1382 🔺  (24)|
-| Total Matches | 11 |
-| Wins | 11 |
+| ELO Regular | 1349 🔺  (12)|
+| ELO Competitive | 1405 🔺  (23)|
+| Total Matches | 12 |
+| Wins | 12 |
 | Losses | 0 |
 | Draws | 0 |
-| Streak | 11 |
-| Streak Record | 11 |
+| Streak | 12 |
+| Streak Record | 12 |
 | Flagship | 0 |
 
 ---
@@ -45,7 +45,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797900410,1797379209,1796925763,1796493588,1796044905,1795543266,1795110415,1794646043,1794199664,1793767406,1793075607];
+        let timestamps = [1798346607,1797900410,1797379209,1796925763,1796493588,1796044905,1795543266,1795110415,1794646043,1794199664,1793767406,1793075607];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -136,6 +136,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ✅ | 2027/01/01 | 15-0 | [63SALVADORES36](https://ws.tsl.rocks/corp/ac4e1665a51bdd039d04798e56c3bd85b526c57cf7015fd400b6c8d8ccd959a3/) |
 | ✅ | 2026/12/27 | 23-3 | [新?的星际集团?](https://ws.tsl.rocks/corp/22bf8dd694333c9c627c373b02fed1704094cf10e94618c1f79feaef53183e7e/) |
 | ✅ | 2026/12/21 | 29-2 | [共联·世界](https://ws.tsl.rocks/corp/27b93d92a4266844042e082f8205dd0007064f762a2559db1d45c09dde41d0bf/) |
 | ✅ | 2026/12/15 | 21-0 | [Страж Галактики](https://ws.tsl.rocks/corp/ab4f340d0afdb0896e9ea68431795c811edc1afc130d1e15d53b78abfaf1bace/) |
@@ -154,5 +155,5 @@ Corporation ID: 397dd8d1470363f4474fd0c9564a0eaa50a2ea0e1fccf83244240e73f0b9d39d
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1798332410"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798778607"></span>
 </div>
