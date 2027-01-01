@@ -1,6 +1,6 @@
 ---
 title: ​СССР
-description: W:181 L:83 D:3 Bonus ❌ 56%
+description: W:181 L:83 D:3 Bonus ❌ 18%
 image: ./favicon.png
 Summary: ❌ 6 - 9 **Stellar Exports**
 date: 2026-12-27T17:18:14.000Z
@@ -21,7 +21,7 @@ Discord: discord.gg/aWj7XRq
 <br>
 
 ### [Discord](https://discord.gg/aWj7XRq)
-### Whitestar Bonus ❌ 56%
+### Whitestar Bonus ❌ 18%
 
 | Statistic | Value |
 | --- | --- |
