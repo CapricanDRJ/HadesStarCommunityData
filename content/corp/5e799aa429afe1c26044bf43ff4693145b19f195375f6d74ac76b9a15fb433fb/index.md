@@ -1,9 +1,9 @@
 ---
 title: ​宇宙聯盟分團
-description: W:0 L:4 D:0 Bonus ❌ 3%
+description: W:0 L:5 D:0 Bonus ❌ 3%
 image: ./favicon.png
-Summary: ❌ 2 - 3 **Void Blade**
-date: 2026-12-11T13:41:16.000Z
+Summary: ❌ 0 - 6 **拼好团**
+date: 2027-01-01T10:33:58.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-12-11T13:41:16.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1155 🔻  (-14)|
-| ELO Competitive | 1165 🔻  (-14)|
-| Total Matches | 4 |
+| ELO Regular | 1143 🔻  (-12)|
+| ELO Competitive | 1155 🔻  (-11)|
+| Total Matches | 5 |
 | Wins | 0 |
-| Losses | 4 |
+| Losses | 5 |
 | Draws | 0 |
 | Flagship | 0 |
 
@@ -43,7 +43,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1796564476,1795770020,1795170183,1794577257];
+        let timestamps = [1798367638,1796564476,1795770020,1795170183,1794577257];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -134,6 +134,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2027/01/01 | 0-6 | [拼好团](https://ws.tsl.rocks/corp/a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a/) |
 | ❌ | 2026/12/11 | 2-3 | [Void Blade](https://ws.tsl.rocks/corp/c5fe94d2b0619190543803f19aea2f70714f32e99c3461b55728522afb0090cc/) |
 | ❌ | 2026/12/02 | 3-6 | [Akatsuki](https://ws.tsl.rocks/corp/0880fb62935100a6f3cdc0a0ef241c19a582d74e3886292dec7e096d3a518939/) |
 | ❌ | 2026/11/25 | 2-17 | [Deathwatch](https://ws.tsl.rocks/corp/721ab2f79e826f2b11873555f03672f2e792d867532b453e179dc4dd9cf24704/) |
@@ -145,5 +146,5 @@ Corporation ID: 5e799aa429afe1c26044bf43ff4693145b19f195375f6d74ac76b9a15fb433fb
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796996476"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798799638"></span>
 </div>

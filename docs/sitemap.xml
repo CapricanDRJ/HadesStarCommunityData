@@ -3,64 +3,82 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ws.tsl.rocks/invites/</loc>
-    <lastmod>2027-01-01T10:05:36+00:00</lastmod>
+    <lastmod>2027-01-01T13:05:41+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/corp/</loc>
-    <lastmod>2027-01-01T09:55:40+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:40+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/avgrelics/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/comp100/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/players/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/relics100/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/scanning/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/scanfri/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/scanmon/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/scansat/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/scansun/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/scanthu/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/scantue/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/scanwed/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/bonus/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/top100/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/lose100/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/win100/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/totalws/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/streak/</loc>
-    <lastmod>2027-01-01T09:55:30+00:00</lastmod>
+    <lastmod>2027-01-01T12:55:29+00:00</lastmod>
+  </url><url>
+    <loc>https://ws.tsl.rocks/corp/27b93d92a4266844042e082f8205dd0007064f762a2559db1d45c09dde41d0bf/</loc>
+    <lastmod>2027-01-01T11:54:07+00:00</lastmod>
+  </url><url>
+    <loc>https://ws.tsl.rocks/corp/74f97ab890d598e052986c864057edf4f04537ea7e142a8dc3aebcf50de4adae/</loc>
+    <lastmod>2027-01-01T11:54:07+00:00</lastmod>
+  </url><url>
+    <loc>https://ws.tsl.rocks/corp/5e4b3d6d6f08dee95abbb170211af935c564afdbc3039ee0a6f333070688724e/</loc>
+    <lastmod>2027-01-01T11:31:16+00:00</lastmod>
+  </url><url>
+    <loc>https://ws.tsl.rocks/corp/ab4f340d0afdb0896e9ea68431795c811edc1afc130d1e15d53b78abfaf1bace/</loc>
+    <lastmod>2027-01-01T11:31:16+00:00</lastmod>
+  </url><url>
+    <loc>https://ws.tsl.rocks/corp/5e799aa429afe1c26044bf43ff4693145b19f195375f6d74ac76b9a15fb433fb/</loc>
+    <lastmod>2027-01-01T10:33:58+00:00</lastmod>
+  </url><url>
+    <loc>https://ws.tsl.rocks/corp/a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a/</loc>
+    <lastmod>2027-01-01T10:33:58+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/corp/3926c7dd9f82737737ee85bc4f013285cb75f1ef90f5bf4822bf624616570764/</loc>
     <lastmod>2027-01-01T07:58:43+00:00</lastmod>
@@ -141,9 +159,6 @@
     <lastmod>2026-12-31T12:11:38+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/corp/963d73346ebb929607f54404f481ac2273b4f483915b93144d0757b066a1fd99/</loc>
-    <lastmod>2026-12-31T11:18:23+00:00</lastmod>
-  </url><url>
-    <loc>https://ws.tsl.rocks/corp/27b93d92a4266844042e082f8205dd0007064f762a2559db1d45c09dde41d0bf/</loc>
     <lastmod>2026-12-31T11:18:23+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/corp/2acf0be46829b53620f0aa02fc71aaa7e3e9c54d9446951bb26288c05727ae84/</loc>
@@ -761,9 +776,6 @@
     <loc>https://ws.tsl.rocks/corp/775ec12999c2bb5396801268de447d30104b470d9f093ec4afea9c9db71d7690/</loc>
     <lastmod>2026-12-27T05:31:34+00:00</lastmod>
   </url><url>
-    <loc>https://ws.tsl.rocks/corp/a43643b00b6bb5ef81834d9e21b87d1af6ea8f702a6677b789e8ebcdec70b85a/</loc>
-    <lastmod>2026-12-27T05:22:09+00:00</lastmod>
-  </url><url>
     <loc>https://ws.tsl.rocks/corp/7692df8056cb0736bfc429336e43c74a12d3a237305a08cef10617650dc020db/</loc>
     <lastmod>2026-12-27T05:12:09+00:00</lastmod>
   </url><url>
@@ -826,9 +838,6 @@
   </url><url>
     <loc>https://ws.tsl.rocks/corp/5e23ade08a63b2c440a6a4c1a9ecfb6b1cfca34523c1a528d075bd06eaf5d019/</loc>
     <lastmod>2026-12-26T06:50:09+00:00</lastmod>
-  </url><url>
-    <loc>https://ws.tsl.rocks/corp/74f97ab890d598e052986c864057edf4f04537ea7e142a8dc3aebcf50de4adae/</loc>
-    <lastmod>2026-12-26T03:51:52+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/corp/f9c3b5fe54cb33985284a6fe5351ab51fb691af909a2172570ee549050a93af2/</loc>
     <lastmod>2026-12-26T00:24:40+00:00</lastmod>
@@ -1025,9 +1034,6 @@
     <loc>https://ws.tsl.rocks/corp/313baaeac1c759ca26e0f4bd3140711cffdfa85c287d4c992dcfb809908cf491/</loc>
     <lastmod>2026-12-16T03:58:29+00:00</lastmod>
   </url><url>
-    <loc>https://ws.tsl.rocks/corp/ab4f340d0afdb0896e9ea68431795c811edc1afc130d1e15d53b78abfaf1bace/</loc>
-    <lastmod>2026-12-15T18:02:43+00:00</lastmod>
-  </url><url>
     <loc>https://ws.tsl.rocks/corp/8c4a095854f4362a1c039347adfc7a517f88282e41e38adda82d3e73bf00d9a6/</loc>
     <lastmod>2026-12-15T15:50:44+00:00</lastmod>
   </url><url>
@@ -1069,9 +1075,6 @@
   </url><url>
     <loc>https://ws.tsl.rocks/corp/771c827eb591813e3b88ff38b0031d09519b0f3d5fe01666aa4711bfd5052857/</loc>
     <lastmod>2026-12-11T14:46:22+00:00</lastmod>
-  </url><url>
-    <loc>https://ws.tsl.rocks/corp/5e799aa429afe1c26044bf43ff4693145b19f195375f6d74ac76b9a15fb433fb/</loc>
-    <lastmod>2026-12-11T13:41:16+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/corp/288393568f19d6bd87e5e3e20f7fd1d458526d8beb052622b4f5572d7959cf7b/</loc>
     <lastmod>2026-12-11T00:00:16+00:00</lastmod>
@@ -1576,9 +1579,6 @@
   </url><url>
     <loc>https://ws.tsl.rocks/corp/abaa93a1099b1b42c72cb95ef7970f14e2c1028844d6dbd196127671b9669c07/</loc>
     <lastmod>2026-10-14T16:52:37+00:00</lastmod>
-  </url><url>
-    <loc>https://ws.tsl.rocks/corp/5e4b3d6d6f08dee95abbb170211af935c564afdbc3039ee0a6f333070688724e/</loc>
-    <lastmod>2026-10-14T11:47:10+00:00</lastmod>
   </url><url>
     <loc>https://ws.tsl.rocks/corp/3d47319c3317e939e98ab1c0dabf7e751d3296ecd16b481933721f3365479e29/</loc>
     <lastmod>2026-10-14T10:12:03+00:00</lastmod>
