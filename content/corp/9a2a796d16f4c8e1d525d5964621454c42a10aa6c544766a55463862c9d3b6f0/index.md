@@ -1,6 +1,6 @@
 ---
 title: ​Cool Casual
-description: W:44 L:25 D:3 Bonus ✅ 40%
+description: W:44 L:25 D:3 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ✅ 3 - 0 **Tatealot LTD**
 date: 2026-12-25T17:08:59.000Z
@@ -15,7 +15,7 @@ date: 2026-12-25T17:08:59.000Z
 ```
 <br>
 
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |

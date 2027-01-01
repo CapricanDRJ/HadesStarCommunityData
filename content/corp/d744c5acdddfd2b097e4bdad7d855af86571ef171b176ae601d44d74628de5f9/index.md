@@ -1,9 +1,9 @@
 ---
 title: ​Schnuppenfarm
-description: W:14 L:18 D:0 Bonus ❌ 10%
+description: W:14 L:19 D:0 Bonus ❌ 10%
 image: ./favicon.png
-Summary: ✅ 13 - 1 **Terranova**
-date: 2026-12-01T01:23:16.000Z
+Summary: ❌ 6 - 13 **万星联盟**
+date: 2027-01-01T18:39:55.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -21,13 +21,12 @@ date: 2026-12-01T01:23:16.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1228 🔺  (16)|
-| ELO Competitive | 1419 🔺  (27)|
-| Total Matches | 32 |
+| ELO Regular | 1214 🔻  (-14)|
+| ELO Competitive | 1416 🔻  (-3)|
+| Total Matches | 33 |
 | Wins | 14 |
-| Losses | 18 |
+| Losses | 19 |
 | Draws | 0 |
-| Streak | 5 |
 | Streak Record | 5 |
 | Flagship | 6 |
 
@@ -47,7 +46,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1795656196,1794610901,1793233369,1792465161,1788304336,1785875332,1783542169,1779290037,1776149249,1775256634,1773815407,1773813304,1771315820,1771311313,1768896254,1768893850,1768246971,1767306843,1766473113,1764313362,1764313362,1761748123,1761723183,1754464772,1754406778,1752129418,1749555992,1744748457,1730527416,1710188811,1705679237,1702441229];
+        let timestamps = [1798396795,1795656196,1794610901,1793233369,1792465161,1788304336,1785875332,1783542169,1779290037,1776149249,1775256634,1773815407,1773813304,1771315820,1771311313,1768896254,1768893850,1768246971,1767306843,1766473113,1764313362,1764313362,1761748123,1761723183,1754464772,1754406778,1752129418,1749555992,1744748457,1730527416,1710188811,1705679237,1702441229];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -138,6 +137,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2027/01/01 | 6-13 | [万星联盟](https://ws.tsl.rocks/corp/d026d8709834bc63f871c9bad372f834210c3efaa3826f53984199523d2ed9ed/) |
 | ✅ | 2026/12/01 | 13-1 | [Terranova](https://ws.tsl.rocks/corp/4eeaf112dd9983e997c8c9ec43e562763a8cd4a95f268b4bfeee5e39934f01de/) |
 | ✅ | 2026/11/18 | 17-1 | [Continuum](https://ws.tsl.rocks/corp/ea5fb17c8fcf67a15bd5a194549206adba2279a79973a34bcfd0abb1e3cf9107/) |
 | ✅ | 2026/11/03 | 19-1 | [Croce del Sud](https://ws.tsl.rocks/corp/d0899d3aea0aaed6c7d87de378c6c82274ff8dcdabad391d44c2f08f98039af1/) |
@@ -177,5 +177,5 @@ Corporation ID: d744c5acdddfd2b097e4bdad7d855af86571ef171b176ae601d44d74628de5f9
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1796088196"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798828795"></span>
 </div>
