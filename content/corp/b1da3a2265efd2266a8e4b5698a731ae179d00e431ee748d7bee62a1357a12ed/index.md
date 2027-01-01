@@ -1,6 +1,6 @@
 ---
 title: ​*Alfa y Omega*
-description: W:60 L:46 D:2 Bonus ✅ 40%
+description: W:60 L:46 D:2 Bonus ❌ 10%
 image: ./favicon.png
 Summary: ✅ 25 - 0 **Rogue Corp**
 date: 2026-12-24T22:12:10.000Z
@@ -18,7 +18,7 @@ lue><size=50>                       🪐🌌..."El qué Persevera Alcanza"
 <br>
 
 ### [Discord](https://discord.gg/https://discord.com/invite/RsHKaexHNh)
-### Whitestar Bonus ✅ 40%
+### Whitestar Bonus ❌ 10%
 
 | Statistic | Value |
 | --- | --- |
