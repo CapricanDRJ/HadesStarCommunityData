@@ -1,9 +1,9 @@
 ---
 title: ​太空的猫
-description: W:13 L:31 D:1 Bonus ❌ 8%
+description: W:13 L:32 D:1 Bonus ❌ 8%
 image: ./favicon.png
-Summary: ❌ 2 - 34 **Dark Monarchs**
-date: 2026-12-27T00:16:47.000Z
+Summary: ❌ 0 - 17 **Любители Пива**
+date: 2027-01-01T07:58:43.000Z
 ---
 <head>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -19,11 +19,11 @@ date: 2026-12-27T00:16:47.000Z
 
 | Statistic | Value |
 | --- | --- |
-| ELO Regular | 1071 🔻  (-9)|
-| ELO Competitive | 1299 🔻  (-6)|
-| Total Matches | 45 |
+| ELO Regular | 1056 🔻  (-15)|
+| ELO Competitive | 1284 🔻  (-14)|
+| Total Matches | 46 |
 | Wins | 13 |
-| Losses | 31 |
+| Losses | 32 |
 | Draws | 1 |
 | Streak Record | 4 |
 | Flagship | 0 |
@@ -44,7 +44,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         // Ensure scanTime is an array; if empty, handle accordingly
-        let timestamps = [1797898607,1797212978,1796630885,1795969764,1795479294,1794904658,1794403647,1793970455,1793495271,1793061189,1793059687,1792474673,1792460933,1792027589,1791615464,1791589391,1791099349,1791084128,1790653342,1790641929,1790089657,1789999950,1789645779,1789166611,1789125745,1788697908,1788243097,1787302129,1786664270,1786021931,1785815845,1785260624,1785241393,1784807584,1784762227,1784276705,1784275804,1783811348,1783378439,1782942515,1782495173,1781964225,1781406018,1780971598,1780466602];
+        let timestamps = [1798358323,1797898607,1797212978,1796630885,1795969764,1795479294,1794904658,1794403647,1793970455,1793495271,1793061189,1793059687,1792474673,1792460933,1792027589,1791615464,1791589391,1791099349,1791084128,1790653342,1790641929,1790089657,1789999950,1789645779,1789166611,1789125745,1788697908,1788243097,1787302129,1786664270,1786021931,1785815845,1785260624,1785241393,1784807584,1784762227,1784276705,1784275804,1783811348,1783378439,1782942515,1782495173,1781964225,1781406018,1780971598,1780466602];
 
         const fontColor = 'rgba(64, 128, 160, 1)';
 
@@ -144,6 +144,7 @@ This chart shows the frequency of days of the week when whitestars were matched 
 
 |  | Date | Score | Opponent |
 | --- | --- | --- | --- |
+| ❌ | 2027/01/01 | 0-17 | [Любители Пива](https://ws.tsl.rocks/corp/3926c7dd9f82737737ee85bc4f013285cb75f1ef90f5bf4822bf624616570764/) |
 | ❌ | 2026/12/27 | 2-34 | [Dark Monarchs](https://ws.tsl.rocks/corp/c23ec9ebc110eb3dd1c56d100e206f8e421ad61de0748f4c6229e6297d736b4c/) |
 | ❌ | 2026/12/19 | 0-24 | [碧霄殿](https://ws.tsl.rocks/corp/7e12fd0fd0a01af1c797f73316b305a21078e46bd75758850438f20357276ebf/) |
 | ❌ | 2026/12/12 | 0-9 | [LightsOnTheVoid](https://ws.tsl.rocks/corp/f27561fd65c4e6d93828896ed7bcf613dceb8f3be8014b49294c5f6474c0c2d6/) |
@@ -196,5 +197,5 @@ Corporation ID: f1b3865c7668756b1a2dc032cb0ee5a2a07a5fde35aca815f984551e08d92e09
 [Hades' Star](https://www.hadesstar.com)
 <script src="/assets/localtime.js"></script>
 <div>
-  Last updated: <span class="last-updated-date" data-unix-time="1798330607"></span>
+  Last updated: <span class="last-updated-date" data-unix-time="1798790323"></span>
 </div>
