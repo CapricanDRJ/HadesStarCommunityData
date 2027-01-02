@@ -1,6 +1,6 @@
 ---
 title: ​STAR TERROR CZ
-description: W:66 L:44 D:1 Bonus ✅ 44%
+description: W:66 L:44 D:1 Bonus ❌ 12%
 image: ./favicon.png
 Summary: ❌ 3 - 27 **Cerulean Star**
 date: 2027-01-01T19:30:01.000Z
@@ -17,7 +17,7 @@ nos.github.io/HadesSpace/
 <br>
 
 ### [Discord](https://discord.gg/syV6uUt9dM)
-### Whitestar Bonus ✅ 44%
+### Whitestar Bonus ❌ 12%
 
 | Statistic | Value |
 | --- | --- |
