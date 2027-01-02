@@ -1,6 +1,6 @@
 ---
 title: ​Вселенские 40%
-description: W:54 L:85 D:1 Bonus ✅ 46%
+description: W:54 L:85 D:1 Bonus ❌ 46%
 image: ./favicon.png
 Summary: ❌ 3 - 26 **共联·世界**
 date: 2026-12-31T11:18:23.000Z
@@ -16,7 +16,7 @@ date: 2026-12-31T11:18:23.000Z
 <br>
 
 ### [Discord](https://discord.gg/fc2eg8hNJm)
-### Whitestar Bonus ✅ 46%
+### Whitestar Bonus ❌ 46%
 
 | Statistic | Value |
 | --- | --- |
