@@ -1,6 +1,6 @@
 ---
 title: ​Death Flight
-description: W:79 L:282 D:4 Bonus ✅ 54%
+description: W:79 L:282 D:4 Bonus ❌ 17%
 image: ./favicon.png
 Summary: ❌ 0 - 15 **Corp\. Luminá**
 date: 2026-12-31T18:32:29.000Z
@@ -24,7 +24,7 @@ Trust * Loyalty
 ```
 <br>
 
-### Whitestar Bonus ✅ 54%
+### Whitestar Bonus ❌ 17%
 
 | Statistic | Value |
 | --- | --- |
